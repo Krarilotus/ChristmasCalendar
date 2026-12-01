@@ -7,7 +7,7 @@ game: [SHCE==1.41]
 tags: [ai, aic]
 dependencies:
   aiSwapper: ^1.5.0
-  aic-tactics: ^0.0.27
+  aic-tactics: ^0.0.28
   ucp2-legacy: ^2.15.1
   framework: ^3.0.8
   frontend: '>=1.0.17 <2.0.0'
