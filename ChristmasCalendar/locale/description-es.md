@@ -18,7 +18,7 @@ Los regalos rojos guardan una sorpresa especial y continúan tu viaje...
 
 ![La Navidad del cruzado](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/trail/background.png)
 
-[![Puerta 1](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door01/Door01_box.png)](#page:door01_story)
+[![Puerta 1](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door01/Door01_box.png)](#page:door01_story) [![Puerta 2](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door02/Door02_box.png)](#page:door02_story)
 
 ## Gracias
 Las texturas nevadas de **Monsterfish**, Conquering Christmas, dan al calendario su sabor invernal. Monsterfish también creó muchos de los módulos sobre los que funciona el calendario: Smooth Zoom, Smarter Walls, Improved Siegeengines, Improved Tunnelers, Outpost Control, Smarter Buildings, Smarter Pathing, Smarter Recruits, Gatehouse Fixes, Attack Move, Themed Buildings, Autosave, Build Over Workers y Map Editor Improvements.

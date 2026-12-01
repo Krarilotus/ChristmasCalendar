@@ -14,6 +14,18 @@
       "text_description_line_07": "",
       "text_description_line_08": "",
       "scenario_briefing": "Selahaddin ve Emir çağlardır savaşıyor. Selahaddin üstünlüğü ele geçirdi, çünkü Nehir Diyarı'nın lordlarının çoğunu kendi safında savaşmaya ikna etti. Geçen Noel, Emir'i ziyaret ederken \"Yılan\" denen Kont Doubletongue sana ihanet etti ve kaleni yerle bir etti. Emir'in kalan son dostu sensin, ama erzakı tükeniyor... sana sonsuza dek kucak açamaz. Biraz asker topladı ve komutayı sana verdi. Savaş ve uzak doğuda kendine toprak kazan. Kabul edersen, belki bu iki yüzlü Yılan'ın icabına bakma fırsatı doğar. Onu sana karşı çeviren, Selahaddin'in parlak altını olmalı... Bu savaşı bitirmenin, kaleni geri almanın ve bu zalim zengin ihtiyarın işini bir kez ve tamamen bitirmenin vakti geldi!"
+    },
+    "door02": {
+      "mission_name": "Kapı 2",
+      "text_description_line_01": "Şerif seni bir maça davet etti. İki yanında birer",
+      "text_description_line_02": "Sultan sana tepeden bakıyor, dağların arasından",
+      "text_description_line_03": "geçen tek bir koridor da Şerif'in kalesine",
+      "text_description_line_04": "çıkıyor; düşmanlarının sana ulaşabileceği tek yol",
+      "text_description_line_05": "bu. Yalınayak geldin, ekonomin de yalın mı yalın.",
+      "text_description_line_06": "Acele et, yılanlar ısırmadan kumlardan çık ve tam",
+      "text_description_line_07": "gaz vahaya!",
+      "text_description_line_08": "",
+      "scenario_briefing": "Şerif seni bir maça davet etti. Yukarıdan bakınca bu minicik toprak basit görünüyor. İki yanında birer Sultan yükseklerden sana tepeden bakıyor, dağların arasından geçen tek bir koridor da Şerif'in kalesine çıkıyor. Bu aynı zamanda düşmanlarının sana ulaşabileceği tek yol ve her an saldırmaya hazır görünüyorlar. Yalınayak geldin, ekonomin de yalın mı yalın. Acele et, yılanlar ısırmadan kumlardan çık ve tam gaz vahaya!"
     }
   }
 }

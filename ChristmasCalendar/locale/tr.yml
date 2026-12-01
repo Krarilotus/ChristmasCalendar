@@ -34,3 +34,30 @@ door01_hint6: |
   Mangoneller ve trebuşeler büyük kaleleri kuşatmak için harika araçlardır. Trebuşeler, saldırı komutuyla tam önlerine nişan alarak balista kulelerinin menzilinin dışından onları vurabilir.
 door01_hint7: |
   Düşman lordlarını öldürmek ordu limitini artırır, böylece daha güçlü düşmanlarla baş edebilirsin.
+door02_story: |
+  ## Kapı 2
+
+  ![2. kapının haritasına genel bakış](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door02/Door02_preview.jpg)
+
+  İkinci kapının perdesinin ardında Şerif'e karşı bir maça davet yatıyor. Bu küçük diyarın genel görünümüne bakarak stratejini şimdiden planlıyorsun.
+
+  Ekonominin en temel halini zaten kurmuş durumdasın. İki Sultan her iki yandan tepeden sana bakıyor. Dağların arasından geçen bir koridor Şerif'in kalesine çıkıyor ve düşmanların sana yaklaşabileceği tek yol da burası. Senin yerinde olsam acele ederdim, çünkü her an saldırmaya hazır görünüyorlar. Ama ben kimim ki akıl vereyim — bu karmaşayı sadece ben yarattım. Şimdi temizleme sırası sende! Bunu başaracak güç sende var mı?
+
+  Sana avantaj sağlayabilecek birkaç temel stratejik ipucu bulmuş olabilirim. Bunlara ihtiyacın\
+  olmayacağından eminim ama yine de ne olur ne olmaz, işte buradalar:
+
+  [İpucu 1](#hint:door02_hint1) [İpucu 2](#hint:door02_hint2) [İpucu 3](#hint:door02_hint3) [İpucu 4](#hint:door02_hint4) [İpucu 5](#hint:door02_hint5)
+
+  İyi donanmış bir şekilde savaş meydanına yürüyorsun. Güç ve zafer için!\
+  İyi eğlenceler ve bol şans.\
+  Krarilotus tarafından
+door02_hint1: |
+  Başlangıç silahlarınla hemen temel bir savunma toplamak, sonrasında ekonomini kurman için sana yeterli zamanı kazandırır.
+door02_hint2: |
+  Koridoru bir sur veya hendekle kapatmak çok ucuza mal olur.
+door02_hint3: |
+  Tarım arazisinde sandığından daha fazla yer var. Ne de olsa ekmek üretimi oldukça kârlıdır.
+door02_hint4: |
+  Düşmanlarının ekonomisini taciz etmek onları oyalayıp uzak tutacaktır.
+door02_hint5: |
+  Düşman birliklerinin arbalet oklarına karşı ciddi bir zaafı var gibi görünüyor.

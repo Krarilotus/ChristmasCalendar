@@ -14,6 +14,18 @@
       "text_description_line_07": "",
       "text_description_line_08": "",
       "scenario_briefing": "Saladyn i Emir walczą ze sobą od wieków. Saladyn zdobył przewagę, bo przekonał większość panów Krainy Rzek, by walczyli po jego stronie. W ostatnie święta, gdy gościłeś u Emira, hrabia Doubletongue, zwany Wężem, zdradził cię i zrównał twój zamek z ziemią. Jesteś ostatnim przyjacielem Emira, ale jego zapasy się kończą... nie może cię gościć w nieskończoność. Zebrał trochę wojska i oddał ci dowództwo. Walcz i odbij dla siebie ziemie na dalekim wschodzie. Jeśli się zgodzisz, może nadarzy się okazja, by zabić tego dwulicowego Węża. To pewnie lśniące złoto Saladyna obróciło go przeciwko tobie... Czas skończyć tę wojnę, odzyskać twierdzę i raz na zawsze rozprawić się z tym okrutnym bogaczem!"
+    },
+    "door02": {
+      "mission_name": "Drzwi 2",
+      "text_description_line_01": "Szeryf zaprosił cię na potyczkę. Po obu stronach",
+      "text_description_line_02": "górują nad tobą dwaj Sułtani, a jedyny korytarz",
+      "text_description_line_03": "przez góry prowadzi do jego zamku, jedynej drogi,",
+      "text_description_line_04": "którą wrogowie mogą do ciebie dotrzeć. Przyszedłeś",
+      "text_description_line_05": "boso, a gospodarkę masz gołą. Pospiesz się, wyjdź",
+      "text_description_line_06": "z piasków, zanim ugryzą cię węże, i ruszaj z",
+      "text_description_line_07": "kopyta do oazy!",
+      "text_description_line_08": "",
+      "scenario_briefing": "Szeryf zaprosił cię na potyczkę. Z góry ta maleńka kraina wygląda na prostą. Po obu stronach górują nad tobą dwaj Sułtani, a jedyny korytarz przez góry prowadzi do zamku Szeryfa. To także jedyna droga, którą wrogowie mogą do ciebie dotrzeć, a wyglądają, jakby mieli uderzyć w każdej chwili. Przyszedłeś boso, a gospodarkę masz gołą jak święty turecki. Pospiesz się, wyjdź z piasków, zanim ugryzą cię węże, i ruszaj z kopyta do oazy!"
     }
   }
 }

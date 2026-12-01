@@ -14,6 +14,18 @@
       "text_description_line_07": "Mal!",
       "text_description_line_08": "",
       "scenario_briefing": "Der Krieg zwischen Saladin und Emir hält die Flusslande gefangen. Saladin gewann in letzter Zeit die Oberhand, da immer mehr der Flussland Lords sich auf seine Seite schlugen. Es war, als ihr Emir zum letzten Weihnachtsfest besuchtet, als euch Earl Doubletongue die sogenannte 'Schlange' hinterging und euren Bergfried schliff. Ihr seid der einzige Freund der Emir nun noch bleibt. Seine Vorräte gehen langsam zur Neige... er kann euch nicht fuer immer bei sich beherbergen. Er hat euch eine Armee gesammelt und zur Verfuegung gestellt: Kämpft und erobert eure Ländereien zurueck. Nehmt ihr den Auftrag an, so koennt ihr Rache an der Schlange nehmen. Es muss Saladins glänzendes Gold gewesen sein, das sie zum Verrat verleitet hat... Zeit diesen Krieg zu beenden! Nehmt euren Bergfried ein und toetet diesen grausamen alten Mann ein fuer alle Mal!"
+    },
+    "door02": {
+      "mission_name": "Türchen 2",
+      "text_description_line_01": "Der Sheriff hat Euch zu einer Partie eingeladen.",
+      "text_description_line_02": "Links und rechts thront je ein Sultan über Euch,",
+      "text_description_line_03": "und ein einziger Gang durch die Berge führt zu",
+      "text_description_line_04": "seiner Burg, der einzige Weg, auf dem Eure Feinde",
+      "text_description_line_05": "Euch erreichen. Ihr seid barfuß gekommen, Eure",
+      "text_description_line_06": "Wirtschaft ist genauso blank. Schnell raus aus dem",
+      "text_description_line_07": "Sand, bevor die Schlangen zubeißen, und ab zur",
+      "text_description_line_08": "Oase!",
+      "scenario_briefing": "Der Sheriff hat Euch zu einer Partie eingeladen. Von oben wirkt dieses winzige Land ganz einfach. Links und rechts thront je ein Sultan über Euch, und ein einziger Gang durch die Berge führt zur Burg des Sheriffs. Er ist auch der einzige Weg, auf dem Eure Feinde Euch erreichen können, und sie sehen aus, als wollten sie jeden Moment zuschlagen. Ihr seid barfuß gekommen, und Eure Wirtschaft ist genauso blank. Schnell raus aus dem Sand, bevor die Schlangen zubeißen, kommt in die Gänge und ab zur Oase!"
     }
   }
 }

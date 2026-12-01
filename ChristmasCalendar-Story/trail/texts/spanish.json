@@ -14,6 +14,18 @@
       "text_description_line_07": "",
       "text_description_line_08": "",
       "scenario_briefing": "Saladino y el Emir llevan siglos en guerra. Saladino ha tomado ventaja, porque ha convencido a la mayoría de los señores de la Tierra de los Ríos para que luchen por él. La Navidad pasada, mientras visitabas al Emir, el conde Doubletongue, la llamada «Serpiente», te traicionó y arrasó tu castillo. Eres el último amigo que le queda al Emir, pero sus reservas se agotan... no podrá darte cobijo para siempre. Ha reunido algunas tropas y te ha dado el mando. Lucha y recupera tierras en el lejano este. Si aceptas, quizá tengas ocasión de acabar con esa Serpiente de lengua bífida. Seguro que fue el oro reluciente de Saladino lo que la puso en tu contra... ¡Es hora de acabar con esta guerra, recuperar tu torreón y acabar con ese ricachón cruel de una vez por todas!"
+    },
+    "door02": {
+      "mission_name": "Puerta 2",
+      "text_description_line_01": "El Sheriff te ha invitado a una partida. Dos",
+      "text_description_line_02": "Sultanes se alzan sobre ti, uno a cada lado, y un",
+      "text_description_line_03": "único pasillo entre las montañas lleva a su",
+      "text_description_line_04": "castillo, el único camino por el que tus enemigos",
+      "text_description_line_05": "pueden llegar hasta ti. Llegaste descalzo y con la",
+      "text_description_line_06": "economía en cueros. ¡Rápido, sal de la arena antes",
+      "text_description_line_07": "de que te piquen las serpientes y al oasis!",
+      "text_description_line_08": "",
+      "scenario_briefing": "El Sheriff te ha invitado a una partida. Desde arriba, esta pequeña tierra parece sencilla. Dos Sultanes se alzan sobre ti, uno a cada lado, y un único pasillo entre las montañas lleva al castillo del Sheriff. También es el único camino por el que tus enemigos pueden llegar hasta ti, y parecen listos para atacar en cualquier momento. Llegaste descalzo y con la economía en cueros. ¡Rápido, sal de la arena antes de que te piquen las serpientes y a toda marcha hacia el oasis!"
     }
   }
 }

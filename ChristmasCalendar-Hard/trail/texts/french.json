@@ -14,6 +14,18 @@
       "text_description_line_07": "",
       "text_description_line_08": "",
       "scenario_briefing": "Saladin et l'Émir se font la guerre depuis une éternité. Saladin a pris l'avantage, car il a convaincu la plupart des seigneurs du Pays des Rivières de se battre pour lui. À Noël dernier, pendant votre visite chez l'Émir, le comte Doubletongue, dit « le Serpent », vous a trahi et a rasé votre château. Vous êtes le dernier ami qu'il reste à l'Émir, mais ses réserves s'épuisent... il ne pourra pas vous héberger éternellement. Il a rassemblé quelques troupes et vous en confie le commandement. Battez-vous et reconquérez des terres à l'extrême est. Si vous acceptez, vous aurez peut-être l'occasion d'abattre ce Serpent à la langue de vipère. C'est sûrement l'or brillant de Saladin qui l'a retourné contre vous... Il est temps d'en finir, de reprendre votre donjon et d'abattre ce vieux riche et cruel une bonne fois pour toutes !"
+    },
+    "door02": {
+      "mission_name": "Porte 2",
+      "text_description_line_01": "Le Shérif vous a invité à une partie. Deux Sultans",
+      "text_description_line_02": "vous toisent depuis les hauteurs, et un unique",
+      "text_description_line_03": "couloir à travers les montagnes mène à son",
+      "text_description_line_04": "château, seul chemin par lequel vos ennemis",
+      "text_description_line_05": "peuvent vous atteindre. Vous êtes arrivé pieds",
+      "text_description_line_06": "nus, avec une économie toute nue. Vite, quittez le",
+      "text_description_line_07": "sable avant que les serpents ne mordent, et en",
+      "text_description_line_08": "avant vers l'oasis !",
+      "scenario_briefing": "Le Shérif vous a invité à une partie. Vu d'en haut, ce petit bout de terre a l'air simple. Deux Sultans vous toisent depuis les hauteurs, un de chaque côté, et un unique couloir à travers les montagnes mène au château du Shérif. C'est aussi le seul chemin par lequel vos ennemis peuvent vous atteindre, et ils semblent prêts à frapper à tout instant. Vous êtes arrivé pieds nus, avec une économie dans son plus simple appareil. Vite, quittez le sable avant que les serpents ne mordent, et en avant vers l'oasis !"
     }
   }
 }

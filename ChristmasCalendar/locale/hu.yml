@@ -34,3 +34,30 @@ door01_hint6: |
   A kővetőgépek és a hajítógépek remek eszközök nagy várak ostromához. A hajítógépek túllövik a ballisztatornyokat, ha támadási paranccsal közvetlenül eléjük célzol.
 door01_hint7: |
   Ellenséges lordok kiiktatásával növelheted a hadsereg-limitedet, hogy erősebb ellenfelekkel is megbirkózz.
+door02_story: |
+  ## 2. ajtó
+
+  ![A(z) 2. ajtó térképének áttekintése](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door02/Door02_preview.jpg)
+
+  A második ajtó függönye mögött egy meghívó lapul egy mérkőzésre a Seriff ellen. Már előre szövöd a stratégiádat, miközben e parányi vidék áttekintő térképét nézed.
+
+  Egy gazdaság abszolút minimumát már felépítetted. Két Szultán magasodik föléd mindkét oldalról. Egy hegyeken átvezető folyosó visz a Seriff várához, amely egyben az egyetlen út, ahol az ellenségek megközelíthetik a helyzetedet. A helyedben igyekeznék, mert bármelyik pillanatban támadásra késznek tűnnek. De ki vagyok én, hogy beleszóljak — én csak megalkottam ezt a káoszt. Most rajtad a sor, hogy rendet tegyél! Megvan benned, ami kell hozzá?
+
+  Lehet, hogy kitaláltam pár alapvető stratégiai tippet, amivel előnyhöz juthatsz. Biztos vagyok benne, hogy\
+  nem lesz rájuk szükséged, de a biztonság kedvéért íme:
+
+  [Tipp 1](#hint:door02_hint1) [Tipp 2](#hint:door02_hint2) [Tipp 3](#hint:door02_hint3) [Tipp 4](#hint:door02_hint4) [Tipp 5](#hint:door02_hint5)
+
+  Jól felszerelkezve vonulsz a harctérre. Hatalomért és dicsőségért!\
+  Jó szórakozást és sok szerencsét.\
+  készítette: Krarilotus
+door02_hint1: |
+  Ha a kezdő fegyvereidből azonnal toborzol egy alapvédelmet, az elég időt ad, hogy később felépítsd a gazdaságodat.
+door02_hint2: |
+  A folyosó lezárása várfallal vagy várárokkal nagyon olcsó.
+door02_hint3: |
+  A termőföldön több hely van, mint gondolnád. Végtére is a kenyértermelés rendkívül jövedelmező.
+door02_hint4: |
+  Az ellenségeid gazdaságának zaklatása sakkban tartja őket.
+door02_hint5: |
+  Úgy tűnik, az ellenségeid egységei különösen gyengék a számszeríj-nyílvesszőkkel szemben.

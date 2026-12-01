@@ -34,3 +34,29 @@ door01_hint6: |
   Triböcke eignen sich großartig um Burgen zu belagern, sie können sogar zuverlässig Ballisten Türme zermürben ohne selbst in deren Reichweite zu sein.
 door01_hint7: |
   Tötet erst kleinere Gegner, sodass ihr eure mögliche Armeegröße erweitert um auch die dicken Fische zu erlegen.
+door02_story: |
+  ## Türchen 2
+
+  ![Übersicht der Karte von Türchen 2](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door02/Door02_preview.jpg)
+
+  Du lüftest den Vorhang des 2. Türchens und dahinter kommt zum Vorschein: Eine Einladung einen Kampf auf Leben und Tod gegen den Sheriff auszufechten. Dank der Übersichtskarte von oben, kannst du deine Strategie vorausplanen.
+
+  Eine minimale Startwirtschaft besitzt du bereits. Zwei Sultane ragen links und rechts auf den Hügeln über dir auf. Ein Korridor durch die Berge führt dich zu der Burg des Sheriffs, welcher den einzigen Zugang zu deiner Position darstellt. Wenn ich du wäre, würde ich mich beeilen. Aber wer bin ich schon, ich habe diesen Schlammassel ja nur erstellt. Jetzt ist es an dir aufzuräumen! Hast du was es braucht um diese Mission zu knacken?
+
+  Es könnte sein, dass ich ein paar strategische Kniffe herausgefunden habe, die dir weiterhelfen könnten. Ich bin mir sicher, die brauchst du nicht. Aber nur für den Fall der Fälle, hier sind sie:
+
+  [Hinweis 1](#hint:door02_hint1) [Hinweis 2](#hint:door02_hint2) [Hinweis 3](#hint:door02_hint3) [Hinweis 4](#hint:door02_hint4) [Hinweis 5](#hint:door02_hint5)
+
+  Gut gerüstet marschierst du vorwärts: Für Ruhm und Ehre!\
+  Viel Glück und Spaß\
+  von Krarilotus
+door02_hint1: |
+  Rekrutiere sofort eine gute Anzahl an Startverteidigern, nur so kannst du dir auf lange Sicht etwas Ruhe verschaffen um dich um deine Wirtschaft zu kümmern.
+door02_hint2: |
+  Es ist sehr billig früh den Korridor mit Wassergraben und Wallstücken zu verschließen.
+door02_hint3: |
+  Das Farmland hat mehr Platz als du denkst. Immerhin ist Brotuktion sehr lukrativ!
+door02_hint4: |
+  Die Wirtschaft deiner Gegner kannst du auch von deiner Position mit ein paar gut platzierten Türmen unter Druck setzen, so dauert ihre Nachrekrutierung neuer Angreifer länger.
+door02_hint5: |
+  Die Einheiten deiner Gegner scheinen eine Schwäche gegen Armbrustbolzen aufzuweisen.

@@ -14,6 +14,18 @@
       "text_description_line_07": "",
       "text_description_line_08": "",
       "scenario_briefing": "Szaladin és az Emír ősidők óta háborúzik. Szaladin került fölénybe, mert a Folyóvidék urainak többségét maga mellé állította. Tavaly karácsonykor, amikor az Emírnél vendégeskedtél, Doubletongue gróf, a „Kígyó” elárult, és a földdel tette egyenlővé a váradat. Te vagy az Emír utolsó barátja, de fogynak a készletei... nem adhat neked örökké menedéket. Összegyűjtött néhány csapatot, és rád bízta a parancsnokságot. Harcolj, és szerezz magadnak földet a távoli keleten. Ha vállalod, talán alkalmad nyílik végezni ezzel a kétszínű Kígyóval. Biztosan Szaladin csillogó aranya fordította ellened... Ideje véget vetni a háborúnak, visszaszerezni a váradat, és egyszer s mindenkorra leszámolni ezzel a kegyetlen gazdag vénnel!"
+    },
+    "door02": {
+      "mission_name": "2. ajtó",
+      "text_description_line_01": "A Seriff meghívott egy meccsre. Jobbról és balról",
+      "text_description_line_02": "egy-egy Szultán magasodik föléd, a hegyeken át",
+      "text_description_line_03": "pedig egyetlen szoros vezet a várához, az egyetlen",
+      "text_description_line_04": "út, amelyen az ellenségeid elérhetnek. Mezítláb",
+      "text_description_line_05": "érkeztél, a gazdaságod is csupasz. Siess, tűnj el",
+      "text_description_line_06": "a homokból, mielőtt megmarnak a kígyók, és irány",
+      "text_description_line_07": "az oázis!",
+      "text_description_line_08": "",
+      "scenario_briefing": "A Seriff meghívott egy meccsre. Felülről nézve ez a kis föld egyszerűnek tűnik. Jobbról és balról egy-egy Szultán magasodik föléd, a hegyeken át pedig egyetlen szoros vezet a Seriff várához. Ez az egyetlen út, amelyen az ellenségeid elérhetnek, és úgy tűnik, bármelyik pillanatban lecsaphatnak. Mezítláb érkeztél, a gazdaságod pedig a puszta minimum. Siess, tűnj el a homokból, mielőtt megmarnak a kígyók, és húzz bele, irány az oázis!"
     }
   }
 }

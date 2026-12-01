@@ -131,7 +131,18 @@
         "x": 80,
         "y": 464
       },
-      "click_half": 48,
+      "click_half": 48
+    },
+    "door02": {
+      "file": "missions/door02.json",
+      "position": {
+        "x": -16,
+        "y": 376
+      },
+      "click_half": 30,
+      "requires": [
+        "door01"
+      ],
       "end": false
     }
   }

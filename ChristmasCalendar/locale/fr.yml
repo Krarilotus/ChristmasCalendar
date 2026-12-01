@@ -34,3 +34,30 @@ door01_hint6: |
   Les mangonneaux et les trébuchets sont d'excellents outils pour assiéger les grands châteaux. Les trébuchets peuvent tirer hors de portée des tours équipées de balistes en visant le sol juste devant elles avec l'ordre d'attaque.
 door01_hint7: |
   Éliminer des Seigneurs augmentera ta limite d'armée pour affronter des ennemis plus coriaces.
+door02_story: |
+  ## Porte 2
+
+  ![Vue d'ensemble de la carte de la porte 2](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door02/Door02_preview.jpg)
+
+  Derrière le rideau de la deuxième porte se cache une invitation à disputer un duel contre le Shérif. Tu prépares déjà ta stratégie en observant la vue d'ensemble de cette petite contrée.
+
+  Tu disposes déjà du strict minimum d'une économie. Deux Sultans te surplombent de chaque côté. Un couloir à travers les montagnes mène au château du Shérif, et c'est aussi le seul passage par lequel tes ennemis peuvent t'approcher. À ta place, je me dépêcherais, car ils semblent prêts à frapper d'une seconde à l'autre. Mais qui suis-je pour donner des leçons ? Je n'ai fait que créer ce bazar. Maintenant, c'est à toi de faire le ménage ! Es-tu à la hauteur ?
+
+  J'ai peut-être trouvé quelques indices stratégiques de base pour te donner l'avantage. Je suis sûr que tu\
+  n'en auras pas besoin, mais au cas où, les voici :
+
+  [Indice 1](#hint:door02_hint1) [Indice 2](#hint:door02_hint2) [Indice 3](#hint:door02_hint3) [Indice 4](#hint:door02_hint4) [Indice 5](#hint:door02_hint5)
+
+  Bien équipé, tu marches vers le champ de bataille. Pour la puissance et la gloire !\
+  Amuse-toi bien et bonne chance.\
+  par Krarilotus
+door02_hint1: |
+  Recruter tout de suite une défense de base avec tes armes de départ te laissera assez de temps pour développer ton économie par la suite.
+door02_hint2: |
+  Condamner le couloir avec un mur ou des douves coûte très peu cher.
+door02_hint3: |
+  Les terres arables offrent plus de place que tu ne le penses. Après tout, la production de pain est très lucrative.
+door02_hint4: |
+  Harceler l'économie de tes ennemis les tiendra à distance.
+door02_hint5: |
+  Les unités de tes ennemis semblent particulièrement vulnérables aux carreaux d'arbalète.

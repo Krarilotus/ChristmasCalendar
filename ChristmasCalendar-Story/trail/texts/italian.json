@@ -14,6 +14,18 @@
       "text_description_line_07": "",
       "text_description_line_08": "",
       "scenario_briefing": "Saladino e l'Emiro sono in guerra da secoli. Saladino ha preso il sopravvento, perché ha convinto quasi tutti i signori della Terra dei Fiumi a combattere per lui. Lo scorso Natale, mentre eri in visita dall'Emiro, il conte Doubletongue, detto «il Serpente», ti ha tradito e ha raso al suolo il tuo castello. Sei l'ultimo amico rimasto all'Emiro, ma le sue scorte si esauriscono... non potrà ospitarti per sempre. Ha radunato qualche truppa e te ne ha affidato il comando. Combatti e riconquista delle terre nell'estremo est. Se accetti, forse avrai l'occasione di far fuori quel Serpente dalla lingua biforcuta. Dev'essere stato l'oro scintillante di Saladino a metterlo contro di te... È ora di chiudere questa guerra, riprendere il tuo mastio e far fuori quel vecchio ricco e crudele una volta per tutte!"
+    },
+    "door02": {
+      "mission_name": "Porta 2",
+      "text_description_line_01": "Lo Sceriffo ti ha invitato a una partita. Due",
+      "text_description_line_02": "Sultani ti sovrastano dalle alture, uno per lato,",
+      "text_description_line_03": "e un unico corridoio tra le montagne porta al suo",
+      "text_description_line_04": "castello, l'unica via da cui i nemici possono",
+      "text_description_line_05": "raggiungerti. Sei arrivato a piedi nudi e con",
+      "text_description_line_06": "un'economia nuda e cruda. Svelto, esci dalla",
+      "text_description_line_07": "sabbia prima che i serpenti mordano, e verso",
+      "text_description_line_08": "l'oasi!",
+      "scenario_briefing": "Lo Sceriffo ti ha invitato a una partita. Vista dall'alto, questa piccola terra sembra semplice. Due Sultani ti sovrastano dalle alture, uno per lato, e un unico corridoio tra le montagne porta al castello dello Sceriffo. È anche l'unica via da cui i nemici possono raggiungerti, e sembrano pronti a colpire da un momento all'altro. Sei arrivato a piedi nudi e con un'economia nuda e cruda. Svelto, esci dalla sabbia prima che i serpenti mordano, e datti una mossa verso l'oasi!"
     }
   }
 }

@@ -18,7 +18,7 @@ Kırmızı hediyeler özel bir sürpriz saklar ve yolculuğunu sürdürür...
 
 ![Bir Haçlının Noeli](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/trail/background.png)
 
-[![Kapı 1](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door01/Door01_box.png)](#page:door01_story)
+[![Kapı 1](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door01/Door01_box.png)](#page:door01_story) [![Kapı 2](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door02/Door02_box.png)](#page:door02_story)
 
 ## Teşekkürler
 **Monsterfish**'in karlı kaplamaları, Conquering Christmas, takvime kış havasını verir. Takvimin üzerinde çalıştığı modüllerin birçoğunu da Monsterfish yaptı: Smooth Zoom, Smarter Walls, Improved Siegeengines, Improved Tunnelers, Outpost Control, Smarter Buildings, Smarter Pathing, Smarter Recruits, Gatehouse Fixes, Attack Move, Themed Buildings, Autosave, Build Over Workers ve Map Editor Improvements.

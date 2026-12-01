@@ -34,3 +34,30 @@ door01_hint6: |
   Los mangoneles y trabuquetes son herramientas geniales para asediar grandes castillos. Los trabuquetes pueden superar el alcance de las torres con balista si disparas con orden de ataque justo delante de ellas.
 door01_hint7: |
   Eliminar Señores aumentará tu límite de ejército para enfrentarte a enemigos más fuertes.
+door02_story: |
+  ## Puerta 2
+
+  ![Vista general del mapa de la puerta 2](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door02/Door02_preview.jpg)
+
+  Tras el telón de la segunda puerta se esconde una invitación a jugar una partida contra el Sheriff. Planeas tu estrategia por adelantado mientras observas la vista general de esta pequeña tierra.
+
+  Ya tienes montado lo mínimo de una economía. Dos Sultanes se alzan por encima de ti a ambos lados. Un corredor entre las montañas conduce al castillo del Sheriff, y también es la única ruta por la que los enemigos pueden acercarse a tu posición. Yo en tu lugar me daría prisa, porque parecen listos para atacar en cualquier momento. Pero ¿quién soy yo para decir nada? Yo solo creé este desastre. ¡Ahora te toca a ti limpiarlo! ¿Tienes lo que hace falta?
+
+  Puede que haya dado con algunas pistas estratégicas básicas que te darán ventaja. Seguro que no\
+  las vas a necesitar, pero por si acaso, aquí las tienes:
+
+  [Pista 1](#hint:door02_hint1) [Pista 2](#hint:door02_hint2) [Pista 3](#hint:door02_hint3) [Pista 4](#hint:door02_hint4) [Pista 5](#hint:door02_hint5)
+
+  Bien equipado, marchas al campo de batalla. ¡Por el poder y la gloria!\
+  Diviértete y buena suerte.\
+  por Krarilotus
+door02_hint1: |
+  Reclutar de inmediato una defensa básica con tus armas iniciales te dará tiempo suficiente para levantar tu economía después.
+door02_hint2: |
+  Sellar el corredor con una muralla o un foso sale muy barato.
+door02_hint3: |
+  La tierra de cultivo tiene más espacio del que crees. Al fin y al cabo, la producción de pan es muy lucrativa.
+door02_hint4: |
+  Hostigar la economía de tus enemigos los mantendrá a raya.
+door02_hint5: |
+  Las unidades de tus enemigos parecen sufrir una debilidad frente a los virotes de ballesta.

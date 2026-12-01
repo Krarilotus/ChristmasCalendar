@@ -175,7 +175,42 @@ config-sparse:
       config:
         layout:
           contents:
-            suggested-value: game-default
+            suggested-value: christmas-calendar
+        layouts:
+          christmas-calendar:
+            label:
+              contents:
+                suggested-value: {en: "A Crusader's Christmas"}
+            bindings:
+              custom-hotkeys:
+                camera:
+                  pan:
+                    up:
+                      contents:
+                        suggested-value: {scan: 17, mods: 0, extended: false}
+                    left:
+                      contents:
+                        suggested-value: {scan: 30, mods: 0, extended: false}
+                    down:
+                      contents:
+                        suggested-value: {scan: 31, mods: 0, extended: false}
+                    right:
+                      contents:
+                        suggested-value: {scan: 32, mods: 0, extended: false}
+                  cycle:
+                    signposts:
+                      contents:
+                        suggested-value: {scan: 31, mods: 4, extended: false}
+                menu:
+                  focus:
+                    armory:
+                      contents:
+                        suggested-value: {scan: 30, mods: 4, extended: false}
+                unit:
+                  stance:
+                    defensive:
+                      contents:
+                        suggested-value: {scan: 17, mods: 4, extended: false}
         bindings:
           smooth-zoom:
             in:
