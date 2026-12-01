@@ -16,9 +16,9 @@
 
 Красные подарки таят особый сюрприз и продолжают ваше путешествие...
 
-![Рождество крестоносца](trail/background.png)
+![Рождество крестоносца](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/trail/background.png)
 
-[![Дверь 1](doors/Door01/Door01_box.png)](#page:door01_story)
+[![Дверь 1](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door01/Door01_box.png)](#page:door01_story)
 
 ## Спасибо
 Снежные текстуры **Monsterfish**, Conquering Christmas, придают календарю зимний колорит. Monsterfish — автор и многих модулей, на которых работает календарь: Smooth Zoom, Smarter Walls, Improved Siegeengines, Improved Tunnelers, Outpost Control, Smarter Buildings, Smarter Pathing, Smarter Recruits, Gatehouse Fixes, Attack Move, Themed Buildings, Autosave, Build Over Workers и Map Editor Improvements.

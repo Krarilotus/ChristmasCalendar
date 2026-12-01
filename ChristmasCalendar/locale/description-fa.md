@@ -16,9 +16,9 @@
 
 هدیه‌های قرمز شگفتی ویژه‌ای در خود دارند و سفر شما را ادامه می‌دهند...
 
-![کریسمس صلیبی](trail/background.png)
+![کریسمس صلیبی](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/trail/background.png)
 
-[![در 1](doors/Door01/Door01_box.png)](#page:door01_story)
+[![در 1](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door01/Door01_box.png)](#page:door01_story)
 
 ## سپاس
 بافت‌های برفی **Monsterfish**، یعنی Conquering Christmas، حال‌وهوای زمستانی تقویم را می‌سازند. بسیاری از ماژول‌هایی که تقویم روی آن‌ها اجرا می‌شود هم ساختهٔ Monsterfish است: Smooth Zoom، Smarter Walls، Improved Siegeengines، Improved Tunnelers، Outpost Control، Smarter Buildings، Smarter Pathing، Smarter Recruits، Gatehouse Fixes، Attack Move، Themed Buildings، Autosave، Build Over Workers و Map Editor Improvements.

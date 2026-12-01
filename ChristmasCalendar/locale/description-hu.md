@@ -16,9 +16,9 @@ Minden napi frissítés ide hozza a nap ajándékát. Vajon mit rejt?
 
 A piros ajándékok különleges meglepetést tartogatnak, és folytatják utadat...
 
-![A keresztes karácsonya](trail/background.png)
+![A keresztes karácsonya](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/trail/background.png)
 
-[![1. ajtó](doors/Door01/Door01_box.png)](#page:door01_story)
+[![1. ajtó](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door01/Door01_box.png)](#page:door01_story)
 
 ## Köszönet
 **Monsterfish** havas textúrái, a Conquering Christmas, adják a naptár téli hangulatát. Monsterfish készítette azon modulok közül is sokat, amelyeken a naptár fut: Smooth Zoom, Smarter Walls, Improved Siegeengines, Improved Tunnelers, Outpost Control, Smarter Buildings, Smarter Pathing, Smarter Recruits, Gatehouse Fixes, Attack Move, Themed Buildings, Autosave, Build Over Workers és Map Editor Improvements.

@@ -16,9 +16,9 @@ Each day's update adds that day's present here. What might it hold?
 
 Red presents hold a special treat, and continue your journey...
 
-![A Crusader's Christmas](trail/background.png)
+![A Crusader's Christmas](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/trail/background.png)
 
-[![Door 1](doors/Door01/Door01_box.png)](#page:door01_story)
+[![Door 1](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door01/Door01_box.png)](#page:door01_story)
 
 ## Thanks
 **Monsterfish**'s snow textures, Conquering Christmas, give the calendar its winter flavour. Monsterfish also made many of the modules the calendar runs on: Smooth Zoom, Smarter Walls, Improved Siegeengines, Improved Tunnelers, Outpost Control, Smarter Buildings, Smarter Pathing, Smarter Recruits, Gatehouse Fixes, Attack Move, Themed Buildings, Autosave, Build Over Workers and Map Editor Improvements.

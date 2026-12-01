@@ -16,9 +16,9 @@ Jedes Tagesupdate bringt hier das Geschenk des Tages. Was mag darin sein?
 
 Rote Geschenke bergen eine besondere Überraschung und führen deine Reise weiter...
 
-![Weihnachtskreuzzug](trail/background.png)
+![Weihnachtskreuzzug](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/trail/background.png)
 
-[![Türchen 1](doors/Door01/Door01_box.png)](#page:door01_story)
+[![Türchen 1](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door01/Door01_box.png)](#page:door01_story)
 
 ## Danke
 Die Schneetexturen von **Monsterfish**, Conquering Christmas, geben dem Kalender sein winterliches Flair. Von Monsterfish stammen auch viele der Module, auf denen der Kalender läuft: Smooth Zoom, Smarter Walls, Improved Siegeengines, Improved Tunnelers, Outpost Control, Smarter Buildings, Smarter Pathing, Smarter Recruits, Gatehouse Fixes, Attack Move, Themed Buildings, Autosave, Build Over Workers und Map Editor Improvements.
