@@ -28,5 +28,8 @@
   "icon": {
     "available": 1,
     "won": 2
+  },
+  "buildable": {
+    "hunters_post": 1
   }
 }
