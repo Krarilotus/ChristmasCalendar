@@ -23,12 +23,12 @@
     }
   },
   "aic": {
-    "AttackTargetPolicy": "FewestTroops",
-    "AttackTargetCommitment": "PerAttack",
-    "RaidTargetPolicy": "Opportunistic",
-    "RaidGroupCount": 2,
+    "AttackTargetPolicy": "Inherit",
+    "AttackTargetCommitment": "Default",
+    "RaidTargetPolicy": "Native",
+    "RaidGroupCount": 1,
     "RaidRiskTolerance": "Medium",
-    "RaidFocus": "HighValue",
+    "RaidFocus": "Any",
     "WallDecoration": 10,
     "Unknown001": 0,
     "Unknown002": 0,

@@ -1,31 +1,31 @@
 {
   "lord": {
-    "StrengthMultiplier": 0.7,
+    "StrengthMultiplier": 1,
     "DotCount": 0,
     "DotColour": "None",
     "Type": "Europ"
   },
   "startTroops": {
     "normal": {
-      "Crossbowman": 3,
-      "Maceman": 3
+      "Crossbowman": 6,
+      "Maceman": 6
     },
     "crusader": {
-      "Crossbowman": 15,
-      "Maceman": 15
+      "Crossbowman": 30,
+      "Maceman": 30
     },
     "deathmatch": {
-      "Crossbowman": 3,
-      "Maceman": 3
+      "Crossbowman": 6,
+      "Maceman": 6
     }
   },
   "aic": {
-    "AttackTargetPolicy": "LowestPopulation",
-    "AttackTargetCommitment": "PerAttack",
-    "RaidTargetPolicy": "Opportunistic",
+    "AttackTargetPolicy": "Inherit",
+    "AttackTargetCommitment": "Default",
+    "RaidTargetPolicy": "Native",
     "RaidGroupCount": 1,
-    "RaidRiskTolerance": "High",
-    "RaidFocus": "Food",
+    "RaidRiskTolerance": "Medium",
+    "RaidFocus": "Any",
     "WallDecoration": 12,
     "Unknown001": 0,
     "Unknown002": 0,
@@ -75,7 +75,7 @@
     "MaxEquipment": 9,
     "MaxBeer": 1,
     "MaxResourceVariance": 8,
-    "RecruitGoldThreshold": 390,
+    "RecruitGoldThreshold": 260,
     "BlacksmithSetting": "Maces",
     "FletcherSetting": "Crossbows",
     "PoleturnerSetting": "Spears",
@@ -115,9 +115,9 @@
     "SortieUnitMelee": "Maceman",
     "DefDiggingUnitMax": 3,
     "DefDiggingUnit": "Maceman",
-    "RecruitInterval": 4,
-    "RecruitIntervalWeak": 4,
-    "RecruitIntervalStrong": 4,
+    "RecruitInterval": 2,
+    "RecruitIntervalWeak": 2,
+    "RecruitIntervalStrong": 2,
     "DefTotal": 45,
     "OuterPatrolGroupsCount": 2,
     "OuterPatrolGroupsMove": "True",
@@ -131,8 +131,8 @@
     "DefUnit6": "None",
     "DefUnit7": "None",
     "DefUnit8": "None",
-    "RaidUnitsBase": 6,
-    "RaidUnitsRandom": 5,
+    "RaidUnitsBase": 10,
+    "RaidUnitsRandom": 8,
     "RaidUnit1": "Maceman",
     "RaidUnit2": "None",
     "RaidUnit3": "None",
@@ -151,8 +151,8 @@
     "HarassingSiegeEngine8": "None",
     "HarassingSiegeEnginesMax": 3,
     "RaidRetargetDelay": 3,
-    "AttForceBase": 10,
-    "AttForceRandom": 4,
+    "AttForceBase": 16,
+    "AttForceRandom": 6,
     "AttForceSupportAllyThreshold": 5,
     "AttForceRallyPercentage": 50,
     "Unknown129": 100,

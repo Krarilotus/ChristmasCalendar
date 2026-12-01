@@ -2,6 +2,8 @@
 
 L'équilibrage du calendrier de l'Avent de Krarilotus : le jeu de base avec les corrections de bugs d'UCP2 Legacy et quelques petits changements.
 
+Lis d'abord la description de **A Crusader's Christmas**. Elle est aussi en ligne sur [GitHub](https://github.com/Krarilotus/ChristmasCalendar/tree/ucp3/ChristmasCalendar).
+
 - La forge coûte 100 pièces d'or au lieu de 200.
 - Les chevaliers ont 25000 points de vie au lieu de 20000, autant que les épéistes.
 - Les épéistes arabes meurent après 7 carreaux d'arbalète au lieu de 3.

@@ -2,6 +2,8 @@
 
 Krarilotus adventi naptárának játékegyensúlya: az alapjáték az UCP2 Legacy hibajavításaival és néhány apró változtatással.
 
+Először olvasd el az **A Crusader's Christmas** leírását. Online is elérhető a [GitHubon](https://github.com/Krarilotus/ChristmasCalendar/tree/ucp3/ChristmasCalendar).
+
 - A kovácsműhely 200 helyett 100 aranyba kerül.
 - A lovagoknak 20000 helyett 25000 életereje van, ugyanannyi, mint a kardforgatóknak.
 - Az arab kardforgatók 3 helyett 7 számszeríjtalálat után halnak meg.

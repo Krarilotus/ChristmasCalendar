@@ -1,6 +1,6 @@
 {
-  "name": "Phillip (hard)",
-  "description": "This is the behaviour for the hard difficulty Christmas Calendar for Phillip AIC Tactics: He chooses an opponent for each charge and commits for the length of the attack.",
+  "name": "Phillip",
+  "description": "This is the behaviour for the hard difficulty Christmas Calendar for Phillip",
   "author": "Krarilotus",
   "link": "https://github.com/Krarilotus/ChristmasCalendar",
   "version": "1.2.1",
@@ -14,6 +14,6 @@
     "lord": true,
     "startTroops": true,
     "lines": false,
-    "portrait": false
+    "portrait": true
   }
 }

@@ -1,28 +1,28 @@
 {
   "lord": {
-    "StrengthMultiplier": 0.68,
+    "StrengthMultiplier": 0.8,
     "DotCount": 2,
     "DotColour": "Yellow",
     "Type": "Europ"
   },
   "startTroops": {
     "normal": {
-      "Knight": 3,
-      "EuropArcher": 6
+      "Knight": 4,
+      "EuropArcher": 8
     },
     "crusader": {
-      "Knight": 15,
-      "EuropArcher": 26,
-      "Spearman": 4
+      "Knight": 20,
+      "EuropArcher": 34,
+      "Spearman": 6
     },
     "deathmatch": {
-      "Knight": 3,
-      "EuropArcher": 6
+      "Knight": 4,
+      "EuropArcher": 8
     }
   },
   "aic": {
-    "AttackTargetPolicy": "Random",
-    "AttackTargetCommitment": "PerAttack",
+    "AttackTargetPolicy": "Inherit",
+    "AttackTargetCommitment": "Default",
     "WallDecoration": 13,
     "Unknown001": 0,
     "Unknown002": 0,
@@ -72,7 +72,7 @@
     "MaxEquipment": 4,
     "MaxBeer": 7,
     "MaxResourceVariance": 6,
-    "RecruitGoldThreshold": 300,
+    "RecruitGoldThreshold": 240,
     "BlacksmithSetting": "Swords",
     "FletcherSetting": "Bows",
     "PoleturnerSetting": "Spears",
@@ -112,9 +112,9 @@
     "SortieUnitMelee": "Knight",
     "DefDiggingUnitMax": 8,
     "DefDiggingUnit": "Spearman",
-    "RecruitInterval": 3,
-    "RecruitIntervalWeak": 2,
-    "RecruitIntervalStrong": 2,
+    "RecruitInterval": 2,
+    "RecruitIntervalWeak": 1,
+    "RecruitIntervalStrong": 1,
     "DefTotal": 37,
     "OuterPatrolGroupsCount": 1,
     "OuterPatrolGroupsMove": "True",
@@ -128,8 +128,8 @@
     "DefUnit6": "None",
     "DefUnit7": "None",
     "DefUnit8": "None",
-    "RaidUnitsBase": 3,
-    "RaidUnitsRandom": 6,
+    "RaidUnitsBase": 4,
+    "RaidUnitsRandom": 8,
     "RaidUnit1": "Knight",
     "RaidUnit2": "None",
     "RaidUnit3": "None",
@@ -148,8 +148,8 @@
     "HarassingSiegeEngine8": "None",
     "HarassingSiegeEnginesMax": 2,
     "RaidRetargetDelay": 4,
-    "AttForceBase": 13,
-    "AttForceRandom": 22,
+    "AttForceBase": 16,
+    "AttForceRandom": 28,
     "AttForceSupportAllyThreshold": 40,
     "AttForceRallyPercentage": 40,
     "Unknown129": 100,

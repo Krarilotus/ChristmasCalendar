@@ -1,28 +1,32 @@
 # کریسمس صلیبی (A Crusader's Christmas)
 
-تقویم کریسمسی از نقشه‌های سناریوی تک‌نفره برای Stronghold Crusader Extreme، ساختهٔ Krarilotus. از ۱ دسامبر، هر در در روز خودش باز می‌شود، به شرطی که همهٔ درهای پیش از آن برده یا با یک مرغ رد شده باشند. هر در یک نقشه است با داستان خودش، یک تصویر کلی و راهنمایی‌ها.
+سالی یک بار دروازهٔ کهن دنیای Crusader با غژغژ باز می‌شود، و امسال در دسامبر کسی آن را نیمه‌باز گذاشته است. پشت آن بیست‌وپنج در منتظرند، و پشت هر در قلعه‌ای گرفتار. مار پیش از آن‌که حتی برسید برج اصلی شما را با خاک یکسان کرد، موش بوی فرصت را حس کرده، و صلاح‌الدین قسم می‌خورد که فقط برای برف آمده است. دوستتان امیر سپاهی به شما قرض داده است. سعی کنید آن را پس بدهید.
 
-سختی تقریباً از جایی شروع می‌شود که مسیر خود بازی تمام می‌شود و روزبه‌روز بیشتر می‌شود. درهای ۱، ۶، ۱۳، ۲۰، ۲۴ و ۲۵ یک داستان پیوسته را روایت می‌کنند؛ این نقشه‌ها فکر تاکتیکی بیشتری می‌خواهند و راهنمایی‌های بیشتری دارند.
+از ۱ دسامبر هر روز یک در دیگر باز می‌شود. نقشهٔ پشت آن را ببرید، یا با رشوهٔ یک مرغ رد شوید، تا در بعدی مال شما باشد. تقویم تقریباً از جایی شروع می‌شود که مسیر خود بازی تمام می‌شود و هر روز سخت‌تر می‌شود. هدیه‌های قرمز از نخستین در تا آخرین در یک داستان را روایت می‌کنند؛ زیرکی بیشتری می‌خواهند و راهنمایی‌های بیشتری دارند.
 
-## چطور بازی کنیم
-1. در لانچر **A Crusader's Christmas** و یک درجهٔ سختی را انتخاب کنید: داستانی، عادی (پیش‌فرض) یا سخت. افزونه‌های نقشه‌ها، هوش مصنوعی، توازن و تنظیمات همراه آن فعال می‌شوند.
-2. بازی Stronghold Crusader Extreme را اجرا کنید و مسیر Extreme را باز کنید. تقویم جای آن را می‌گیرد: هر در از روز خودش یک مأموریت در آنجاست. هر درجهٔ سختی پیشرفت خودش را دارد.
-3. پیش از شروع، داستان هر در را بخوانید: زیر **درها** روی شماره‌اش کلیک کنید. راهنمایی را فقط وقتی باز کنید که گیر کرده‌اید.
+## پیش از شروع
+در زبانهٔ **فروشگاه**، **A Crusader's Christmas: عادی** را انتخاب کنید و روی **نصب** بزنید؛ این کار درجهٔ عادی و همهٔ چیزهایی را که لازم دارد نصب می‌کند. برای بازی با درجهٔ **داستانی** یا **سخت** هم، این ردیف را با ▸ باز کنید و آن‌ها را هم نصب کنید. در **محتوا** هر بار فقط یک درجهٔ سختی را فعال کنید (هر کدام پیشرفت خودش را دارد)، سپس Stronghold Crusader Extreme را اجرا کنید و مسیر Extreme را باز کنید: تقویم جای آن را گرفته است.
 
-اگر نقشه‌ای حتی با راهنمایی‌ها خیلی سخت بود، آن را با یک مرغ رد کنید یا به درجهٔ داستانی بروید.
+پیش از بازی کردن هر در، داستانش را بخوانید. راهنمایی را فقط وقتی باز کنید که گیر کرده‌اید، و اگر نقشه‌ای باز هم شما را شکست داد، آن را با یک مرغ رد کنید یا به درجهٔ داستانی بروید.
+
+این صفحه به‌صورت آنلاین در [GitHub](https://github.com/Krarilotus/ChristmasCalendar/tree/ucp3/ChristmasCalendar) هم هست.
 
 ## درها
-هر در در روز خودش اینجا ظاهر می‌شود. ★ درهای داستانی را نشان می‌دهد.
+به‌روزرسانی هر روز هدیهٔ همان روز را اینجا اضافه می‌کند. چه چیزی در آن است؟
 
-[1 ★](#page:door01_story) [2](#page:door02_story) [3](#page:door03_story) [4](#page:door04_story) [5](#page:door05_story) [6 ★](#page:door06_story) [7](#page:door07_story) [8](#page:door08_story) [9](#page:door09_story) [10](#page:door10_story) [11](#page:door11_story) [12](#page:door12_story) [13 ★](#page:door13_story) [14](#page:door14_story) [15](#page:door15_story) [16](#page:door16_story) [17](#page:door17_story) [18](#page:door18_story) [19](#page:door19_story) [20 ★](#page:door20_story) [21](#page:door21_story) [22](#page:door22_story) [23](#page:door23_story) [24 ★](#page:door24_story) [25 ★](#page:door25_story)
+هدیه‌های قرمز شگفتی ویژه‌ای در خود دارند و سفر شما را ادامه می‌دهند...
 
-## از چه چیزهایی استفاده می‌کند
-- برف از **Conquering Christmas** ساختهٔ Monsterfish. تا وقتی تقویم فعال است، ظاهر همهٔ نقشه‌ها را تغییر می‌دهد.
-- توازن بازی از **A Crusader's Christmas: Balance**: بازی اصلی با رفع اشکال‌ها و چند تغییر کوچک که در توضیحاتش آمده‌اند.
-- لردهای تقویم برای هر درجهٔ سختی از **A Crusader's Christmas: AI**.
-- مسیر، کالاهای آغازین، اصلاحات و تنظیمات رابط کاربری تقویم از **A Crusader's Christmas: Settings**.
+![کریسمس صلیبی](trail/background.png)
+
+[![در 1](doors/Door01/Door01_box.png)](#page:door01_story)
 
 ## سپاس
+بافت‌های برفی **Monsterfish**، یعنی Conquering Christmas، حال‌وهوای زمستانی تقویم را می‌سازند. بسیاری از ماژول‌هایی که تقویم روی آن‌ها اجرا می‌شود هم ساختهٔ Monsterfish است: Smooth Zoom، Smarter Walls، Improved Siegeengines، Improved Tunnelers، Outpost Control، Smarter Buildings، Smarter Pathing، Smarter Recruits، Gatehouse Fixes، Attack Move، Themed Buildings، Autosave، Build Over Workers و Map Editor Improvements.
+
+**gynt** و **TheRedDaemon** چارچوب UCP3 و AI Swapper را ساخته‌اند. Custom Skirmish Trails، که مسیر تقویم را اجرا می‌کند، ساختهٔ gynt همراه با Monsterfish، Heroesflorian و Krarilotus است. Running Units، Citizens، Worker improvements، Auto market، Start Resources و Steam Multiplayer هم ساختهٔ gynt هستند، و Graphics API Replacer و Time Provider ساختهٔ TheRedDaemon.
+
+همچنین سپاس از **CIO** برای Rebalancer، از **Daniel Fleger (Samurai)** برای اصلاحات هوش مصنوعی، از **americanpotato** برای AutoClicker و از همهٔ مشارکت‌کنندگان UCP برای UCP2-Legacy و رفع اشکال‌های بازی.
+
 سپاس ویژه برای ایده‌ها، ترجمه‌ها و آزمایش‌ها از CIO، CrusaderPilaw، GRhin، Hawk، Shadowknight، DerZigeuner، Heroesflorian، Zenace، drawk، Kimberly، Corsair_89، sid، np123، Loaf Cat و همهٔ کسانی که کمک کردند.
 
 از Krarilotus

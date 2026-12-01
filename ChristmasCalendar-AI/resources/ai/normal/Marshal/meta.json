@@ -1,14 +1,11 @@
 {
   "name": "Marshal",
-  "description": "Normal difficulty of the Christmas Calendar for Marshal, derived from the hard AI AIC Tactics: He answers aggression and sends a single group to the nearest reachable target.",
+  "description": "This is the behaviour for the normal difficulty Christmas Calendar for Marshal",
   "author": "Krarilotus",
   "link": "https://github.com/Krarilotus/ChristmasCalendar",
   "version": "1.2.1",
   "defaultLang": "de",
-  "supportedLang": [
-    "de",
-    "en"
-  ],
+  "supportedLang": ["de", "en"],
   "switched": {
     "binks": false,
     "speech": false,
@@ -17,6 +14,6 @@
     "lord": true,
     "startTroops": true,
     "lines": false,
-    "portrait": false
+    "portrait": true
   }
 }

@@ -2,6 +2,8 @@
 
 Krarilotus 圣诞倒数日历的游戏平衡：带有 UCP2 Legacy 错误修复和少量小改动的原版游戏。
 
+请先阅读 **A Crusader's Christmas** 的说明。它也可以在 [GitHub](https://github.com/Krarilotus/ChristmasCalendar/tree/ucp3/ChristmasCalendar) 上在线查看。
+
 - 铁匠铺价格为 100 金币，而不是 200。
 - 骑士生命值为 25000，而不是 20000，与剑士相同。
 - 阿拉伯剑士被弩箭命中 7 次才会死亡，而不是 3 次。

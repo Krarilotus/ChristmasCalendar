@@ -1,6 +1,6 @@
 {
-  "name": "Frederick (hard)",
-  "description": "This is the behaviour for the hard difficulty Christmas Calendar for Frederick AIC Tactics: He prioritizes building and retaliates once the threat persists.",
+  "name": "Frederick",
+  "description": "This is the behaviour for the hard difficulty Christmas Calendar for Frederick",
   "author": "Krarilotus",
   "link": "https://github.com/Krarilotus/ChristmasCalendar",
   "version": "1.2.1",
@@ -14,6 +14,6 @@
     "lord": true,
     "startTroops": true,
     "lines": false,
-    "portrait": false
+    "portrait": true
   }
 }

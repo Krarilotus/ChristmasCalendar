@@ -20,12 +20,12 @@
     }
   },
   "aic": {
-    "AttackTargetPolicy": "LowestPopulation",
-    "AttackTargetCommitment": "PerAttack",
-    "RaidTargetPolicy": "Opportunistic",
+    "AttackTargetPolicy": "Inherit",
+    "AttackTargetCommitment": "Default",
+    "RaidTargetPolicy": "Native",
     "RaidGroupCount": 1,
-    "RaidRiskTolerance": "High",
-    "RaidFocus": "Food",
+    "RaidRiskTolerance": "Medium",
+    "RaidFocus": "Any",
     "WallDecoration": 12,
     "Unknown001": 0,
     "Unknown002": 0,

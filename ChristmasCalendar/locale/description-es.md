@@ -1,28 +1,32 @@
 # La Navidad del cruzado (A Crusader's Christmas)
 
-Un calendario de Adviento de mapas de escenario para un jugador de Stronghold Crusader Extreme, creado por Krarilotus. A partir del 1 de diciembre, cada puerta se abre en su día, en cuanto todas las anteriores estén ganadas o saltadas con una gallina. Cada puerta es un mapa con su propia historia, una imagen general y pistas.
+Una vez al año, el viejo portal al mundo de Crusader se abre con un crujido, y este diciembre alguien lo dejó entornado. Tras él esperan veinticinco puertas, y tras cada puerta, un castillo en apuros. La Serpiente arrasó tu torreón antes de que llegaras, la Rata huele una oportunidad y Saladino jura que solo vino por la nieve. Tu amigo el Emir te ha prestado un ejército. Intenta devolvérselo.
 
-La dificultad empieza más o menos donde termina la ruta del propio juego y sube día a día. Las puertas 1, 6, 13, 20, 24 y 25 cuentan una historia continua; esos mapas exigen más pensamiento táctico y traen más pistas.
+Desde el 1 de diciembre se abre una puerta más cada día. Gana el mapa que hay detrás, o cómprate el paso con una gallina, y la siguiente puerta es tuya. El calendario empieza más o menos donde termina la ruta del propio juego y se vuelve más difícil cada día. Los regalos rojos cuentan una sola historia, de la primera puerta a la última; exigen más astucia y traen más pistas.
 
-## Cómo jugar
-1. Elige **A Crusader's Christmas** en el launcher y una dificultad: Historia, Normal (por defecto) o Difícil. Con ella se activan los plugins de mapas, IA, equilibrio y ajustes.
-2. Inicia Stronghold Crusader Extreme y abre la ruta Extreme. El calendario la sustituye: cada puerta es allí una misión desde su día. Cada dificultad guarda su propio progreso.
-3. Lee la historia de una puerta antes de empezar: haz clic en su número bajo **Puertas**. Abre una pista solo si te atascas.
+## Antes de empezar
+En la pestaña **Tienda**, selecciona **A Crusader's Christmas: Normal** y pulsa **Instalar**: así se instala Normal con todo lo que necesita. Para jugar también en **Historia** o **Difícil**, despliega esa fila con ▸ e instálalas también. En **Contenido**, activa una sola dificultad a la vez (cada una guarda su propio progreso); después inicia Stronghold Crusader Extreme y abre la ruta Extreme: el calendario ha ocupado su lugar.
 
-Si un mapa sigue siendo demasiado difícil con las pistas, sáltalo con una gallina o cambia a Historia.
+Lee la historia de una puerta antes de jugarla. Abre una pista solo si te atascas, y si un mapa aún te vence, sáltalo con una gallina o cambia a Historia.
+
+Esta página también está en línea en [GitHub](https://github.com/Krarilotus/ChristmasCalendar/tree/ucp3/ChristmasCalendar).
 
 ## Puertas
-Cada puerta aparece aquí en su día. ★ marca las puertas de la historia.
+Cada actualización diaria añade aquí el regalo del día. ¿Qué contendrá?
 
-[1 ★](#page:door01_story) [2](#page:door02_story) [3](#page:door03_story) [4](#page:door04_story) [5](#page:door05_story) [6 ★](#page:door06_story) [7](#page:door07_story) [8](#page:door08_story) [9](#page:door09_story) [10](#page:door10_story) [11](#page:door11_story) [12](#page:door12_story) [13 ★](#page:door13_story) [14](#page:door14_story) [15](#page:door15_story) [16](#page:door16_story) [17](#page:door17_story) [18](#page:door18_story) [19](#page:door19_story) [20 ★](#page:door20_story) [21](#page:door21_story) [22](#page:door22_story) [23](#page:door23_story) [24 ★](#page:door24_story) [25 ★](#page:door25_story)
+Los regalos rojos guardan una sorpresa especial y continúan tu viaje...
 
-## Qué usa
-- **Conquering Christmas** de Monsterfish para la nieve. Cambia el aspecto de todos los mapas mientras el calendario está activo.
-- **A Crusader's Christmas: Balance**: el juego base con correcciones de errores y unos pocos cambios, que su descripción enumera.
-- **A Crusader's Christmas: AI**: los señores del calendario para cada dificultad.
-- **A Crusader's Christmas: Settings**: la ruta, los bienes iniciales, las correcciones y los ajustes de interfaz del calendario.
+![La Navidad del cruzado](trail/background.png)
+
+[![Puerta 1](doors/Door01/Door01_box.png)](#page:door01_story)
 
 ## Gracias
+Las texturas nevadas de **Monsterfish**, Conquering Christmas, dan al calendario su sabor invernal. Monsterfish también creó muchos de los módulos sobre los que funciona el calendario: Smooth Zoom, Smarter Walls, Improved Siegeengines, Improved Tunnelers, Outpost Control, Smarter Buildings, Smarter Pathing, Smarter Recruits, Gatehouse Fixes, Attack Move, Themed Buildings, Autosave, Build Over Workers y Map Editor Improvements.
+
+**gynt** y **TheRedDaemon** crearon el framework de UCP3 y AI Swapper. Custom Skirmish Trails, que hace funcionar la ruta del calendario, es obra de gynt con Monsterfish, Heroesflorian y Krarilotus. gynt también creó Running Units, Citizens, Worker improvements, Auto market, Start Resources y Steam Multiplayer, y TheRedDaemon, Graphics API Replacer y Time Provider.
+
+Gracias también a **CIO** por Rebalancer, a **Daniel Fleger (Samurai)** por correcciones de la IA, a **americanpotato** por AutoClicker y a todos los colaboradores de UCP por UCP2-Legacy y las correcciones de errores del juego.
+
 Gracias especialmente por las ideas, las traducciones y las pruebas a CIO, CrusaderPilaw, GRhin, Hawk, Shadowknight, DerZigeuner, Heroesflorian, Zenace, drawk, Kimberly, Corsair_89, sid, np123, Loaf Cat y a todos los que ayudaron.
 
 por Krarilotus

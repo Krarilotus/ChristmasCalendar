@@ -2,6 +2,8 @@
 
 El equilibrio del calendario de Adviento de Krarilotus: el juego base con las correcciones de errores de UCP2 Legacy y unos pocos cambios.
 
+Lee primero la descripción de **A Crusader's Christmas**. También está en línea en [GitHub](https://github.com/Krarilotus/ChristmasCalendar/tree/ucp3/ChristmasCalendar).
+
 - La herrería cuesta 100 de oro en lugar de 200.
 - Los caballeros tienen 25000 de vida en lugar de 20000, igual que los espadachines.
 - Los espadachines árabes mueren tras 7 virotes de ballesta en lugar de 3.

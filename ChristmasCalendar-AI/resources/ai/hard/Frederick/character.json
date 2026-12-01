@@ -21,13 +21,13 @@
     }
   },
   "aic": {
-    "AttackTargetPolicy": "LastAggressor",
-    "AttackTargetCommitment": "PerAttack",
+    "AttackTargetPolicy": "Inherit",
+    "AttackTargetCommitment": "Default",
     "SafeSiegePlacement": true,
-    "AttackActivation": "AfterProvocation",
+    "AttackActivation": "Immediate",
     "ProvocationRules": {
       "ThreatPower": 100,
-      "CombatTicks": 240,
+      "CombatTicks": 200,
       "LossPower": 100,
       "WindowTicks": 800
     },

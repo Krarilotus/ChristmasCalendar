@@ -1,28 +1,32 @@
 # Bir Haçlının Noeli (A Crusader's Christmas)
 
-Krarilotus'tan Stronghold Crusader Extreme için tek oyunculu senaryo haritalarından oluşan bir Noel takvimi. 1 Aralık'tan itibaren her kapı, önceki tüm kapılar kazanıldığında ya da bir tavukla atlandığında kendi gününde açılır. Her kapı kendi hikâyesi, genel görünüm resmi ve ipuçları olan bir haritadır.
+Crusader dünyasına açılan eski geçit yılda bir kez gıcırdayarak aralanır ve bu aralık ayında biri onu açık bırakmış. Ardında yirmi beş kapı bekliyor, her kapının ardında da başı dertte bir kale. Yılan, sen daha gelmeden ana kuleni yerle bir etti, Fare fırsat kokusu aldı, Selahaddin ise yalnızca kar için geldiğine yemin ediyor. Dostun Emir sana bir ordu ödünç verdi. Onu geri götürmeye çalış.
 
-Zorluk aşağı yukarı oyunun kendi seferinin bittiği yerde başlar ve her gün artar. 1, 6, 13, 20, 24 ve 25. kapılar kesintisiz bir hikâye anlatır; bu haritalar daha fazla taktik düşünce ister ve daha fazla ipucuyla gelir.
+1 Aralık'tan itibaren her gün bir kapı daha açılır. Ardındaki haritayı kazan ya da bir tavuk rüşvetiyle geç; sonraki kapı senin. Takvim aşağı yukarı oyunun kendi seferinin bittiği yerde başlar ve her gün zorlaşır. Kırmızı hediyeler ilk kapıdan sonuncusuna tek bir hikâye anlatır; daha fazla kurnazlık ister ve daha fazla ipucu getirir.
 
-## Nasıl oynanır
-1. Başlatıcıda **A Crusader's Christmas**'ı ve bir zorluk seç: Hikâye, Normal (varsayılan) ya da Zor. Haritalar, yapay zekâ, denge ve ayarlar eklentileri onunla birlikte etkinleşir.
-2. Stronghold Crusader Extreme'i başlat ve Extreme seferini aç. Takvim onun yerini alır: her kapı orada kendi gününden itibaren bir görevdir. Her zorluk kendi ilerlemesini tutar.
-3. Başlamadan önce kapının hikâyesini oku: **Kapılar** altında numarasına tıkla. Bir ipucunu yalnızca takıldığında aç.
+## Başlamadan önce
+**Mağaza** sekmesinde **A Crusader's Christmas: Normal** satırını seç ve **Kur**'a tıkla; bu, Normal'i ve gereken her şeyi kurar. **Hikâye** ya da **Zor** ile de oynamak istersen bu satırı ▸ ile aç ve onları da kur. **İçerik** bölümünde aynı anda yalnızca bir zorluğu etkinleştir (her biri kendi ilerlemesini tutar), ardından Stronghold Crusader Extreme'i başlat ve Extreme seferini aç: takvim onun yerini aldı.
 
-Bir harita ipuçlarıyla bile çok zorsa, onu bir tavukla atla ya da Hikâye zorluğuna geç.
+Bir kapıyı oynamadan önce hikâyesini oku. Bir ipucunu yalnızca takıldığında aç; bir harita yine de seni yenerse onu bir tavukla atla ya da Hikâye zorluğuna geç.
+
+Bu sayfa çevrimiçi olarak [GitHub](https://github.com/Krarilotus/ChristmasCalendar/tree/ucp3/ChristmasCalendar) üzerinde de bulunur.
 
 ## Kapılar
-Her kapı kendi gününde burada belirir. ★ hikâye kapılarını işaret eder.
+Her günlük güncelleme o günün hediyesini buraya ekler. İçinde ne olabilir?
 
-[1 ★](#page:door01_story) [2](#page:door02_story) [3](#page:door03_story) [4](#page:door04_story) [5](#page:door05_story) [6 ★](#page:door06_story) [7](#page:door07_story) [8](#page:door08_story) [9](#page:door09_story) [10](#page:door10_story) [11](#page:door11_story) [12](#page:door12_story) [13 ★](#page:door13_story) [14](#page:door14_story) [15](#page:door15_story) [16](#page:door16_story) [17](#page:door17_story) [18](#page:door18_story) [19](#page:door19_story) [20 ★](#page:door20_story) [21](#page:door21_story) [22](#page:door22_story) [23](#page:door23_story) [24 ★](#page:door24_story) [25 ★](#page:door25_story)
+Kırmızı hediyeler özel bir sürpriz saklar ve yolculuğunu sürdürür...
 
-## Neler kullanılıyor
-- Kar için Monsterfish'in **Conquering Christmas**'ı. Takvim etkin olduğu sürece tüm haritaların görünümünü değiştirir.
-- **A Crusader's Christmas: Balance**: hata düzeltmeleri ve birkaç küçük değişiklikle temel oyun; açıklamasında listelenir.
-- **A Crusader's Christmas: AI**: her zorluk için takvimin lordları.
-- **A Crusader's Christmas: Settings**: takvimin seferi, başlangıç malları, düzeltmeleri ve arayüz ayarları.
+![Bir Haçlının Noeli](trail/background.png)
+
+[![Kapı 1](doors/Door01/Door01_box.png)](#page:door01_story)
 
 ## Teşekkürler
+**Monsterfish**'in karlı kaplamaları, Conquering Christmas, takvime kış havasını verir. Takvimin üzerinde çalıştığı modüllerin birçoğunu da Monsterfish yaptı: Smooth Zoom, Smarter Walls, Improved Siegeengines, Improved Tunnelers, Outpost Control, Smarter Buildings, Smarter Pathing, Smarter Recruits, Gatehouse Fixes, Attack Move, Themed Buildings, Autosave, Build Over Workers ve Map Editor Improvements.
+
+UCP3 çatısını ve AI Swapper'ı **gynt** ve **TheRedDaemon** yaptı. Takvimin seferini çalıştıran Custom Skirmish Trails'i gynt; Monsterfish, Heroesflorian ve Krarilotus ile birlikte yaptı. Running Units, Citizens, Worker improvements, Auto market, Start Resources ve Steam Multiplayer da gynt'in, Graphics API Replacer ve Time Provider da TheRedDaemon'ın eseridir.
+
+Ayrıca Rebalancer için **CIO**'ya, yapay zekâ düzeltmeleri için **Daniel Fleger (Samurai)**'ye, AutoClicker için **americanpotato**'ya ve UCP2-Legacy ile oyun düzeltmeleri için UCP'ye katkıda bulunan herkese teşekkürler.
+
 Fikirler, çeviriler ve testler için özellikle CIO, CrusaderPilaw, GRhin, Hawk, Shadowknight, DerZigeuner, Heroesflorian, Zenace, drawk, Kimberly, Corsair_89, sid, np123, Loaf Cat ve yardım eden herkese teşekkürler.
 
 Krarilotus

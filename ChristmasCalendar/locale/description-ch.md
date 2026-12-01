@@ -1,28 +1,32 @@
 # 十字军的圣诞节（A Crusader's Christmas）
 
-Krarilotus 为 Stronghold Crusader Extreme 制作的单人场景地图圣诞倒数日历。从 12 月 1 日起，每扇门在当天开启，前提是之前的所有门都已获胜或用一只鸡跳过。每扇门都是一张地图，有自己的故事、一张全景图和提示。
+每年一次，通往《十字军东征》世界的古老大门会吱呀一声打开，而今年十二月，有人没把它关严。门后有二十五扇门在等着你，每扇门后都有一座陷入困境的城堡。你还没到，蛇就已经把你的主堡夷为平地；老鼠嗅到了机会；萨拉丁则发誓说他只是来看雪的。你的好友埃米尔借给你一支军队，尽量把它还回去吧。
 
-难度大约从游戏自带征程的结尾开始，并逐日上升。第 1、6、13、20、24、25 扇门讲述一个连贯的故事；这些地图需要更多战术思考，也附带更多提示。
+从 12 月 1 日起，每天多开启一扇门。赢下门后的地图，或者用一只鸡买路过关，下一扇门就归你了。日历大约从游戏自带征程的结尾开始，并且一天比一天难。红色礼物从第一扇门到最后一扇门讲述同一个故事；它们需要更多计谋，也附带更多提示。
 
-## 玩法
-1. 在启动器中选择 **A Crusader's Christmas** 和一个难度：剧情、普通（默认）或困难。地图、AI、平衡和设置插件会随之启用。
-2. 启动 Stronghold Crusader Extreme，打开 Extreme 征程。日历会取代它：每扇门从当天起都是其中的一个任务。每个难度都有自己的进度。
-3. 开始前先读一读这扇门的故事：在 **门** 下点击它的编号。只有卡关时才打开提示。
+## 开始之前
+在 **商店** 标签页中选中 **A Crusader's Christmas: 普通**，然后点击 **安装**：这会安装普通难度及其所需的一切。若还想玩 **剧情** 或 **困难**，请用 ▸ 展开这一行，并把它们也安装上。在 **内容** 中一次只启用一个难度（每个难度都有自己的进度），然后启动 Stronghold Crusader Extreme 并打开 Extreme 征程：日历已经取代了它。
 
-如果有了提示地图还是太难，就用一只鸡跳过它，或者换到剧情难度。
+玩一扇门之前，先读它的故事。只有卡关时才打开提示；如果地图还是打败了你，就用一只鸡跳过它，或者换到剧情难度。
+
+本页面也可以在 [GitHub](https://github.com/Krarilotus/ChristmasCalendar/tree/ucp3/ChristmasCalendar) 上在线查看。
 
 ## 门
-每扇门在当天出现在这里。★ 标记剧情门。
+每天的更新会在这里加入当天的礼物。里面会是什么呢？
 
-[1 ★](#page:door01_story) [2](#page:door02_story) [3](#page:door03_story) [4](#page:door04_story) [5](#page:door05_story) [6 ★](#page:door06_story) [7](#page:door07_story) [8](#page:door08_story) [9](#page:door09_story) [10](#page:door10_story) [11](#page:door11_story) [12](#page:door12_story) [13 ★](#page:door13_story) [14](#page:door14_story) [15](#page:door15_story) [16](#page:door16_story) [17](#page:door17_story) [18](#page:door18_story) [19](#page:door19_story) [20 ★](#page:door20_story) [21](#page:door21_story) [22](#page:door22_story) [23](#page:door23_story) [24 ★](#page:door24_story) [25 ★](#page:door25_story)
+红色礼物藏着特别的惊喜，并让你的旅程继续……
 
-## 使用的内容
-- Monsterfish 的 **Conquering Christmas** 带来雪景。日历启用时，它会改变所有地图的外观。
-- **A Crusader's Christmas: Balance**：带有错误修复和少量小改动的原版游戏，改动列在它的说明里。
-- **A Crusader's Christmas: AI**：日历各难度的领主。
-- **A Crusader's Christmas: Settings**：日历的征程、初始物资、修复和界面设置。
+![十字军的圣诞节](trail/background.png)
+
+[![第 1 扇门](doors/Door01/Door01_box.png)](#page:door01_story)
 
 ## 致谢
+**Monsterfish** 的雪景材质 Conquering Christmas 为日历带来了冬日风味。日历运行所依赖的许多模块也出自 Monsterfish 之手：Smooth Zoom、Smarter Walls、Improved Siegeengines、Improved Tunnelers、Outpost Control、Smarter Buildings、Smarter Pathing、Smarter Recruits、Gatehouse Fixes、Attack Move、Themed Buildings、Autosave、Build Over Workers 和 Map Editor Improvements。
+
+**gynt** 和 **TheRedDaemon** 制作了 UCP3 框架和 AI Swapper。运行日历征程的 Custom Skirmish Trails 由 gynt 与 Monsterfish、Heroesflorian 和 Krarilotus 共同制作。gynt 还制作了 Running Units、Citizens、Worker improvements、Auto market、Start Resources 和 Steam Multiplayer，TheRedDaemon 还制作了 Graphics API Replacer 和 Time Provider。
+
+同样感谢 **CIO** 制作 Rebalancer，**Daniel Fleger (Samurai)** 带来 AI 修复，**americanpotato** 制作 AutoClicker，以及所有 UCP 贡献者带来 UCP2-Legacy 和游戏错误修复。
+
 特别感谢 CIO、CrusaderPilaw、GRhin、Hawk、Shadowknight、DerZigeuner、Heroesflorian、Zenace、drawk、Kimberly、Corsair_89、sid、np123、Loaf Cat 以及所有提供帮助的人，感谢你们的创意、翻译和测试。
 
 作者：Krarilotus

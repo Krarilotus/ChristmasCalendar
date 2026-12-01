@@ -6,6 +6,11 @@ meta:
   version: 1.0.0
 config-sparse:
   modules:
+    files:
+      config:
+        map-availability-date:
+          contents:
+            suggested-value: '2026-12-25'
     smarter-walls:
       config:
         crenellationHeights:
@@ -126,7 +131,12 @@ config-sparse:
         diagnostics:
           log:
             contents:
-              suggested-value: true
+              suggested-value: false
+    aivloader:
+      config:
+        fair_castle_choice:
+          contents:
+            suggested-value: true
     interface-visual-fixes:
       config:
         ghost-objects:
@@ -135,130 +145,39 @@ config-sparse:
         ghost-objects-interval:
           contents:
             suggested-value: 10
-    building-overlays:
+        lobby-load:
+          contents:
+            suggested-value: true
+        lobby-map-descriptions:
+          contents:
+            suggested-value: true
+        distinct-dead-tree-sprites:
+          contents:
+            suggested-value: true
+        tower-door-height:
+          contents:
+            suggested-value: true
+        cliff-texture-direction:
+          contents:
+            suggested-value: true
+        clear-unique-building-preview:
+          contents:
+            suggested-value: true
+        building-preview-during-camera-movement:
+          contents:
+            suggested-value: true
+    full-minimap:
       config:
-        large_gatehouse:
-          enabled:
-            contents:
-              suggested-value: true
-          swap_sides:
-            contents:
-              suggested-value: false
-        drawing:
-          tile_by_tile:
-            contents:
-              suggested-value: true
-          hide_units:
-            contents:
-              suggested-value: true
-          flags_on_top:
-            contents:
-              suggested-value: true
-          back_flag_behind:
-            contents:
-              suggested-value: true
-        keep_entrance:
-          enabled:
-            contents:
-              suggested-value: true
-        flags:
-          follow_turn:
-            contents:
-              suggested-value: true
-          on_edges:
-            contents:
-              suggested-value: true
-        editor:
-          enabled:
-            contents:
-              suggested-value: false
-        mouse:
-          hover_only:
-            contents:
-              suggested-value: true
+        enabled:
+          contents:
+            suggested-value: true
     custom-hotkeys:
       config:
         layout:
           contents:
             suggested-value: game-default
         bindings:
-          custom-hotkeys:
-            camera:
-              cycle:
-                signposts:
-                  contents:
-                    suggested-value:
-                      extended: true
-                      mods: 0
-                      scan: 80
-              pan:
-                down:
-                  contents:
-                    suggested-value:
-                      extended: false
-                      mods: 0
-                      scan: 31
-                left:
-                  contents:
-                    suggested-value:
-                      extended: false
-                      mods: 0
-                      scan: 30
-                right:
-                  contents:
-                    suggested-value:
-                      extended: false
-                      mods: 0
-                      scan: 32
-                up:
-                  contents:
-                    suggested-value:
-                      extended: false
-                      mods: 0
-                      scan: 17
-            menu:
-              focus:
-                armory:
-                  contents:
-                    suggested-value:
-                      extended: true
-                      mods: 0
-                      scan: 75
-              open:
-                armory:
-                  contents:
-                    suggested-value:
-                      extended: false
-                      mods: 0
-                      scan: 45
-            unit:
-              stance:
-                defensive:
-                  contents:
-                    suggested-value:
-                      extended: true
-                      mods: 0
-                      scan: 72
-            view:
-              rotate-left:
-                contents:
-                  suggested-value:
-                    extended: false
-                    mods: 1
-                    scan: 30
-              rotate-right:
-                contents:
-                  suggested-value:
-                    extended: false
-                    mods: 1
-                    scan: 32
-              toggle-zoom:
-                contents:
-                  suggested-value:
-                    extended: false
-                    mods: 1
-                    scan: 17
-          resolution-based-zoom:
+          smooth-zoom:
             in:
               contents:
                 suggested-value:
@@ -269,12 +188,6 @@ config-sparse:
                 suggested-value:
                   wheel: down
                   mods: 0
-    resolution-based-zoom:
-      config:
-        reset:
-          resolution:
-            contents:
-              suggested-value: r1920x1080
     ucp2-legacy:
       config:
         o_restore_arabian_engineer_speech:
@@ -284,7 +197,7 @@ config-sparse:
         o_xtreme:
           enabled:
             contents:
-              suggested-value: false
+              suggested-value: true
         o_playercolor:
           contents:
             suggested-value:
@@ -314,11 +227,45 @@ config-sparse:
           enabled:
             contents:
               suggested-value: false
+        ai_buywood:
+          enabled:
+            contents:
+              suggested-value: true
+        ai_nosleep:
+          enabled:
+            contents:
+              suggested-value: true
+        ai_attackwave:
+          contents:
+            suggested-value:
+              enabled: true
+              sliderValue: 6
+        ai_recruitstate_initialtimer:
+          contents:
+            suggested-value:
+              enabled: true
+              sliderValue: 5
+        o_fix_rapid_deletion_bug:
+          enabled:
+            contents:
+              suggested-value: true
+        o_fix_map_sending:
+          enabled:
+            contents:
+              suggested-value: true
+        o_fast_placing:
+          enabled:
+            contents:
+              suggested-value: true
         o_default_multiplayer_speed:
           contents:
             suggested-value:
-              enabled: false
-              sliderValue: 40
+              enabled: true
+              sliderValue: 50
+        fix_apple_orchard_build_size:
+          enabled:
+            contents:
+              suggested-value: true
     startResources:
       config:
         startGold:
@@ -614,4 +561,669 @@ config-sparse:
             metalarmor:
               contents:
                 suggested-value: 0
-  plugins: {}
+    ai-ox-tethers:
+      config:
+        oxtethers:
+          enabled:
+            contents:
+              suggested-value: true
+          parameters:
+            maxOxTethers:
+              contents:
+                suggested-value: 10
+            maximumOxTethersPerQuarry:
+              contents:
+                suggested-value: 4
+            thresholdStoneLoad:
+              contents:
+                suggested-value: 8
+    aiv-troops-behaviour:
+      config:
+        enabled:
+          contents:
+            suggested-value: true
+        behavior:
+          enabled:
+            contents:
+              suggested-value: true
+          defaults:
+            InitialRole_Archer:
+              contents:
+                suggested-value: defend
+            Movement_Crossbowman:
+              contents:
+                suggested-value: hold
+            Movement_Pikeman:
+              contents:
+                suggested-value: hold
+            Movement_Swordsman:
+              contents:
+                suggested-value: patrol
+            Movement_Knight:
+              contents:
+                suggested-value: patrol
+            Movement_ArabianSwordsman:
+              contents:
+                suggested-value: patrol
+            InitialRole_Spearman:
+              contents:
+                suggested-value: dig
+            InitialRole_Pikeman:
+              contents:
+                suggested-value: dig
+            InitialRole_Slave:
+              contents:
+                suggested-value: dig
+    attack-move:
+      config:
+        waypoints:
+          always:
+            contents:
+              suggested-value: true
+          continue_move:
+            contents:
+              suggested-value: true
+        stacking:
+          alt:
+            contents:
+              suggested-value: true
+    improved-tunnelers:
+      config:
+        raids:
+          enabled:
+            contents:
+              suggested-value: true
+        denial:
+          contents:
+            suggested-value:
+              enabled: true
+              sliderValue: 100
+          message:
+            contents:
+              suggested-value: true
+        retarget:
+          enabled:
+            contents:
+              suggested-value: true
+          range:
+            contents:
+              suggested-value: 20
+        targets:
+          towers_and_gates:
+            contents:
+              suggested-value: true
+          under_buildings:
+            contents:
+              suggested-value: true
+        digging:
+          unselectable:
+            contents:
+              suggested-value: true
+          untargetable:
+            contents:
+              suggested-value: true
+          trap_proof:
+            contents:
+              suggested-value: true
+          overlay:
+            contents:
+              suggested-value: true
+        collapse:
+          enabled:
+            contents:
+              suggested-value: true
+          damage:
+            contents:
+              suggested-value: 1000
+          spread:
+            contents:
+              suggested-value: true
+          entrance_lost:
+            contents:
+              suggested-value: true
+          tiles_per_second:
+            contents:
+              suggested-value: 10
+          spread_radius:
+            contents:
+              suggested-value: 3
+          spread_damage:
+            contents:
+              suggested-value: 56
+        ui:
+          enabled:
+            contents:
+              suggested-value: true
+        terrain:
+          enabled:
+            contents:
+              suggested-value: true
+        stances:
+          enabled:
+            contents:
+              suggested-value: true
+        diagnostics:
+          enabled:
+            contents:
+              suggested-value: false
+    outpost-control:
+      config:
+        defenders:
+          enabled:
+            contents:
+              suggested-value: true
+          walls:
+            contents:
+              suggested-value: true
+          knights:
+            contents:
+              suggested-value: true
+        waves:
+          exact:
+            contents:
+              suggested-value: true
+          interval:
+            contents:
+              suggested-value: true
+        growth:
+          enabled:
+            contents:
+              suggested-value: true
+        jobs:
+          enabled:
+            contents:
+              suggested-value: true
+          variation:
+            contents:
+              suggested-value: 20
+        siege:
+          enabled:
+            contents:
+              suggested-value: true
+        retarget:
+          enabled:
+            contents:
+              suggested-value: true
+        diagnostics:
+          log:
+            contents:
+              suggested-value: false
+    smarter-buildings:
+      config:
+        doors:
+          dynamic:
+            contents:
+              suggested-value: true
+          storage:
+            contents:
+              suggested-value: true
+          unstuck:
+            contents:
+              suggested-value: true
+        repair:
+          button:
+            contents:
+              suggested-value: true
+          gold:
+            contents:
+              suggested-value: true
+          fire_blocks:
+            contents:
+              suggested-value: true
+          ai:
+            contents:
+              suggested-value: true
+          ai_damage:
+            contents:
+              suggested-value: 5
+        firemen:
+          spread:
+            contents:
+              suggested-value: true
+        blacksmith:
+          maces:
+            contents:
+              suggested-value: false
+        stables:
+          breed:
+            contents:
+              suggested-value: true
+          panel:
+            contents:
+              suggested-value: true
+          slowdown:
+            contents:
+              suggested-value: true
+        farms:
+          dairy_scrub:
+            contents:
+              suggested-value: true
+          ground_overlay:
+            contents:
+              suggested-value: true
+          keep_cows:
+            contents:
+              suggested-value: true
+        hunters:
+          tannery:
+            contents:
+              suggested-value: true
+        ai:
+          decorations:
+            contents:
+              suggested-value: true
+    smarter-gatehouses:
+      config:
+        walls:
+          assassins_climb:
+            contents:
+              suggested-value: true
+        pathing:
+          enemy_gates_closed:
+            contents:
+              suggested-value: true
+          remember_blocked:
+            contents:
+              suggested-value: true
+        detection:
+          centred:
+            contents:
+              suggested-value: true
+          reachable_only:
+            contents:
+              suggested-value: true
+    smarter-pathing:
+      config:
+        assassinsResume:
+          contents:
+            suggested-value: true
+        assassinsShortcut:
+          contents:
+            suggested-value: true
+        workersUnstuck:
+          contents:
+            suggested-value: true
+        workersJobsUnstuck:
+          contents:
+            suggested-value: true
+        ignoreQuarryPiles:
+          contents:
+            suggested-value: true
+        rebuildLimit:
+          contents:
+            suggested-value: true
+    smarter-recruits:
+      config:
+        horse_archers:
+          shoot_on_the_way:
+            contents:
+              suggested-value: true
+          ride_on:
+            contents:
+              suggested-value: true
+        rally:
+          keep_new_orders:
+            contents:
+              suggested-value: true
+          fight_on_the_way:
+            contents:
+              suggested-value: true
+          follow_changes:
+            contents:
+              suggested-value: true
+          run_when_aggressive:
+            contents:
+              suggested-value: true
+          terrain_speed:
+            contents:
+              suggested-value: true
+          monks_fix:
+            contents:
+              suggested-value: true
+          buttons:
+            contents:
+              suggested-value: true
+        stance:
+          button:
+            contents:
+              suggested-value: true
+          start:
+            contents:
+              suggested-value: defensive
+    automarket:
+      config:
+        ui:
+          buySellSliders:
+            scrollWheel:
+              invert:
+                contents:
+                  suggested-value: true
+    workers:
+      config:
+        workercounts:
+          church:
+            value:
+              contents:
+                suggested-value: true
+          cathedral:
+            value:
+              contents:
+                suggested-value: true
+    build-over-workers:
+      config:
+        buildings:
+          contents:
+            suggested-value: true
+        walls:
+          contents:
+            suggested-value: true
+        allies:
+          contents:
+            suggested-value: true
+    gatehouse-capture-fix:
+      config:
+        living_gatehouse_occupants:
+          contents:
+            suggested-value: true
+    hunter-targeting-fix:
+      config:
+        hunter_targeting:
+          contents:
+            suggested-value: true
+    fixed-engineers:
+      config:
+        siege_target_stop:
+          contents:
+            suggested-value: true
+        crew_lifecycle:
+          contents:
+            suggested-value: true
+    hopfarm-limit-fix:
+      config:
+        enabled:
+          contents:
+            suggested-value: true
+    worker-delivery-fix:
+      config:
+        reachable_delivery:
+          contents:
+            suggested-value: true
+    scenario-settings-fix:
+      config:
+        map_settings:
+          contents:
+            suggested-value: true
+    audio-fixes:
+      config:
+        startup-sfx-volume:
+          contents:
+            suggested-value: true
+        video-fx-volume:
+          contents:
+            suggested-value: true
+        positional-audio:
+          contents:
+            suggested-value: true
+    themed-buildings:
+      config:
+        enabled:
+          contents:
+            suggested-value: true
+        preview:
+          contents:
+            suggested-value: true
+    timeprovider:
+      config:
+        limiterType:
+          contents:
+            suggested-value: fixedFpsFloor
+        maxNumberOfActionsPerLoop:
+          contents:
+            suggested-value: 900
+        minFramesPerSecond:
+          contents:
+            suggested-value: 20
+    autosave:
+      config:
+        enabled:
+          contents:
+            suggested-value: true
+        delete_after_days:
+          contents:
+            suggested-value: 7
+    map-editor-improvements:
+      config:
+        counts:
+          enabled:
+            contents:
+              suggested-value: true
+        trees:
+          growth_from_brush:
+            contents:
+              suggested-value: true
+          apple:
+            contents:
+              suggested-value: true
+          shrubs:
+            contents:
+              suggested-value: true
+          felled:
+            contents:
+              suggested-value: true
+          no_shrub_stacking:
+            contents:
+              suggested-value: true
+          preview:
+            contents:
+              suggested-value: true
+          random_mix:
+            contents:
+              suggested-value: true
+          obstacles:
+            contents:
+              suggested-value: true
+          rocks_and_water:
+            contents:
+              suggested-value: true
+          spread_order:
+            contents:
+              suggested-value: true
+          spread_outlines:
+            contents:
+              suggested-value: true
+        textures:
+          gravel_and_iron:
+            contents:
+              suggested-value: true
+          mask:
+            contents:
+              suggested-value: true
+          mask_by_type:
+            contents:
+              suggested-value: true
+        water:
+          decorations:
+            contents:
+              suggested-value: true
+          foam_on_sea:
+            contents:
+              suggested-value: true
+        rocks:
+          signpost:
+            contents:
+              suggested-value: true
+          random_preview:
+            contents:
+              suggested-value: true
+          variants:
+            contents:
+              suggested-value: true
+          invisible:
+            contents:
+              suggested-value: true
+          erase_invisible:
+            contents:
+              suggested-value: true
+          remove_lost:
+            contents:
+              suggested-value: true
+        heights:
+          max_height:
+            contents:
+              suggested-value: true
+          tool_options:
+            contents:
+              suggested-value: true
+        castle:
+          building_counts:
+            contents:
+              suggested-value: true
+          tower_ruins:
+            contents:
+              suggested-value: true
+          tunnel_and_tents:
+            contents:
+              suggested-value: true
+          statues_and_shrines:
+            contents:
+              suggested-value: true
+          barrier:
+            contents:
+              suggested-value: true
+          several_keeps:
+            contents:
+              suggested-value: true
+          several_storage_and_recruitment:
+            contents:
+              suggested-value: true
+          tower_engines_anywhere:
+            contents:
+              suggested-value: true
+          keep_parts:
+            contents:
+              suggested-value: true
+          all_players:
+            contents:
+              suggested-value: true
+          player_zero:
+            contents:
+              suggested-value: true
+          keep_ground:
+            contents:
+              suggested-value: true
+          rotation:
+            contents:
+              suggested-value: true
+          unit_colour:
+            contents:
+              suggested-value: true
+          keep_crests:
+            contents:
+              suggested-value: true
+          wall_tools:
+            contents:
+              suggested-value: true
+          all_keeps:
+            contents:
+              suggested-value: true
+          damaged_walls:
+            contents:
+              suggested-value: true
+          variant_panels:
+            contents:
+              suggested-value: true
+          ruined_cathedral:
+            contents:
+              suggested-value: true
+          moat_kinds:
+            contents:
+              suggested-value: true
+          moat_on_marsh:
+            contents:
+              suggested-value: true
+          moat_removal_keeps_ground:
+            contents:
+              suggested-value: true
+        herds:
+          panel:
+            contents:
+              suggested-value: true
+          bird_bins:
+            contents:
+              suggested-value: true
+          animal_bin:
+            contents:
+              suggested-value: true
+          group_warning:
+            contents:
+              suggested-value: true
+        brushes:
+          full_shape:
+            contents:
+              suggested-value: true
+        undo:
+          enabled:
+            contents:
+              suggested-value: true
+        pipette:
+          enabled:
+            contents:
+              suggested-value: true
+        eraser:
+          choice:
+            contents:
+              suggested-value: true
+          seagulls:
+            contents:
+              suggested-value: true
+        map_settings:
+          show_locked:
+            contents:
+              suggested-value: true
+          menu:
+            contents:
+              suggested-value: true
+          size_refresh:
+            contents:
+              suggested-value: true
+          camera_edge:
+            contents:
+              suggested-value: true
+        menu:
+          always_update:
+            contents:
+              suggested-value: true
+          compass:
+            contents:
+              suggested-value: true
+          compass_turn:
+            contents:
+              suggested-value: true
+          dust_clouds:
+            contents:
+              suggested-value: true
+        grid:
+          outside_editor:
+            contents:
+              suggested-value: true
+          flattened_only:
+            contents:
+              suggested-value: true
+          hide_in_v_view:
+            contents:
+              suggested-value: true
+          rotation_lines:
+            contents:
+              suggested-value: true
+          mine_boxes:
+            contents:
+              suggested-value: true
+          enabled:
+            contents:
+              suggested-value: true
+  plugins:
+    ConqueringChristmas:
+      config:
+        snowfall:
+          contents:
+            suggested-value: true

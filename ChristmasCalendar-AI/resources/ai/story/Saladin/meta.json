@@ -1,14 +1,11 @@
 {
   "name": "Saladin (ez)",
-  "description": "Story difficulty of the Christmas Calendar for Saladin, derived from the hard AI AIC Tactics: He coordinates follow-up attacks and divides cavalry raids among valuable targets.",
+  "description": "This is the behaviour for the story difficulty Christmas Calendar for Saladin",
   "author": "Krarilotus",
   "link": "https://github.com/Krarilotus/ChristmasCalendar",
   "version": "1.2.1",
   "defaultLang": "de",
-  "supportedLang": [
-    "de",
-    "en"
-  ],
+  "supportedLang": ["de", "en"],
   "switched": {
     "binks": false,
     "speech": false,
@@ -17,6 +14,6 @@
     "lord": true,
     "startTroops": true,
     "lines": false,
-    "portrait": false
+    "portrait": true
   }
 }

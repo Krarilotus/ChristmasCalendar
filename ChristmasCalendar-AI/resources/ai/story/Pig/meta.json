@@ -1,14 +1,11 @@
 {
   "name": "Pig (ez)",
-  "description": "Story difficulty of the Christmas Calendar for Pig, derived from the hard AI AIC Tactics: He keeps his food raiders together and presses the attack under fire.",
+  "description": "This is the behaviour for the story difficulty Christmas Calendar for Pig",
   "author": "Krarilotus",
   "link": "https://github.com/Krarilotus/ChristmasCalendar",
   "version": "1.2.1",
   "defaultLang": "de",
-  "supportedLang": [
-    "de",
-    "en"
-  ],
+  "supportedLang": ["de", "en"],
   "switched": {
     "binks": false,
     "speech": false,
@@ -17,6 +14,6 @@
     "lord": true,
     "startTroops": true,
     "lines": false,
-    "portrait": false
+    "portrait": true
   }
 }

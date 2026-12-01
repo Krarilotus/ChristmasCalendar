@@ -1,30 +1,30 @@
 {
   "lord": {
-    "StrengthMultiplier": 0.84,
+    "StrengthMultiplier": 1.2,
     "DotCount": 2,
     "DotColour": "Blue",
     "Type": "Europ"
   },
   "startTroops": {
     "normal": {
-      "Monk": 3,
-      "EuropArcher": 3
+      "Monk": 6,
+      "EuropArcher": 6
     },
     "crusader": {
-      "Monk": 12,
-      "EuropArcher": 24
+      "Monk": 24,
+      "EuropArcher": 48
     },
     "deathmatch": {
-      "Monk": 3,
-      "EuropArcher": 3
+      "Monk": 6,
+      "EuropArcher": 6
     }
   },
   "aic": {
     "AttackTargetPolicy": "Inherit",
-    "AttackTargetCommitment": "PerAttack",
-    "RaidTargetPolicy": "NearestReachable",
+    "AttackTargetCommitment": "Default",
+    "RaidTargetPolicy": "Native",
     "RaidGroupCount": 1,
-    "RaidRiskTolerance": "Low",
+    "RaidRiskTolerance": "Medium",
     "WallDecoration": 13,
     "Unknown001": 0,
     "Unknown002": 0,
@@ -74,7 +74,7 @@
     "MaxEquipment": 12,
     "MaxBeer": 5,
     "MaxResourceVariance": 3,
-    "RecruitGoldThreshold": 1575,
+    "RecruitGoldThreshold": 1050,
     "BlacksmithSetting": "Swords",
     "FletcherSetting": "Bows",
     "PoleturnerSetting": "Spears",
@@ -114,9 +114,9 @@
     "SortieUnitMelee": "Monk",
     "DefDiggingUnitMax": 8,
     "DefDiggingUnit": "EuropArcher",
-    "RecruitInterval": 2,
-    "RecruitIntervalWeak": 2,
-    "RecruitIntervalStrong": 2,
+    "RecruitInterval": 0,
+    "RecruitIntervalWeak": 0,
+    "RecruitIntervalStrong": 0,
     "DefTotal": 34,
     "OuterPatrolGroupsCount": 1,
     "OuterPatrolGroupsMove": "True",
@@ -130,8 +130,8 @@
     "DefUnit6": "None",
     "DefUnit7": "None",
     "DefUnit8": "None",
-    "RaidUnitsBase": 14,
-    "RaidUnitsRandom": 7,
+    "RaidUnitsBase": 24,
+    "RaidUnitsRandom": 12,
     "RaidUnit1": "Monk",
     "RaidUnit2": "Monk",
     "RaidUnit3": "EuropArcher",
@@ -150,8 +150,8 @@
     "HarassingSiegeEngine8": "None",
     "HarassingSiegeEnginesMax": 10,
     "RaidRetargetDelay": 3,
-    "AttForceBase": 53,
-    "AttForceRandom": 18,
+    "AttForceBase": 89,
+    "AttForceRandom": 30,
     "AttForceSupportAllyThreshold": 45,
     "AttForceRallyPercentage": 45,
     "Unknown129": 100,

@@ -21,10 +21,10 @@
   },
   "aic": {
     "AttackTargetPolicy": "Inherit",
-    "AttackTargetCommitment": "PerAttack",
-    "RaidTargetPolicy": "NearestReachable",
+    "AttackTargetCommitment": "Default",
+    "RaidTargetPolicy": "Native",
     "RaidGroupCount": 1,
-    "RaidRiskTolerance": "Low",
+    "RaidRiskTolerance": "Medium",
     "WallDecoration": 13,
     "Unknown001": 0,
     "Unknown002": 0,

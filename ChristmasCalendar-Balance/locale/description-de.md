@@ -2,6 +2,8 @@
 
 Die Spielbalance des Weihnachtskalenders von Krarilotus: das Originalspiel mit den Fehlerbehebungen von UCP2 Legacy und wenigen kleinen Änderungen.
 
+Lies zuerst die Beschreibung von **Weihnachtskreuzzug (A Crusader's Christmas)**. Sie steht auch online auf [GitHub](https://github.com/Krarilotus/ChristmasCalendar/tree/ucp3/ChristmasCalendar).
+
 - Die Schmiede kostet 100 Gold statt 200.
 - Ritter haben 25000 Lebenspunkte statt 20000, so viele wie Schwertkämpfer.
 - Arabische Schwertkämpfer sterben nach 7 Armbrusttreffern statt nach 3.

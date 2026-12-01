@@ -2,6 +2,8 @@
 
 Krarilotus'un Noel takviminin oyun dengesi: UCP2 Legacy hata düzeltmeleri ve birkaç küçük değişiklikle temel oyun.
 
+Önce **A Crusader's Christmas** açıklamasını oku. Açıklama çevrimiçi olarak [GitHub](https://github.com/Krarilotus/ChristmasCalendar/tree/ucp3/ChristmasCalendar) üzerinde de bulunur.
+
 - Demirhane 200 yerine 100 altın tutar.
 - Şövalyelerin canı 20000 yerine 25000'dir, kılıççılarla aynı.
 - Arap kılıççılar 3 yerine 7 arbalet isabetinden sonra ölür.

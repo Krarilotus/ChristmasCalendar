@@ -1,6 +1,6 @@
 {
-  "name": "Sultan (hard)",
-  "description": "This is the behaviour for the hard difficulty Christmas Calendar for Sultan AIC Tactics: He waits for sustained provocation before committing to a counterattack.",
+  "name": "Sultan",
+  "description": "This is the behaviour for the hard difficulty Christmas Calendar for Sultan",
   "author": "Krarilotus",
   "link": "https://github.com/Krarilotus/ChristmasCalendar",
   "version": "1.2.1",
@@ -14,6 +14,6 @@
     "lord": true,
     "startTroops": true,
     "lines": false,
-    "portrait": false
+    "portrait": true
   }
 }

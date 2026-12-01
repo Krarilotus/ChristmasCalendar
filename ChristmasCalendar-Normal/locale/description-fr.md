@@ -1,3 +1,5 @@
 # Le Noël du croisé : Normal
 
-Difficulté Normal pour A Crusader's Christmas : des seigneurs IA aux vagues d'attaque et aux raids un peu plus petits, au recrutement un peu plus lent et un peu plus faibles qu'en Difficile.
+Difficulté Normal pour A Crusader's Christmas : chaque seigneur IA est réglé à la main pour cette difficulté.
+
+Lis d'abord la description de **A Crusader's Christmas**. Elle est aussi en ligne sur [GitHub](https://github.com/Krarilotus/ChristmasCalendar/tree/ucp3/ChristmasCalendar).

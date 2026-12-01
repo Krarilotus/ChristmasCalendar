@@ -1,3 +1,5 @@
 # Рождество крестоносца: Обычная
 
-Сложность «Обычная» для A Crusader's Christmas: ИИ-лорды с чуть меньшими волнами атак и набегами, чуть более медленным наймом и чуть слабее, чем на Сложной.
+Сложность «Обычная» для A Crusader's Christmas: каждый ИИ-лорд вручную настроен под эту сложность.
+
+Сначала прочтите описание **A Crusader's Christmas**. Оно есть и онлайн на [GitHub](https://github.com/Krarilotus/ChristmasCalendar/tree/ucp3/ChristmasCalendar).

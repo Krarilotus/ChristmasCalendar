@@ -1,6 +1,6 @@
 {
   "lord": {
-    "StrengthMultiplier": 0.94,
+    "StrengthMultiplier": 1.1,
     "DotCount": 1,
     "DotColour": "Blue",
     "Type": "Arab"
@@ -8,28 +8,28 @@
   "startTroops": {
     "normal": {
       "FireThrower": 2,
-      "ArabArcher": 8
+      "ArabArcher": 10
     },
     "crusader": {
-      "FireThrower": 8,
-      "ArabArcher": 36,
-      "ArabSwordsman": 4,
-      "HorseArcher": 12
+      "FireThrower": 10,
+      "ArabArcher": 48,
+      "ArabSwordsman": 6,
+      "HorseArcher": 16
     },
     "deathmatch": {
       "FireThrower": 2,
-      "ArabArcher": 8
+      "ArabArcher": 10
     }
   },
   "aic": {
-    "AttackTargetPolicy": "LowestCombatPower",
-    "AttackTargetCommitment": "PerAttack",
-    "AttackPreparation": "DuringAttack",
+    "AttackTargetPolicy": "Inherit",
+    "AttackTargetCommitment": "Default",
+    "AttackPreparation": "Native",
     "SafeSiegePlacement": true,
-    "RaidTargetPolicy": "Opportunistic",
-    "RaidGroupCount": 2,
-    "RaidRiskTolerance": "High",
-    "RaidFocus": "Industry",
+    "RaidTargetPolicy": "Native",
+    "RaidGroupCount": 1,
+    "RaidRiskTolerance": "Medium",
+    "RaidFocus": "Any",
     "WallDecoration": 13,
     "Unknown001": 0,
     "Unknown002": 0,
@@ -79,7 +79,7 @@
     "MaxEquipment": 6,
     "MaxBeer": 5,
     "MaxResourceVariance": 8,
-    "RecruitGoldThreshold": 431,
+    "RecruitGoldThreshold": 345,
     "BlacksmithSetting": "Both",
     "FletcherSetting": "Crossbows",
     "PoleturnerSetting": "Spears",
@@ -119,9 +119,9 @@
     "SortieUnitMelee": "Maceman",
     "DefDiggingUnitMax": 10,
     "DefDiggingUnit": "Maceman",
-    "RecruitInterval": 2,
-    "RecruitIntervalWeak": 2,
-    "RecruitIntervalStrong": 1,
+    "RecruitInterval": 1,
+    "RecruitIntervalWeak": 1,
+    "RecruitIntervalStrong": 0,
     "DefTotal": 175,
     "OuterPatrolGroupsCount": 0,
     "OuterPatrolGroupsMove": "False",
@@ -135,8 +135,8 @@
     "DefUnit6": "ArabArcher",
     "DefUnit7": "ArabArcher",
     "DefUnit8": "HorseArcher",
-    "RaidUnitsBase": 6,
-    "RaidUnitsRandom": 3,
+    "RaidUnitsBase": 8,
+    "RaidUnitsRandom": 4,
     "RaidUnit1": "Knight",
     "RaidUnit2": "None",
     "RaidUnit3": "None",
@@ -155,8 +155,8 @@
     "HarassingSiegeEngine8": "None",
     "HarassingSiegeEnginesMax": 4,
     "RaidRetargetDelay": 4,
-    "AttForceBase": 100,
-    "AttForceRandom": 19,
+    "AttForceBase": 125,
+    "AttForceRandom": 24,
     "AttForceSupportAllyThreshold": 25,
     "AttForceRallyPercentage": 70,
     "Unknown129": 100,

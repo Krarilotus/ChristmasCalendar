@@ -1,6 +1,6 @@
 {
-  "name": "Snake (hard)",
-  "description": "This is the behaviour for the hard difficulty Christmas Calendar for Snake AIC Tactics: He sends small groups after exposed industry across enemy lines.",
+  "name": "Snake",
+  "description": "This is the behaviour for the hard difficulty Christmas Calendar for Snake",
   "author": "Krarilotus",
   "link": "https://github.com/Krarilotus/ChristmasCalendar",
   "version": "1.2.1",
@@ -14,6 +14,6 @@
     "lord": true,
     "startTroops": true,
     "lines": false,
-    "portrait": false
+    "portrait": true
   }
 }

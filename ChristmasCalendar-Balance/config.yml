@@ -7,6 +7,30 @@ config-sparse:
             suggested-value: ucp/plugins/ChristmasCalendar-Balance-*/resources/balance/calendar.json
     running-units:
       config:
+        macemen:
+          running:
+            general:
+              contents:
+                suggested-value: true
+            ai:
+              contents:
+                suggested-value: aic_walk_if_not_defined
+        slaves:
+          running:
+            general:
+              contents:
+                suggested-value: true
+            ai:
+              contents:
+                suggested-value: aic_walk_if_not_defined
+        slingers:
+          running:
+            general:
+              contents:
+                suggested-value: true
+            ai:
+              contents:
+                suggested-value: aic_walk_if_not_defined
         spearmen:
           running:
             general:
@@ -50,11 +74,6 @@ config-sparse:
           enabled:
             contents:
               suggested-value: true
-        o_firecooldown:
-          contents:
-            suggested-value:
-              enabled: false
-              sliderValue: 2000
         o_healer:
           enabled:
             contents:
@@ -71,10 +90,6 @@ config-sparse:
           enabled:
             contents:
               suggested-value: true
-        fix_apple_orchard_build_size:
-          enabled:
-            contents:
-              suggested-value: false
         o_change_siege_engine_spawn_position_catapult:
           enabled:
             contents:

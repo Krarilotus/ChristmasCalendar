@@ -21,9 +21,9 @@
     }
   },
   "aic": {
-    "AttackTargetPolicy": "LastAggressor",
-    "AttackTargetCommitment": "PerAttack",
-    "RaidTargetPolicy": "NearestReachable",
+    "AttackTargetPolicy": "Inherit",
+    "AttackTargetCommitment": "Default",
+    "RaidTargetPolicy": "Native",
     "RaidGroupCount": 1,
     "RaidRiskTolerance": "Medium",
     "WallDecoration": 13,

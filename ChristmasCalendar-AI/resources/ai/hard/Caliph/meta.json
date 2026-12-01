@@ -1,6 +1,6 @@
 {
-  "name": "Caliph (hard)",
-  "description": "This is the behaviour for the hard difficulty Christmas Calendar for Caliph AIC Tactics: He hounds a single opponent and sends several groups after food production.",
+  "name": "Caliph",
+  "description": "This is the behaviour for the hard difficulty Christmas Calendar for Caliph",
   "author": "Krarilotus",
   "link": "https://github.com/Krarilotus/ChristmasCalendar",
   "version": "1.2.1",
@@ -14,6 +14,6 @@
     "lord": true,
     "startTroops": true,
     "lines": false,
-    "portrait": false
+    "portrait": true
   }
 }
