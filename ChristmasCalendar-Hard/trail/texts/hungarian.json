@@ -26,6 +26,18 @@
       "text_description_line_07": "az oázis!",
       "text_description_line_08": "",
       "scenario_briefing": "A Seriff meghívott egy meccsre. Felülről nézve ez a kis föld egyszerűnek tűnik. Jobbról és balról egy-egy Szultán magasodik föléd, a hegyeken át pedig egyetlen szoros vezet a Seriff várához. Ez az egyetlen út, amelyen az ellenségeid elérhetnek, és úgy tűnik, bármelyik pillanatban lecsaphatnak. Mezítláb érkeztél, a gazdaságod pedig a puszta minimum. Siess, tűnj el a homokból, mielőtt megmarnak a kígyók, és húzz bele, irány az oázis!"
+    },
+    "door03": {
+      "mission_name": "3. ajtó",
+      "text_description_line_01": "Ezek az állatok (meg Frigyes) elfoglalták a",
+      "text_description_line_02": "területet, és elrabolták legjobb mestereinket.",
+      "text_description_line_03": "Mindegyikükre szükségünk van, mielőtt a Farkas elé",
+      "text_description_line_04": "állunk. Végezz velük, hogy visszakapd a",
+      "text_description_line_05": "munkásaidat! Új falat és tornyot sem építhetsz.",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Ezek az állatok (meg Frigyes) elfoglalták a területet, és elrabolták legjobb mestereinket: a Kígyónál vannak a tímárok, a Patkány bezárta a csukaesztergályosokat, a Disznó a kovácsokat kínozza, Frigyes pedig elhurcolta a páncélkovácsokat. Mindegyikükre szükségünk van, mielőtt a Farkas elé állunk. Szóval mozgasd már a hátsód, és végezz velük, hogy visszakapd a munkásaidat! De vigyázz: új falat és tornyot nem építhetsz, mérnököd pedig alig van. Fegyvert sem vehetsz és nem is adhatsz el. Hozd ki a legtöbbet abból, amid van!"
     }
   }
 }

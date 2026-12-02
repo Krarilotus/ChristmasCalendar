@@ -26,6 +26,18 @@
       "text_description_line_07": "",
       "text_description_line_08": "",
       "scenario_briefing": "治安官邀你来切磋一局。从高处看，这片小小的土地似乎很简单。左右两侧的高地上各盘踞着一位苏丹，居高临下地俯视着你；一条穿山而过的狭道直通治安官的城堡。这也是敌人攻向你的唯一通路，而他们看起来随时都会出手。你赤脚而来，家底也近乎赤贫。快走出这片沙地，别等毒蛇咬上一口，赶紧把经济转起来，奔向绿洲吧！"
+    },
+    "door03": {
+      "mission_name": "第3扇门",
+      "text_description_line_01": "这群畜生（还有腓特烈）占了这片领地，绑走了我们最",
+      "text_description_line_02": "好的工匠。对付狼之前，我们一个都不能少。消灭他们，",
+      "text_description_line_03": "救回你的工人。你也不能再建造城墙和塔楼。",
+      "text_description_line_04": "",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "这群畜生（还有腓特烈）占了这片领地，绑走了我们最好的工匠：蛇扣着我们的皮匠，老鼠关押了长矛匠，猪在折磨铁匠，腓特烈抢走了盔甲匠。对付狼之前，我们一个都不能少。所以赶紧挪挪屁股，消灭他们，救回你的工人！不过小心：你不能再建造城墙和塔楼，工程师也屈指可数。武器也不能买卖。手里有什么就用什么吧！"
     }
   }
 }

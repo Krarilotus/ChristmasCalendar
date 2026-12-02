@@ -26,6 +26,18 @@
       "text_description_line_07": "sable avant que les serpents ne mordent, et en",
       "text_description_line_08": "avant vers l'oasis !",
       "scenario_briefing": "Le Shérif vous a invité à une partie. Vu d'en haut, ce petit bout de terre a l'air simple. Deux Sultans vous toisent depuis les hauteurs, un de chaque côté, et un unique couloir à travers les montagnes mène au château du Shérif. C'est aussi le seul chemin par lequel vos ennemis peuvent vous atteindre, et ils semblent prêts à frapper à tout instant. Vous êtes arrivé pieds nus, avec une économie dans son plus simple appareil. Vite, quittez le sable avant que les serpents ne mordent, et en avant vers l'oasis !"
+    },
+    "door03": {
+      "mission_name": "Porte 3",
+      "text_description_line_01": "Ces bêtes (et Frédéric) ont pris ce territoire et",
+      "text_description_line_02": "enlevé nos meilleurs artisans. Il nous les faut",
+      "text_description_line_03": "tous avant d'affronter le Loup. Éliminez-les pour",
+      "text_description_line_04": "libérer vos ouvriers. Vous ne pouvez plus",
+      "text_description_line_05": "construire ni murs ni tours.",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Ces bêtes (et Frédéric) ont pris ce territoire et enlevé nos meilleurs artisans : le Serpent détient nos tanneurs, le Rat a enfermé nos tourneurs de piques, le Porc torture nos forgerons et Frédéric a raflé nos armuriers. Il nous les faut tous avant d'affronter le Loup. Alors bougez-vous les fesses et éliminez-les pour récupérer vos ouvriers ! Prudence toutefois : vous ne pouvez plus construire ni murs ni tours, et vos ingénieurs se comptent sur les doigts d'une main. Impossible aussi d'acheter ou de vendre des armes. Faites au mieux avec ce que vous avez !"
     }
   }
 }

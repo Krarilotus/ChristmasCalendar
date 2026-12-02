@@ -61,3 +61,31 @@ door02_hint4: |
   Harceler l'économie de tes ennemis les tiendra à distance.
 door02_hint5: |
   Les unités de tes ennemis semblent particulièrement vulnérables aux carreaux d'arbalète.
+door03_story: |
+  ## Porte 3
+
+  ![Vue d'ensemble de la carte de la porte 3](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door03/Door03_preview.jpg)
+
+  Tu n'as pas pu résister à l'envie d'ouvrir la troisième porte. Ça ne sentirait pas un peu le design de carte non conventionnel ?
+
+  Quelque chose t'empêche d'utiliser tes bâtiments de production. C'est une blague ? Eh non ! On t'en a privé. Pour y regagner accès, tu dois éliminer tes ennemis un par un. Mais si tu attends trop longtemps, ils risquent de t'écraser en profitant de tes faibles capacités à lever une armée. Le manque d'armes n'est pas ton seul souci : tu n'auras pas de mercenaires et, au passage, tes ingénieurs ont été capturés et ne seront débloqués qu'avec tes artisans.
+
+  Je sais que tu apprécies toujours un petit coup de main, pas vrai ? Je peux te donner quelques conseils, ayant moi-même souvent manqué d'approvisionnement :
+
+  [Indice 1](#hint:door03_hint1) [Indice 2](#hint:door03_hint2) [Indice 3](#hint:door03_hint3) [Indice 4](#hint:door03_hint4) [Indice 5](#hint:door03_hint5) [Indice 6](#hint:door03_hint6)
+
+  Un conseil gratuit d'entrée de jeu : sauvegarder régulièrement ta progression te fera gagner un temps précieux ! Cela vaut évidemment pour toutes les cartes suivantes, car elles ne feront que devenir plus difficiles de différentes manières.\
+  Tes artisans t'attendent. Amuse-toi bien et bonne chance.\
+  par Krarilotus
+door03_hint1: |
+  Économiser tes ingénieurs pour les sièges importants t'assurera la victoire.
+door03_hint2: |
+  Éliminer le Serpent te donnera accès aux arbalètes, ce qui renforcera considérablement tes défenses.
+door03_hint3: |
+  Accumuler des facteurs d'arcs au début peut être une bonne idée, même si en réduire le nombre plus tard t'offrira une meilleure composition d'armée.
+door03_hint4: |
+  Lors du siège contre le Loup, faire passer des chevaliers au-delà de ses défenses pour détruire son économie extérieure, puis attaquer seulement après qu'il a gaspillé toute une armée contre tes murs, finira par précipiter sa chute.
+door03_hint5: |
+  Plus tu tardes à débloquer tes technologies, plus les attaques ennemies deviennent violentes.
+door03_hint6: |
+  Les moines peuvent être efficaces au début, mais beaucoup moins par la suite. Je te conseille de débloquer les technologies dans cet ordre : Lanciers → Arbalétriers → Massiers ou Piquiers → Épéistes et Chevaliers.

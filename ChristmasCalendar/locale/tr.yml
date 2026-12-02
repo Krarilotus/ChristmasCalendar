@@ -61,3 +61,31 @@ door02_hint4: |
   Düşmanlarının ekonomisini taciz etmek onları oyalayıp uzak tutacaktır.
 door02_hint5: |
   Düşman birliklerinin arbalet oklarına karşı ciddi bir zaafı var gibi görünüyor.
+door03_story: |
+  ## Kapı 3
+
+  ![3. kapının haritasına genel bakış](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door03/Door03_preview.jpg)
+
+  Üçüncü kapıyı açmaya dayanamadın. Havada biraz alışılmadık harita tasarımı kokusu mu var?
+
+  Bir şey üretim binalarını kullanmanı engelliyor. Şaka mı bu? Hayır! Erişimin kesildi. Bunlara tekrar kavuşmak için düşmanlarını tek tek öldürmelisin. Ama fazla beklersen, ordu kurmadaki kısıtlı imkânlarından faydalanıp seni ezebilirler. Eksik silahlar tek engel değil; paralı askerlerin de olmayacak ve bu arada mühendislerin de esir düştü — o zanaatkârlarla birlikte açılacaklar.
+
+  Her zaman biraz yardımı takdir ettiğini biliyorum, değil mi? Kendim de sık sık tedarik sıkıntısı yaşadığım için sana birkaç tavsiye verebilirim:
+
+  [İpucu 1](#hint:door03_hint1) [İpucu 2](#hint:door03_hint2) [İpucu 3](#hint:door03_hint3) [İpucu 4](#hint:door03_hint4) [İpucu 5](#hint:door03_hint5) [İpucu 6](#hint:door03_hint6)
+
+  Baştan ücretsiz bir ipucu: Oyun ilerlemeni düzenli olarak kaydetmek sana çok zaman kazandırır! Bu elbette bundan sonraki her harita için geçerli, çünkü hepsi farklı şekillerde daha da zorlaşacak.\
+  Zanaatkârların seni bekliyor. İyi eğlenceler ve bol şans.\
+  Krarilotus tarafından
+door03_hint1: |
+  Mühendislerini önemli kuşatmalar için saklamak başarı şansını garantiye alır.
+door03_hint2: |
+  Yılan'ı öldürmek arbaletlere erişim sağlar ve bu da savunmanı büyük ölçüde güçlendirir.
+door03_hint3: |
+  Başta çok sayıda okçu atölyesi yığmak iyi bir fikir olabilir, ancak ileride daha iyi bir ordu bileşimi için sayılarını azaltmak gerekir.
+door03_hint4: |
+  Kurt'u kuşatırken şövalyeleri savunmalarının arasından sızdırıp dış ekonomisini yok etmek ve ancak tüm ordusunu surlarına çarptıktan sonra saldırmak sonunda onu yenilgiye uğratabilir.
+door03_hint5: |
+  Teknolojilerini açman ne kadar uzun sürerse düşman saldırıları o kadar sertleşir.
+door03_hint6: |
+  Keşişler başta etkili olabilir ama ileride pek iş yapmaz. Teknolojileri şu sırayla açmanı öneririm: Mızrakçılar → Arbaletçiler → Gürzcüler veya Kargıcılar → Kılıçlılar ve Şövalyeler.

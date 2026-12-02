@@ -26,6 +26,18 @@
       "text_description_line_07": "kopyta do oazy!",
       "text_description_line_08": "",
       "scenario_briefing": "Szeryf zaprosił cię na potyczkę. Z góry ta maleńka kraina wygląda na prostą. Po obu stronach górują nad tobą dwaj Sułtani, a jedyny korytarz przez góry prowadzi do zamku Szeryfa. To także jedyna droga, którą wrogowie mogą do ciebie dotrzeć, a wyglądają, jakby mieli uderzyć w każdej chwili. Przyszedłeś boso, a gospodarkę masz gołą jak święty turecki. Pospiesz się, wyjdź z piasków, zanim ugryzą cię węże, i ruszaj z kopyta do oazy!"
+    },
+    "door03": {
+      "mission_name": "Drzwi 3",
+      "text_description_line_01": "Te zwierzęta (i Fryderyk) zajęły to terytorium i",
+      "text_description_line_02": "porwały naszych najlepszych rzemieślników.",
+      "text_description_line_03": "Potrzebujemy ich wszystkich, zanim staniemy",
+      "text_description_line_04": "przeciw Wilkowi. Pokonaj ich, by odzyskać",
+      "text_description_line_05": "robotników. Nie możesz też budować murów ani wież.",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Te zwierzęta (i Fryderyk) zajęły to terytorium i porwały naszych najlepszych rzemieślników: Wąż ma naszych garbarzy, Szczur uwięził tokarzy pik, Świnia torturuje kowali, a Fryderyk porwał płatnerzy. Potrzebujemy ich wszystkich, zanim staniemy przeciw Wilkowi. Rusz więc tyłek i pokonaj ich, by odzyskać robotników! Ale uważaj: nie możesz budować murów ani wież, a inżynierów masz jak na lekarstwo. Nie kupisz też ani nie sprzedasz broni. Rób, co możesz, z tym, co masz!"
     }
   }
 }

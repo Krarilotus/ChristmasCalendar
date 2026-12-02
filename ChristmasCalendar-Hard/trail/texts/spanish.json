@@ -26,6 +26,18 @@
       "text_description_line_07": "de que te piquen las serpientes y al oasis!",
       "text_description_line_08": "",
       "scenario_briefing": "El Sheriff te ha invitado a una partida. Desde arriba, esta pequeña tierra parece sencilla. Dos Sultanes se alzan sobre ti, uno a cada lado, y un único pasillo entre las montañas lleva al castillo del Sheriff. También es el único camino por el que tus enemigos pueden llegar hasta ti, y parecen listos para atacar en cualquier momento. Llegaste descalzo y con la economía en cueros. ¡Rápido, sal de la arena antes de que te piquen las serpientes y a toda marcha hacia el oasis!"
+    },
+    "door03": {
+      "mission_name": "Puerta 3",
+      "text_description_line_01": "Estos animales (y Federico) se han quedado con",
+      "text_description_line_02": "este territorio y han secuestrado a nuestros",
+      "text_description_line_03": "mejores artesanos. Los necesitamos a todos antes",
+      "text_description_line_04": "de enfrentarnos al Lobo. Acaba con ellos para",
+      "text_description_line_05": "recuperar a tus trabajadores. Tampoco puedes",
+      "text_description_line_06": "construir más murallas ni torres.",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Estos animales (y Federico) se han quedado con este territorio y han secuestrado a nuestros mejores artesanos: la Serpiente tiene a nuestros curtidores, la Rata encerró a nuestros torneros de picas, el Cerdo tortura a nuestros herreros y Federico se llevó a nuestros armeros. Los necesitamos a todos antes de enfrentarnos al Lobo. ¡Así que mueve el culo y acaba con ellos para recuperar a tus trabajadores! Pero cuidado: no puedes construir más murallas ni torres y te quedan poquísimos ingenieros. Tampoco puedes comprar ni vender armas. ¡Apáñatelas con lo que tienes!"
     }
   }
 }

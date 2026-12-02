@@ -61,3 +61,31 @@ door02_hint4: |
   Hostigar la economía de tus enemigos los mantendrá a raya.
 door02_hint5: |
   Las unidades de tus enemigos parecen sufrir una debilidad frente a los virotes de ballesta.
+door03_story: |
+  ## Puerta 3
+
+  ![Vista general del mapa de la puerta 3](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door03/Door03_preview.jpg)
+
+  No pudiste resistirte a abrir la tercera puerta. ¿No huele esto a diseño de mapas poco convencional?
+
+  Algo te impide usar tus edificios de producción. ¿Es una broma? ¡No! Te los han bloqueado. Para recuperar el acceso a ellos tendrás que derrotar a tus enemigos uno por uno. Pero si esperas demasiado, podrían aplastarte aprovechando tu limitada capacidad para formar un ejército. La falta de armas no es el único obstáculo: no tendrás mercenarios y, por cierto, tus ingenieros han sido capturados y solo se desbloquearán junto con esos artesanos.
+
+  Sé que siempre agradeces un poco de ayuda, ¿verdad? Puedo darte algún consejo, ya que yo mismo me metí a menudo en problemas de suministros:
+
+  [Pista 1](#hint:door03_hint1) [Pista 2](#hint:door03_hint2) [Pista 3](#hint:door03_hint3) [Pista 4](#hint:door03_hint4) [Pista 5](#hint:door03_hint5) [Pista 6](#hint:door03_hint6)
+
+  Una pista gratis de salida: ¡guardar tu progreso regularmente te ahorrará mucho tiempo! Esto vale obviamente para todos los mapas a partir de aquí, ya que solo serán más exigentes de distintas maneras.\
+  Tus artesanos te esperan. Diviértete y buena suerte.\
+  por Krarilotus
+door03_hint1: |
+  Guardar tus ingenieros para los asedios importantes te asegurará el éxito.
+door03_hint2: |
+  Matar a la Serpiente te dará acceso a las ballestas, lo que mejorará muchísimo tus defensas.
+door03_hint3: |
+  Acumular fabricantes de arcos al principio puede ser buena idea, aunque reducirlos más adelante te dará una mejor composición de ejército.
+door03_hint4: |
+  Cuando asedies al Lobo, colar caballeros tras sus defensas para destruir su economía exterior y atacar solo después de que haya estrellado un ejército entero contra tus muros acabará llevándolo a la derrota.
+door03_hint5: |
+  Cuanto más tardes en desbloquear tus tecnologías, más duros serán los ataques enemigos.
+door03_hint6: |
+  Los monjes pueden ser eficientes al principio, aunque no muy buenos más adelante. Te sugiero desbloquear las tecnologías en este orden: Lanceros → Ballesteros → Maceros o Piqueros → Espadachines y Caballeros.

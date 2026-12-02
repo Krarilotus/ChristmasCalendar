@@ -26,6 +26,18 @@
       "text_description_line_07": "sabbia prima che i serpenti mordano, e verso",
       "text_description_line_08": "l'oasi!",
       "scenario_briefing": "Lo Sceriffo ti ha invitato a una partita. Vista dall'alto, questa piccola terra sembra semplice. Due Sultani ti sovrastano dalle alture, uno per lato, e un unico corridoio tra le montagne porta al castello dello Sceriffo. È anche l'unica via da cui i nemici possono raggiungerti, e sembrano pronti a colpire da un momento all'altro. Sei arrivato a piedi nudi e con un'economia nuda e cruda. Svelto, esci dalla sabbia prima che i serpenti mordano, e datti una mossa verso l'oasi!"
+    },
+    "door03": {
+      "mission_name": "Porta 3",
+      "text_description_line_01": "Queste bestie (e Federico) si sono prese il",
+      "text_description_line_02": "territorio e hanno rapito i nostri migliori",
+      "text_description_line_03": "artigiani. Ci servono tutti prima di affrontare il",
+      "text_description_line_04": "Lupo. Eliminali per riavere i tuoi operai. Non",
+      "text_description_line_05": "puoi più costruire mura né torri.",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Queste bestie (e Federico) si sono prese il territorio e hanno rapito i nostri migliori artigiani: il Serpente ha i nostri conciatori, il Ratto ha imprigionato i nostri tornitori di picche, il Maiale tortura i nostri fabbri e Federico si è preso i nostri armaioli. Ci servono tutti prima di affrontare il Lupo. Quindi alza le chiappe ed eliminali per riavere i tuoi operai! Ma attento: non puoi più costruire mura né torri e gli ingegneri si contano sulle dita di una mano. Non puoi nemmeno comprare o vendere armi. Arrangiati con quello che hai!"
     }
   }
 }

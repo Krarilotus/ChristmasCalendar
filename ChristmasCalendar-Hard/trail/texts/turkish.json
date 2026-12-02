@@ -26,6 +26,18 @@
       "text_description_line_07": "gaz vahaya!",
       "text_description_line_08": "",
       "scenario_briefing": "Şerif seni bir maça davet etti. Yukarıdan bakınca bu minicik toprak basit görünüyor. İki yanında birer Sultan yükseklerden sana tepeden bakıyor, dağların arasından geçen tek bir koridor da Şerif'in kalesine çıkıyor. Bu aynı zamanda düşmanlarının sana ulaşabileceği tek yol ve her an saldırmaya hazır görünüyorlar. Yalınayak geldin, ekonomin de yalın mı yalın. Acele et, yılanlar ısırmadan kumlardan çık ve tam gaz vahaya!"
+    },
+    "door03": {
+      "mission_name": "Kapı 3",
+      "text_description_line_01": "Bu hayvanlar (ve Frederick) bölgeyi ele geçirip en",
+      "text_description_line_02": "usta zanaatkârlarımızı kaçırdı. Kurt'la",
+      "text_description_line_03": "yüzleşmeden önce hepsine ihtiyacımız var.",
+      "text_description_line_04": "İşçilerini geri almak için onları yok et. Yeni sur",
+      "text_description_line_05": "ve kule de inşa edemezsin.",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Bu hayvanlar (ve Frederick) bölgeyi ele geçirip en usta zanaatkârlarımızı kaçırdı: Yılan tabaklarımızı aldı, Fare mızrak ustalarımızı hapsetti, Domuz demircilerimize işkence ediyor ve Frederick zırhçılarımızı kaptı. Kurt'la yüzleşmeden önce hepsine ihtiyacımız var. Yani kıçını kaldır ve işçilerini geri almak için onları yok et! Ama dikkat: yeni sur ve kule inşa edemezsin, mühendislerin de bir elin parmaklarını geçmez. Silah da alıp satamazsın. Elindekiyle idare et!"
     }
   }
 }
