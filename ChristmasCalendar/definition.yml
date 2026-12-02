@@ -1,7 +1,7 @@
 name: ChristmasCalendar
 display-name: "A Crusader's Christmas"
 author: Krarilotus
-version: 2.2.1
+version: 2.2.2
 type: plugin
 game: [SHCE==1.41]
 tags: [modpack, scenarios]
@@ -12,7 +12,7 @@ family:
     default: ChristmasCalendar-Normal
 dependencies:
   ChristmasCalendar-Maps: ^1.0.0
-  ConqueringChristmas: ^1.0.1
+  ConqueringChristmas: ^1.0.3
   custom-skirmish-trails: ^1.5.2
   framework: ^3.0.8
   frontend: '>=1.0.17 <2.0.0'

@@ -1,7 +1,7 @@
 name: ChristmasCalendar-Story
 display-name: "A Crusader's Christmas: Story"
 author: Krarilotus
-version: 1.2.1
+version: 1.2.2
 type: plugin
 game: [SHCE==1.41]
 dependencies:
