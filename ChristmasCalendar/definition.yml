@@ -1,7 +1,7 @@
 name: ChristmasCalendar
 display-name: "A Crusader's Christmas"
 author: Krarilotus
-version: 2.3.1
+version: 2.3.2
 type: plugin
 game: [SHCE==1.41]
 tags: [modpack, scenarios]
