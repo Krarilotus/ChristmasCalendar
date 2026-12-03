@@ -147,7 +147,7 @@ config-sparse:
           contents:
             suggested-value:
               enabled: true
-              sliderValue: 450
+              sliderValue: 3000
         ai_attacktarget:
           contents:
             required-value:

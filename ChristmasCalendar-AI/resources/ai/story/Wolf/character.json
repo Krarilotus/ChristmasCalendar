@@ -223,7 +223,7 @@
     "AttUnitEngageMax": 32,
     "AttUnitSiegeDef": "Swordsman",
     "AttUnitSiegeDefMax": 18,
-    "AttUnitSiegeDefGroupsCount": 3,
+    "AttUnitSiegeDefGroupsCount": 2,
     "AttUnitMain1": "Swordsman",
     "AttUnitMain2": "Pikeman",
     "AttUnitMain3": "Pikeman",
