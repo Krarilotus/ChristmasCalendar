@@ -167,8 +167,8 @@
     "DefUnit6": "ArabArcher",
     "DefUnit7": "ArabArcher",
     "DefUnit8": "FireThrower",
-    "RaidUnitsBase": 10,
-    "RaidUnitsRandom": 12,
+    "RaidUnitsBase": 12,
+    "RaidUnitsRandom": 6,
     "RaidUnit1": "Assassin",
     "RaidUnit2": "None",
     "RaidUnit3": "None",
@@ -237,13 +237,13 @@
     "AIVTroops_Movement_HorseArcher": "patrol",
     "AttackTargetPolicy": "LowestCombatPower",
     "AttackTargetCommitment": "Default",
-    "RaidTargetPolicy": "Opportunistic",
+    "RaidTargetPolicy": "RandomNearby",
     "RaidGroupCount": 3,
     "RaidRiskTolerance": "Low",
     "RaidFocus": {
-      "Food": 10,
-      "Industry": 20,
-      "HighValue": 30
+      "Food": 25,
+      "Industry": 50,
+      "HighValue": 15
     },
     "BuildingRepairInterval": 10,
     "BuildingRepairMinimumGold": 150,
