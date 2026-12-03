@@ -89,3 +89,35 @@ door03_hint5: |
   Minél tovább tart a technológiák feloldása, annál keményebbek lesznek az ellenséges támadások.
 door03_hint6: |
   A szerzetesek eleinte hatékonyak lehetnek, de később már nem túl jók. Ezt a feloldási sorrendet javaslom: Lándzsások → Számszeríjászok → Buzogányosok vagy Pikások → Kardforgatók és Lovagok.
+door04_story: |
+  ## 4. ajtó
+
+  ![A(z) 4. ajtó térképének áttekintése](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door04/Door04_preview.jpg)
+
+  Előre bekukkantottál? Vagy tényleg itt az idő kinyitni a 4. ajtót?
+
+  Ezen a pályán állandó veszélyt jelentenek a területeden ólálkodó, várfalaidra felmászó **orgyilkosok**, miközben neked magadnak kizárólag zsoldosokra kell támaszkodnod a védekezésben. Egyszerűnek hangzik, de hogyan bánsz el ezekkel a láthatatlan gyilkosokkal, akik pont ott ütnek meg, ahol a legkevésbé számítasz rá? Végtére is ez továbbra is stratégiai gondolkodás próbája. Mi a fontos? Hol érdemes előnyt szerezni, és mely pontokat kell elkerülni?
+
+  Pontosan ezért nézd meg fenn az előnézeti képet, mielőtt fejest ugrasz a káoszba. A bal felső és a jobb alsó sarokban lopakodó Nizarok rejtőznek [**zöld**](#color:#1c5539) és **fekete** álcában. [**Emír**](#color:#0000ff), a másik fenyegetés, a kék bábukkal támad rád a jobb felső sarokból. A körülötted lévő mocsár lelassítja az egységeket, ami miatt az íjászaid olykor célt tévesztenek.
+
+  Mivel valószínűleg ez az első pálya, amelynek legalább kétszer neki kell futnod, megspórolhatok neked némi időt ezekkel a hasznos tippekkel, ha kifogynál az ötletekből:
+
+  [Tipp 1](#hint:door04_hint1) [Tipp 2](#hint:door04_hint2) [Tipp 3](#hint:door04_hint3) [Tipp 4](#hint:door04_hint4) [Tipp 5](#hint:door04_hint5) [Tipp 6](#hint:door04_hint6) [Tipp 7](#hint:door04_hint7)
+
+  Élvezd a játékot! Vagy ahogy egyesek mondanák: **kellemes lopakodást!**\
+  Sok szerencsét és jó szórakozást.\
+  készítette: Krarilotus
+door04_hint1: |
+  El kell döntened, hogy a kirabolt külső gazdasági épületek gyors újraépítése vagy a drága egységekkel való védelmezésük a hatékonyabb.
+door04_hint2: |
+  Egy fél szívvel védett állás csak csapatpazarlás.
+door04_hint3: |
+  A virágzó, egészséges gazdaság alapja, hogy először a fatermelést indítod be, és csak utána fektetsz más termelési láncokba.
+door04_hint4: |
+  A tűzballisztákkal sokkal könnyebb elbánni, ha kézzel rájuk célzol a toronyballisztáiddal.
+door04_hint5: |
+  Mivel az ellenségeid a térkép 3 sarkát foglalják el, a 4. sarok felé terjeszkedve könnyebb gazdasági fejlődést érhetsz el.
+door04_hint6: |
+  A várad bezárása csak akkor válik be, ha ki tudod használni a helyzeti előnyödet tűzhajítókkal, olajöntő mérnökökkel és más csapdákkal. Ezért az aranyadat és nyersanyagaidat előbb csapatokba fektesd, és csak aztán a várba.
+door04_hint7: |
+  Ha búzát veszel és kenyeret adsz el, az tiszta hasznot hoz.

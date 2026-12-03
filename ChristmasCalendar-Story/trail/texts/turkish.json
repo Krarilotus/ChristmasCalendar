@@ -38,6 +38,18 @@
       "text_description_line_07": "",
       "text_description_line_08": "",
       "scenario_briefing": "Bu hayvanlar (ve Frederick) bölgeyi ele geçirip en usta zanaatkârlarımızı kaçırdı: Yılan tabaklarımızı aldı, Fare mızrak ustalarımızı hapsetti, Domuz demircilerimize işkence ediyor ve Frederick zırhçılarımızı kaptı. Kurt'la yüzleşmeden önce hepsine ihtiyacımız var. Yani kıçını kaldır ve işçilerini geri almak için onları yok et! Ama dikkat: yeni sur ve kule inşa edemezsin, mühendislerin de bir elin parmaklarını geçmez. Silah da alıp satamazsın. Elindekiyle idare et!"
+    },
+    "door04": {
+      "mission_name": "Kapı 4",
+      "text_description_line_01": "Dördüncü kapının ardında pis suikastçılar pusuda.",
+      "text_description_line_02": "Her yandan geliyorlar. Lorduna ulaşmadan önce",
+      "text_description_line_03": "tetikte ol... Ona göz kulak ol ve onu sağ salim,",
+      "text_description_line_04": "ait olduğu kalesine geri götür!",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Dördüncü kapının ardında pis suikastçılar pusuda. Her yandan geliyorlar. Lorduna ulaşmadan önce tetikte ol... bu arada lordun batı kıtasındaki yolculuğundan yeni döndü. Orada paralı askerlerin ne kadar kolay bulunduğunu görünce şok oldu. Şimdi kendisi de insan satın alıp köleleştirmek istiyor. Ona göz kulak ol ve onu sağ salim, ait olduğu kalesine geri götür! Ha, bir şey daha: taşımız tükenmek üzere..."
     }
   }
 }

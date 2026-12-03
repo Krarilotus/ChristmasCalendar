@@ -89,3 +89,35 @@ door03_hint5: |
   Teknolojilerini açman ne kadar uzun sürerse düşman saldırıları o kadar sertleşir.
 door03_hint6: |
   Keşişler başta etkili olabilir ama ileride pek iş yapmaz. Teknolojileri şu sırayla açmanı öneririm: Mızrakçılar → Arbaletçiler → Gürzcüler veya Kargıcılar → Kılıçlılar ve Şövalyeler.
+door04_story: |
+  ## Kapı 4
+
+  ![4. kapının haritasına genel bakış](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door04/Door04_preview.jpg)
+
+  Erkenden göz mü attın? Yoksa 4. kapıyı açma vakti gerçekten geldi mi?
+
+  Bu haritada bölgenin etrafında sinsice dolaşan ve kale surlarına tırmanan **suikastçılar** sürekli bir tehdit oluşturuyor; sen ise kendini savunmak için yalnızca paralı askerlere güvenmek zorundasın. Kulağa basit geliyor ama hiç beklemediğin yerden vuran bu görünmez katillerle nasıl baş edeceksin? Sonuçta bu hâlâ bir stratejik düşünme sınavı. Önemli olan ne? Nerede avantaj yakalamalı ve hangi konumlardan kaçınmalısın?
+
+  İşte tam da bu yüzden kaosa atlamadan önce yukarıdaki önizleme görseline bakmalısın. Sol üstte ve sağ altta [**yeşil**](#color:#1c5539) ve **siyah** renklere bürünmüş sessizce sızan Nizar'lar gizleniyor. Diğer tehdit olan [**Emir**](#color:#0000ff) ise sağ üstten mavi taşlarla üstüne geliyor. Etrafındaki bataklık birlikleri yavaşlatır, bu da okçularının zaman zaman ıskalamasına yol açar.
+
+  Muhtemelen en az iki kez denemen gereken ilk harita bu olacağından, fikirlerin tükenirse bu faydalı ipuçlarıyla zaman kazanabilirsin:
+
+  [İpucu 1](#hint:door04_hint1) [İpucu 2](#hint:door04_hint2) [İpucu 3](#hint:door04_hint3) [İpucu 4](#hint:door04_hint4) [İpucu 5](#hint:door04_hint5) [İpucu 6](#hint:door04_hint6) [İpucu 7](#hint:door04_hint7)
+
+  Oyunun tadını çıkar. Ya da bazılarının dediği gibi: **iyi sızmalar!**\
+  Bol şans ve iyi eğlenceler.\
+  Krarilotus tarafından
+door04_hint1: |
+  Yağmalanan dış ekonomi binalarını hızlıca yeniden kurmanın mı yoksa onları pahalı birliklerle savunmanın mı daha verimli olduğuna karar vermen gerekecek.
+door04_hint2: |
+  Yarım yamalak savunulan bir mevzi sadece asker israfıdır.
+door04_hint3: |
+  Güçlü ve sağlıklı bir ekonomi, önce odun üretimini ayağa kaldırmakla başlar; diğer üretim zincirlerine ancak ondan sonra yatırım yap.
+door04_hint4: |
+  Ateş balistalarıyla başa çıkmanın en kolay yolu, kule balistalarınla onlara elle hedef almaktır.
+door04_hint5: |
+  Düşmanların haritanın 3 köşesini tuttuğundan, 4. köşeye doğru genişlemek daha kolay ekonomik ilerleme sağlar.
+door04_hint6: |
+  Kaleni tamamen kapatmak, ancak ateş atıcılar, kaynar yağ mühendisleri ve diğer tuzaklarla konum avantajını kullanabiliyorsan işe yarar. Bu yüzden altınını ve kaynaklarını önce birliklere, sonra kaleye yatır.
+door04_hint7: |
+  Buğday satın alıp ekmek satmak kâr getirir.

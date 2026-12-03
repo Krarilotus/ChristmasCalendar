@@ -88,3 +88,35 @@ door03_hint5: |
   Zögere nicht zu lange mit dem Angriff auf die nächste KI, sonst werden die Angriffe der übrigen immer stärker!
 door03_hint6: |
   Mönche können effiziente Truppen zu Beginn darstellen, jedoch sind sie im späteren Spielverlauf den anderen verfügbaren Optionen stark unterlegen. Ich empfehle die Reihenfolge der freizuschaltenden Truppentypen wie folgt: Speerkämpfer → Armbrustschützen → Streitkolbenkämpfer/Pikeniere → Schwertkämpfer und Ritter.
+door04_story: |
+  ## Türchen 4
+
+  ![Übersicht der Karte von Türchen 4](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door04/Door04_preview.jpg)
+
+  Konntest du der Versuchung nicht widerstehen? Oder ist es wirklich schon Zeit das 4. Türchen zu öffnen?
+
+  In dieser Mission wirst du dauerhaft die Bedrohung der unsichtbaren **Assassinen** zu spüren bekommen, die um deine Burg herumstreichen. Leider kannst du selbst auch nur Söldner rekrutieren. Eigentlich eine klare Sache, nur wie kommst du mit diesen unsichtbaren Meuchelmördern klar, die dich immert dort erwischen, wo du sie am wenigsten erwartest? Nach allem wird es trotzdem eine strategische Herausforderung sein die Gefahr zu bannen und die Klinge selbst in die Hand nehmen zu können. Denke gut darüber nach, wo und wie du deine Mittel am besten einsetzen kannst!
+
+  Deshalb kannst du dir auf der Karte oben einen Überblick verschaffen, bevor du dich in das Chaos stürzt. Links oben und rechts unten befinden sich stille aber gefährliche Nizare, welche sich in den Farben [**grün**](#color:#1c5539) und **schwarz** tarnen. [**Emir**](#color:#0000ff), die andere Bedrohung, steuert die blauen Spielsteine oben rechts. Der Sumpf der dich umgibt verlangsamt Einheiten, weshalb deine Bogenschützen ihr Ziel manchmal verfehlen.
+
+  Dies wird vermutlich deine erste Karte sein, bei der du mehrere Anläufe brauchst. Ich kann dir etwas Zeit ersparen für den Fall dass dir die Ideen ausgehen, mit diesen Hinweisen:
+
+  [Hinweis 1](#hint:door04_hint1) [Hinweis 2](#hint:door04_hint2) [Hinweis 3](#hint:door04_hint3) [Hinweis 4](#hint:door04_hint4) [Hinweis 5](#hint:door04_hint5) [Hinweis 6](#hint:door04_hint6) [Hinweis 7](#hint:door04_hint7)
+
+  Viel Spaß! Oder wie manche es sagen würden: **Frohes Schleichen...**\
+  und Viel Glück.\
+  von Krarilotus
+door04_hint1: |
+  Du wirst dich entscheiden müssen, ob es sich lohnt teure Einheiten zur Verteidigung deiner Außenwirtschaft einzusetzen, oder ob du sie nicht billig für ein paar Planken immer wieder neu aufbaust.
+door04_hint2: |
+  Eine halbherzig verteidigte Position fordert zu hohe Verluste, manchmal sollte man sich besser auf wenige Punkte beschränken!
+door04_hint3: |
+  Eine flourierende Wirtschaft erfordert zunächst eine ordentliche Anzahl an Holzfällern für den Aufbau, erst dann sollte man in die eigentlichen Produktionsketten investieren!
+door04_hint4: |
+  Feuerballisten solltest du möglichst schnell ausschalten, dafür ist der manuelle Fokus von Turmballisten äußerst gut geeignet.
+door04_hint5: |
+  Nur drei der vier Ecken der Karte werden von deinen Gegnern beansprucht. Expandiere daher in Richtung der vierten Ecke um dir einfache Wirtschaftsvorteile zu sichern!
+door04_hint6: |
+  Deine Burg zu schließen lohnt sich nur, wenn du die Positionsvorteile auch durch Feuerwerfer, Ölkipper und Mördergruben nutzen kannst. Deshalb solltest du zunächst in Armee, dann erst in die Burg investieren.
+door04_hint7: |
+  Kaufe Weizen und verkaufe Brot, so machst du Profit!

@@ -38,6 +38,18 @@
       "text_description_line_07": "",
       "text_description_line_08": "",
       "scenario_briefing": "Te zwierzęta (i Fryderyk) zajęły to terytorium i porwały naszych najlepszych rzemieślników: Wąż ma naszych garbarzy, Szczur uwięził tokarzy pik, Świnia torturuje kowali, a Fryderyk porwał płatnerzy. Potrzebujemy ich wszystkich, zanim staniemy przeciw Wilkowi. Rusz więc tyłek i pokonaj ich, by odzyskać robotników! Ale uważaj: nie możesz budować murów ani wież, a inżynierów masz jak na lekarstwo. Nie kupisz też ani nie sprzedasz broni. Rób, co możesz, z tym, co masz!"
+    },
+    "door04": {
+      "mission_name": "Drzwi 4",
+      "text_description_line_01": "Za czwartymi drzwiami czają się plugawi asasyni.",
+      "text_description_line_02": "Nadciągają ze wszystkich stron. Miej się na",
+      "text_description_line_03": "baczności, zanim dopadną twojego pana... Pilnuj go",
+      "text_description_line_04": "i odprowadź bezpiecznie do jego twierdzy, tam",
+      "text_description_line_05": "gdzie jego miejsce!",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Za czwartymi drzwiami czają się plugawi asasyni. Nadciągają ze wszystkich stron. Miej się na baczności, zanim dopadną twojego pana... a przy okazji, twój pan właśnie wrócił z podróży na zachodni kontynent. Zszokowało go, jak łatwo tam o najemników. Teraz sam chce kupować ludzi i robić z nich niewolników. Pilnuj go i odprowadź bezpiecznie do jego twierdzy, tam gdzie jego miejsce! A, i jeszcze jedno: kończy nam się kamień..."
     }
   }
 }

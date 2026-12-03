@@ -38,6 +38,18 @@
       "text_description_line_07": "",
       "text_description_line_08": "",
       "scenario_briefing": "Ces bêtes (et Frédéric) ont pris ce territoire et enlevé nos meilleurs artisans : le Serpent détient nos tanneurs, le Rat a enfermé nos tourneurs de piques, le Porc torture nos forgerons et Frédéric a raflé nos armuriers. Il nous les faut tous avant d'affronter le Loup. Alors bougez-vous les fesses et éliminez-les pour récupérer vos ouvriers ! Prudence toutefois : vous ne pouvez plus construire ni murs ni tours, et vos ingénieurs se comptent sur les doigts d'une main. Impossible aussi d'acheter ou de vendre des armes. Faites au mieux avec ce que vous avez !"
+    },
+    "door04": {
+      "mission_name": "Porte 4",
+      "text_description_line_01": "D'immondes assassins rôdent derrière la quatrième",
+      "text_description_line_02": "porte. Ils viennent de partout. Restez sur vos",
+      "text_description_line_03": "gardes avant qu'ils ne s'en prennent à votre",
+      "text_description_line_04": "seigneur... Gardez un œil sur lui et ramenez-le",
+      "text_description_line_05": "sain et sauf dans son donjon, là où est sa place !",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "D'immondes assassins rôdent derrière la quatrième porte. Ils viennent de partout. Restez sur vos gardes avant qu'ils ne s'en prennent à votre seigneur... Au fait, votre seigneur rentre tout juste de son voyage sur le continent de l'ouest. Il a été choqué de voir avec quelle facilité on y loue des mercenaires. Du coup, il veut lui-même acheter des gens et en faire ses esclaves. Gardez un œil sur lui et ramenez-le sain et sauf dans son donjon, là où est sa place ! Ah, et encore une chose : on n'a presque plus de pierre..."
     }
   }
 }

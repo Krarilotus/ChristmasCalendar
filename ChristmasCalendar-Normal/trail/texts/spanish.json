@@ -38,6 +38,18 @@
       "text_description_line_07": "",
       "text_description_line_08": "",
       "scenario_briefing": "Estos animales (y Federico) se han quedado con este territorio y han secuestrado a nuestros mejores artesanos: la Serpiente tiene a nuestros curtidores, la Rata encerró a nuestros torneros de picas, el Cerdo tortura a nuestros herreros y Federico se llevó a nuestros armeros. Los necesitamos a todos antes de enfrentarnos al Lobo. ¡Así que mueve el culo y acaba con ellos para recuperar a tus trabajadores! Pero cuidado: no puedes construir más murallas ni torres y te quedan poquísimos ingenieros. Tampoco puedes comprar ni vender armas. ¡Apáñatelas con lo que tienes!"
+    },
+    "door04": {
+      "mission_name": "Puerta 4",
+      "text_description_line_01": "Unos asesinos inmundos acechan tras la cuarta",
+      "text_description_line_02": "puerta. Vienen por todas partes. Ponte en guardia",
+      "text_description_line_03": "antes de que vayan a por tu señor... ¡No lo",
+      "text_description_line_04": "pierdas de vista y llévalo sano y salvo a su",
+      "text_description_line_05": "torreón, que es donde debe estar!",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Unos asesinos inmundos acechan tras la cuarta puerta. Vienen por todas partes. Ponte en guardia antes de que vayan a por tu señor... y, por cierto, tu señor acaba de volver de su viaje al continente del oeste. Le impresionó lo fácil que es conseguir mercenarios. Ahora quiere comprar gente y esclavizarla él mismo. ¡No lo pierdas de vista y llévalo sano y salvo a su torreón, que es donde debe estar! Ah, y otra cosa: nos estamos quedando sin piedra..."
     }
   }
 }

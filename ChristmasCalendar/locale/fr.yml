@@ -89,3 +89,35 @@ door03_hint5: |
   Plus tu tardes à débloquer tes technologies, plus les attaques ennemies deviennent violentes.
 door03_hint6: |
   Les moines peuvent être efficaces au début, mais beaucoup moins par la suite. Je te conseille de débloquer les technologies dans cet ordre : Lanciers → Arbalétriers → Massiers ou Piquiers → Épéistes et Chevaliers.
+door04_story: |
+  ## Porte 4
+
+  ![Vue d'ensemble de la carte de la porte 4](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door04/Door04_preview.jpg)
+
+  As-tu triché en regardant en avance ? Ou est-il déjà l'heure d'ouvrir la porte 4 ?
+
+  Dans cette carte, tu fais face à la menace constante d'**assassins** qui rôdent autour de ton territoire et escaladent les murs de ton château, tandis que toi-même dois compter uniquement sur les troupes mercenaires pour te défendre. Ça paraît tout simple, mais comment gérer ces tueurs invisibles qui frappent là où tu t'y attends le moins ? Ça reste avant tout un défi de réflexion stratégique. Qu'est-ce qui est prioritaire ? Où prendre l'avantage et quelles positions éviter ?
+
+  C'est précisément pour ça que tu devrais regarder l'aperçu ci-dessus avant de plonger dans le chaos. En haut à gauche et en bas à droite se cachent des Nizar furtifs camouflés en [**vert**](#color:#1c5539) et en **noir**. [**Émir**](#color:#0000ff), l'autre menace, t'attaque avec les pièces bleues depuis le coin supérieur droit. Le marais qui t'entoure ralentit les unités, ce qui fera parfois manquer leur cible à tes archers.
+
+  Comme c'est sans doute la première carte qu'il te faudra tenter au moins deux fois, je peux te faire gagner du temps si tu es à court d'idées grâce à ces quelques pistes utiles :
+
+  [Indice 1](#hint:door04_hint1) [Indice 2](#hint:door04_hint2) [Indice 3](#hint:door04_hint3) [Indice 4](#hint:door04_hint4) [Indice 5](#hint:door04_hint5) [Indice 6](#hint:door04_hint6) [Indice 7](#hint:door04_hint7)
+
+  Profite bien de la partie. Ou comme diraient certains : **bonne infiltration !**\
+  Bonne chance et amuse-toi bien.\
+  par Krarilotus
+door04_hint1: |
+  Tu devras décider s'il est plus rentable de reconstruire rapidement tes bâtiments économiques extérieurs pillés ou de les défendre avec des unités coûteuses.
+door04_hint2: |
+  Une position à moitié défendue n'est qu'un gaspillage de troupes.
+door04_hint3: |
+  Une économie florissante et saine commence par lancer ta production de bois en priorité, avant d'investir dans d'autres chaînes de production.
+door04_hint4: |
+  Les balistes incendiaires se gèrent plus facilement en les ciblant manuellement avec tes balistes de tour.
+door04_hint5: |
+  Puisque tes ennemis occupent 3 coins de la carte, t'étendre vers le 4e coin facilitera ton essor économique.
+door04_hint6: |
+  Fermer ton château ne te sera utile que si tu peux exploiter ton avantage de position avec des lanceurs de feu, des ingénieurs d'huile bouillante et d'autres pièges. Investis donc d'abord ton or et tes ressources dans les troupes, puis dans le château.
+door04_hint7: |
+  Acheter du blé tout en vendant du pain te rapportera des bénéfices.

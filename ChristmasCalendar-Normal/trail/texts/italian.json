@@ -38,6 +38,18 @@
       "text_description_line_07": "",
       "text_description_line_08": "",
       "scenario_briefing": "Queste bestie (e Federico) si sono prese il territorio e hanno rapito i nostri migliori artigiani: il Serpente ha i nostri conciatori, il Ratto ha imprigionato i nostri tornitori di picche, il Maiale tortura i nostri fabbri e Federico si è preso i nostri armaioli. Ci servono tutti prima di affrontare il Lupo. Quindi alza le chiappe ed eliminali per riavere i tuoi operai! Ma attento: non puoi più costruire mura né torri e gli ingegneri si contano sulle dita di una mano. Non puoi nemmeno comprare o vendere armi. Arrangiati con quello che hai!"
+    },
+    "door04": {
+      "mission_name": "Porta 4",
+      "text_description_line_01": "Sudici assassini si nascondono dietro la quarta",
+      "text_description_line_02": "porta. Arrivano da ogni lato. Stai all'erta prima",
+      "text_description_line_03": "che vengano a prendere il tuo signore... Tienilo",
+      "text_description_line_04": "d'occhio e riportalo sano e salvo nel suo mastio,",
+      "text_description_line_05": "dove deve stare!",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Sudici assassini si nascondono dietro la quarta porta. Arrivano da ogni lato. Stai all'erta prima che vengano a prendere il tuo signore... e a proposito, il tuo signore è appena tornato dal suo viaggio nel continente occidentale. È rimasto colpito da quanto sia facile trovare mercenari. Ora vuole comprare gente e farne schiavi lui stesso. Tienilo d'occhio e riportalo sano e salvo nel suo mastio, dove deve stare! Ah, e un'altra cosa: siamo quasi senza pietra..."
     }
   }
 }

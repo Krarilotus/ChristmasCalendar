@@ -38,6 +38,18 @@
       "text_description_line_07": "",
       "text_description_line_08": "",
       "scenario_briefing": "Ezek az állatok (meg Frigyes) elfoglalták a területet, és elrabolták legjobb mestereinket: a Kígyónál vannak a tímárok, a Patkány bezárta a csukaesztergályosokat, a Disznó a kovácsokat kínozza, Frigyes pedig elhurcolta a páncélkovácsokat. Mindegyikükre szükségünk van, mielőtt a Farkas elé állunk. Szóval mozgasd már a hátsód, és végezz velük, hogy visszakapd a munkásaidat! De vigyázz: új falat és tornyot nem építhetsz, mérnököd pedig alig van. Fegyvert sem vehetsz és nem is adhatsz el. Hozd ki a legtöbbet abból, amid van!"
+    },
+    "door04": {
+      "mission_name": "4. ajtó",
+      "text_description_line_01": "Mocskos orgyilkosok lapulnak a negyedik ajtó",
+      "text_description_line_02": "mögött. Minden irányból jönnek. Légy résen,",
+      "text_description_line_03": "mielőtt az urad nyomába erednek... Tartsd szemmel,",
+      "text_description_line_04": "és kísérd épségben vissza a várába, ahová",
+      "text_description_line_05": "tartozik!",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Mocskos orgyilkosok lapulnak a negyedik ajtó mögött. Minden irányból jönnek. Légy résen, mielőtt az urad nyomába erednek... apropó, az urad épp most tért vissza a nyugati kontinensen tett útjáról. Megdöbbentette, milyen könnyű ott zsoldost szerezni. Most ő maga akar embereket venni és rabszolgasorba hajtani. Tartsd szemmel, és kísérd épségben vissza a várába, ahová tartozik! Ja, és még valami: fogytán a kövünk..."
     }
   }
 }
