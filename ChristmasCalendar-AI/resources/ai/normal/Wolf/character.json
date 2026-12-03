@@ -110,7 +110,7 @@
     "MaxResourceOther": 10,
     "MaxEquipment": 12,
     "MaxBeer": 8,
-    "MaxResourceVariance": 5,
+    "MaxResourceVariance": 3,
     "RecruitGoldThreshold": 300,
     "BlacksmithSetting": "Both",
     "FletcherSetting": "Crossbows",

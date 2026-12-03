@@ -255,7 +255,7 @@
     "AICTactics_PatrolSpacing": 15,
     "AICTactics_PatrolExtraGroups": 0,
     "AICTactics_PatrolMinSize": 50,
-    "AICTactics_PatrolRadius": 12,
+    "AICTactics_PatrolRadius": 25,
     "AICTactics_LordHuntRetarget": true,
     "AICTactics_LordHuntSiege": "HidingCastle",
     "AICTactics_LordHuntSwitchPercent": 90,
