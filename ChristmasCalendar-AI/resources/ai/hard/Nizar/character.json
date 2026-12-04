@@ -252,7 +252,6 @@
     "RecruitProbSortieStrong": 20,
     "RecruitProbSortieWeak": 40,
     "LargerSiegeForces": true,
-    "SiegeForceMax": 10,
     "AIOxTethers_DisableInitialOxTether": 0,
     "AIOxTethers_Logic": 1,
     "AIOxTethers_MaxOxTethers": 10,

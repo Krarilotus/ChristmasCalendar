@@ -240,7 +240,6 @@
     "RunningUnits_Slingers": 1,
     "RunningUnits_Slaves": 1,
     "LargerSiegeForces": true,
-    "SiegeForceMax": 10,
     "AIOxTethers_Logic": 1,
     "AIOxTethers_MaxOxTethers": 10,
     "AIOxTethers_DynamicMaxOxTethers": 4,

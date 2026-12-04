@@ -276,7 +276,6 @@
     "AICTactics_SiegeScreenForward": 1,
     "AICTactics_SiegeScreenExtraGroups": 2,
     "LargerSiegeForces": true,
-    "SiegeForceMax": 24,
     "AICTactics_AllyRelief": false,
     "AICTactics_AllyGoods": true,
     "RecruitInitialDefenseMonths": 0,

@@ -242,7 +242,6 @@
     "RecruitProbSortieWeak": 50,
     "RecruitProbSortieDefault": 30,
     "LargerSiegeForces": true,
-    "SiegeForceMax": 14,
     "RaidTargetPolicy": "Opportunistic",
     "RaidRiskTolerance": "High",
     "RaidEnemyScope": "AnyEnemy",

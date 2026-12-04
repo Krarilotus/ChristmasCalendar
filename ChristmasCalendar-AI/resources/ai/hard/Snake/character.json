@@ -254,7 +254,6 @@
     "RunningUnits_Spearmen": 1,
     "RunningUnits_Slingers": 1,
     "RunningUnits_Slaves": 1,
-    "SiegeForceMax": 16,
     "LargerSiegeForces": true,
     "SafeSiegePlacement": true,
     "ActualSiegeResourcePayment": false,

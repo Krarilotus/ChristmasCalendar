@@ -241,7 +241,6 @@
     "BuildingRepairInterval": 30,
     "BuildingRepairMinimumGold": 500,
     "LargerSiegeForces": true,
-    "SiegeForceMax": 16,
     "RaidMinGroupSize": 15,
     "RecruitPolicy": "WeightedRoles",
     "RecruitProbSortieStrong": 10,

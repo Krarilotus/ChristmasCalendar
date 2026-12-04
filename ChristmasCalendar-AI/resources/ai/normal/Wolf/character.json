@@ -249,7 +249,6 @@
     "AIOxTethers_MaximumOxTethersPerQuarry": 4,
     "AIOxTethers_ThresholdStoneLoad": 10,
     "LargerSiegeForces": true,
-    "SiegeForceMax": 12,
     "RunningUnits_Macemen": 1,
     "RunningUnits_Spearmen": 1,
     "RunningUnits_Slingers": 1,

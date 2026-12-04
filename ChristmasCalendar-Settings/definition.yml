@@ -1,7 +1,7 @@
 name: ChristmasCalendar-Settings
 display-name: "A Crusader's Christmas: Settings"
 author: Krarilotus, Monsterfish
-version: 1.0.7
+version: 1.0.8
 type: plugin
 game: [SHCE==1.41]
 tags: [scenarios]
@@ -17,7 +17,7 @@ dependencies:
   ConqueringChristmas: =1.0.3
   full-minimap: ^1.0.0
   smarter-walls: =1.0.26
-  improved-siegeengines: =1.0.36
+  improved-siegeengines: =1.0.37
   interface-visual-fixes: =0.2.3
   ai-ox-tethers: =1.0.4
   aiv-troops-behaviour: =0.3.3

@@ -242,7 +242,6 @@
     "BuildingRepairInterval": 60,
     "BuildingRepairMinimumGold": 1000,
     "LargerSiegeForces": true,
-    "SiegeForceMax": 10,
     "ActualSiegeResourcePayment": false,
     "CoordinatedSiegeHarassment": true,
     "SiegeHarassMinEngines": 2,

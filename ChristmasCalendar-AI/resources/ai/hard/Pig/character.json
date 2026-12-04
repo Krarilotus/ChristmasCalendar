@@ -242,7 +242,6 @@
     "RecruitProbSortieStrong": 10,
     "DefRecruitComposition": "PreserveSlots",
     "LargerSiegeForces": true,
-    "SiegeForceMax": 10,
     "AIOxTethers_DisableInitialOxTether": 0,
     "AIOxTethers_Logic": 1,
     "AIOxTethers_MaxOxTethers": 9,
