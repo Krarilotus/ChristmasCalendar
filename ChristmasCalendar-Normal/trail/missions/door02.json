@@ -5,6 +5,7 @@
   "mission_name": "Door 2",
   "mission_type": "skirmish_scenario",
   "difficulty_scaling": "none",
+  "scenario_player_name": "profile",
   "text_description": [
     "The Sheriff has invited you to a match. Two",
     "Sultans tower over you on either side, and one",

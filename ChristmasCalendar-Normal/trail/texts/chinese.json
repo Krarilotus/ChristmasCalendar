@@ -50,6 +50,30 @@
       "text_description_line_07": "",
       "text_description_line_08": "",
       "scenario_briefing": "肮脏的刺客潜伏在第四扇门后。他们从四面八方而来。提高警惕，别让他们碰到你的领主……顺便一提，你的领主刚从西方大陆旅行回来。那里雇佣兵随手可得，让他大吃一惊。现在他也想亲自买人、把他们变成奴隶。看好他，把他平安送回属于他的主堡！哦，还有一件事：我们的石头快用光了……"
+    },
+    "door05": {
+      "mission_name": "第5扇门",
+      "text_description_line_01": "你陷入了一触即发的局面。腓特烈摧毁了你的招募设",
+      "text_description_line_02": "施，现在没人愿意跟你签约——好吧，只剩几个使矛",
+      "text_description_line_03": "拉弓手脚麻利的匪徒！你得指挥那几头猪替你防守、",
+      "text_description_line_04": "袭扰和进攻。",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "你陷入了一触即发的局面。腓特烈摧毁了你的招募设施，现在没人愿意跟你签约——好吧，除了几个使矛拉弓手脚麻利的匪徒外谁也没有！既然你自己几乎招不到兵，就得指挥那几头猪替你防守、袭扰和进攻，同时给他们送去必需的物资。照顾好你最后的部队，聪明地玩，这可不是件轻松的事！"
+    },
+    "door05bonus": {
+      "mission_name": "奖励第5扇门",
+      "text_description_line_01": "老鼠把鸡窝给祸害了！在这场“小三鸡”支线任务里，",
+      "text_description_line_02": "你能救下最后那只鸡：干掉老鼠。不过小心，",
+      "text_description_line_03": "你的人手有限——而且没有主堡！",
+      "text_description_line_04": "所以拿出你最体面的一面，掏出剃须刀，",
+      "text_description_line_05": "把阴毛修一修：是时候做群真男人了！",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "鸡窝被老鼠给祸害了！正因为你在做这场“小三鸡”支线任务，你才能救下剩下的那只鸡：干掉老鼠。不过小心，你的人手有限，还没有主堡！所以拿出你最体面的一面，掏出剃须刀把阴毛修一修，是时候做群真男人了！"
     }
   }
 }

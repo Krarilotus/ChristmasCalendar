@@ -121,3 +121,34 @@ door04_hint6: |
   Kaleni tamamen kapatmak, ancak ateş atıcılar, kaynar yağ mühendisleri ve diğer tuzaklarla konum avantajını kullanabiliyorsan işe yarar. Bu yüzden altınını ve kaynaklarını önce birliklere, sonra kaleye yatır.
 door04_hint7: |
   Buğday satın alıp ekmek satmak kâr getirir.
+door05_story: |
+  ## Kapı 5
+
+  ![5. kapının haritasına genel bakış](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door05/Door05_preview.jpg)
+
+  Hatırla, hatırla, 5 Aralık gününü! Vahşi bir Frederick belirdi, domuzlar ciyaklıyor ve asker toplamamız durdu. E, o gün tam da bugün!
+
+  **Tek bir birlik bile üretmeden** Frederick'e karşı koymak zorundasın. Başlangıç kuvvetin şimdilik idare ediyor ve sen bu broşürü okurken bile eriyip gidiyor. Durumuna bakınca her şey net: iyi bir konumdasın. Ekonomini ayağa kaldırmak ve pazarda adeta altın basmak için küçük bir çaba yeterli. Ama birlik üretemediğine göre zenginliğini farklı bir şekilde harcaman gerekecek. İşte burada müttefiklerin devreye giriyor. Sol üst köşede Duc Truffe, sağ üstte dağların üzerinde Pigsbury Dükü ve sağ tarafında "Azılı Domuz" seni destekliyor ve Frederick'i kuşatmış durumdalar. Ne var ki onlar açgözlü Domuzlar; kaynaklara açlar — **senin kaynaklarına.** Bu savaşı senin yerine yürütmeleri için onlara gerekenleri sağlayabilir misin?
+
+  Hiçbir Domuzu kaybetmeden Frederick'i yenersen seni güzel bir sürpriz bekliyor: kuzeydoğudaki konağı keşfe çık ve tavuğu kurtar!
+
+  Bu sefer bu ipuçlarına kesinlikle ihtiyacın olmayacak:
+
+  [İpucu 1](#hint:door05_hint1) [İpucu 2](#hint:door05_hint2) [İpucu 3](#hint:door05_hint3) [İpucu 4](#hint:door05_hint4) [İpucu 5](#hint:door05_hint5) [İpucu 6](#hint:door05_hint6) [İpucu 7](#hint:door05_hint7)
+
+  Yeni yöneticilik görevinde iyi eğlenceler ve bol şans!\
+  Krarilotus tarafından
+door05_hint1: |
+  Frederick her zaman en çok altına sahip olana saldırır ve onu yağmalar. Darbeyi sen yemek ister misin?
+door05_hint2: |
+  Müttefiklerine yardım etmenin en iyi yolu, tercih ettikleri silahları küçük miktarlarda göndermektir. Yüklü miktarda altın da fazlasıyla iş görür.
+door05_hint3: |
+  Domuzları sürekli beslemek iyi bir şey, ama saldırılarını da koordine edebilirsin. Saldırı bittikten sonra saldırı komutunu iptal etmeyi unutma, yoksa bir sonraki için asker toplamazlar.
+door05_hint4: |
+  Ordunu mangonellerden korumak için üretim binalarının yanında toplayabilirsin.
+door05_hint5: |
+  Başta hızlıca bol altın kazanmak için ekmek üretimi en verimli yol olabilir, ancak silahlar çalışan işçi başına çok daha fazla altın getirir. Müttefiklerine kesintisiz altın akışı sağlamak için üretimi büyütmek şart.
+door05_hint6: |
+  Ekonomini akıncılardan korumak için tuzaklar kullanabilirsin.
+door05_hint7: |
+  Elinde birkaç mühendis var; kendi tarafından Frederick'in kalesini kuşatmak için çok işine yarayabilirler.

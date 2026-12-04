@@ -50,6 +50,30 @@
       "text_description_line_07": "",
       "text_description_line_08": "",
       "scenario_briefing": "D'immondes assassins rôdent derrière la quatrième porte. Ils viennent de partout. Restez sur vos gardes avant qu'ils ne s'en prennent à votre seigneur... Au fait, votre seigneur rentre tout juste de son voyage sur le continent de l'ouest. Il a été choqué de voir avec quelle facilité on y loue des mercenaires. Du coup, il veut lui-même acheter des gens et en faire ses esclaves. Gardez un œil sur lui et ramenez-le sain et sauf dans son donjon, là où est sa place ! Ah, et encore une chose : on n'a presque plus de pierre..."
+    },
+    "door05": {
+      "mission_name": "Porte 5",
+      "text_description_line_01": "Vous voilà dans une situation explosive. Frédéric",
+      "text_description_line_02": "a détruit vos lieux de recrutement et plus",
+      "text_description_line_03": "personne ne veut signer chez vous, enfin, juste",
+      "text_description_line_04": "des bandits habiles à la lance ou à l'arc ! À vous",
+      "text_description_line_05": "de diriger ces porcs pour qu'ils défendent,",
+      "text_description_line_06": "pillent et attaquent à votre place.",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Vous voilà dans une situation explosive. Frédéric a détruit vos lieux de recrutement et plus personne ne veut signer chez vous, enfin, personne à part quelques bandits habiles à la lance ou à l'arc ! Comme vous ne pouvez guère lever d'armée vous-même, à vous de diriger ces porcs pour qu'ils défendent, pillent et attaquent à votre place, en leur fournissant le nécessaire. Prenez soin de vos dernières troupes et jouez finement : ce ne sera pas une partie de plaisir !"
+    },
+    "door05bonus": {
+      "mission_name": "Porte bonus 5",
+      "text_description_line_01": "Les rats ont envahi le poulailler !",
+      "text_description_line_02": "Dans cette mission poulette annexe, sauvez la",
+      "text_description_line_03": "dernière poule : tuez le Rat. Attention, vos",
+      "text_description_line_04": "hommes sont comptés - et il n'y a pas de donjon !",
+      "text_description_line_05": "Montrez votre meilleur profil, sortez le rasoir",
+      "text_description_line_06": "et taillez ces poils pubiens :",
+      "text_description_line_07": "il est temps d'être de vrais hommes !",
+      "text_description_line_08": "",
+      "scenario_briefing": "Le poulailler a été envahi par les rats ! Et comme vous êtes sur cette mission poulette annexe, vous pouvez secourir la seule poule qui reste : tuez le Rat. Mais prenez garde, vous n'avez que des hommes en nombre limité. Et pas de donjon ! Alors montrez votre meilleur profil, sortez le rasoir et taillez ces poils pubiens : il est temps d'être de vrais hommes !"
     }
   }
 }

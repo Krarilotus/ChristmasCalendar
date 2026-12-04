@@ -5,6 +5,7 @@
   "mission_name": "Door 1",
   "mission_type": "skirmish_scenario",
   "difficulty_scaling": "none",
+  "scenario_player_name": "profile",
   "text_description": [
     "Saladin and Emir have been at war for ages.",
     "Saladin has gained the upper hand, as he has",

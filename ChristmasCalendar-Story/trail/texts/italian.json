@@ -50,6 +50,30 @@
       "text_description_line_07": "",
       "text_description_line_08": "",
       "scenario_briefing": "Sudici assassini si nascondono dietro la quarta porta. Arrivano da ogni lato. Stai all'erta prima che vengano a prendere il tuo signore... e a proposito, il tuo signore è appena tornato dal suo viaggio nel continente occidentale. È rimasto colpito da quanto sia facile trovare mercenari. Ora vuole comprare gente e farne schiavi lui stesso. Tienilo d'occhio e riportalo sano e salvo nel suo mastio, dove deve stare! Ah, e un'altra cosa: siamo quasi senza pietra..."
+    },
+    "door05": {
+      "mission_name": "Porta 5",
+      "text_description_line_01": "Sei in una situazione esplosiva. Federico ha",
+      "text_description_line_02": "devastato i tuoi luoghi di reclutamento e quasi",
+      "text_description_line_03": "tutti si nascondono sotto il letto: solo poche",
+      "text_description_line_04": "anime coraggiose firmano ancora con te. Gestisci",
+      "text_description_line_05": "quei maiali perché difendano, razzino e",
+      "text_description_line_06": "attacchino al posto tuo.",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Sei in una situazione esplosiva. Federico ha devastato i tuoi luoghi di reclutamento e quasi tutti si nascondono sotto il letto: solo poche anime coraggiose firmano ancora con te. Con solo un piccolo esercito tuo, devi gestire quei maiali perché difendano, razzino e attacchino al posto tuo, fornendo loro i rifornimenti necessari. Abbi cura delle tue truppe e gioca d'astuzia!"
+    },
+    "door05bonus": {
+      "mission_name": "Porta bonus 5",
+      "text_description_line_01": "I ratti hanno infestato il pollaio!",
+      "text_description_line_02": "In questa missione «pollastrella extra» puoi",
+      "text_description_line_03": "salvare l'ultima gallina: uccidi il Ratto.",
+      "text_description_line_04": "Occhio, i tuoi uomini sono contati e non c'è",
+      "text_description_line_05": "mastio! Mostra il lato migliore, tira fuori",
+      "text_description_line_06": "il rasoio e spunta quei peli pubici:",
+      "text_description_line_07": "è ora di fare gli uomini!",
+      "text_description_line_08": "",
+      "scenario_briefing": "Il pollaio è stato infestato dai ratti! E visto che sei in questa missione «pollastrella extra», puoi salvare l'unica gallina rimasta: uccidi il Ratto. Ma stai attento, hai solo uomini limitati. E niente mastio! Quindi mostra il tuo lato migliore, tira fuori il rasoio e spunta quei peli pubici: è ora di fare gli uomini!"
     }
   }
 }

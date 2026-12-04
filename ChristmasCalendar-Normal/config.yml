@@ -460,6 +460,11 @@ config-sparse:
               suggested-value:
                 enabled: true
                 sliderValue: 7
+    ally-deliveries:
+      config:
+        tax:
+          contents:
+            suggested-value: 0
   plugins:
     ChristmasCalendar-Maps:
       config:

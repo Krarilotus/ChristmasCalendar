@@ -121,3 +121,34 @@ door04_hint6: |
   Enclosing your castle will only work out for you, if you can utilize your positional advantage through fire throwers, oil engineers and other traps. Hence, invest your gold and resources first into troops then into your castle.
 door04_hint7: |
   Buying wheat while selling bread will result in profit.
+door05_story: |
+  ## Door 5
+
+  ![Overview of the map of door 5](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door05/Door05_preview.jpg)
+
+  Remember, remember, the 5th of December. A wild Frederick appearing, pigs squeaking and our recruitments stopping. Actually, that is today!
+
+  You will have to take on Frederick **without producing any units**. Your starting force is only holding up for the time being and diminished as you read this pamphlet. Looking at your situation it’s clear: you are well situated. Only a small effort is necessary to get your economy up and gold printed at the market. But as you can’t produce any units, you would have to spend your wealth in a different way. That is where your allies come in. In the top left corner Duc Truffe, in the top right corner on the mountains The Duke of Pigsbury and to your right side “The Hog” are supporting you and have Frederick surrounded. But they are greedy Pigs, greedy for resources, **your resources.** Can you supply them with the necessities to fight this war on your behalf?
+
+  When you beat Frederick without losing any Pig, you'll be in for a treat: scout to the mansion in the north-east and rescue the chicken!
+
+  This time for sure you won’t need these hints:
+
+  [Hint 1](#hint:door05_hint1) [Hint 2](#hint:door05_hint2) [Hint 3](#hint:door05_hint3) [Hint 4](#hint:door05_hint4) [Hint 5](#hint:door05_hint5) [Hint 6](#hint:door05_hint6) [Hint 7](#hint:door05_hint7)
+
+  Have fun with your new management position and good luck!\
+  by Krarilotus
+door05_hint1: |
+  Frederick always attacks and raids those that have the most gold. Do you want to take the hit?
+door05_hint2: |
+  The best way to help your allies is by providing them with their weapons of choice in low quantities. Big chunks of gold will do just fine as well.
+door05_hint3: |
+  Keeping the Pigs fed at all time is good, but you can also coordinate their assaults. Don’t forget to cancel an attack command after the attack has finished, else they wont recruit for the next one.
+door05_hint4: |
+  You can gather your army at your production to keep it safe from mangonels.
+door05_hint5: |
+  Bread production might be the most efficient to gain a bunch of gold fast early on, but weapons give you way more gold per worker employed. Scaling up production is the key for a constant supporting gold stream to your allies.
+door05_hint6: |
+  You can use traps to defend your economy from raiders.
+door05_hint7: |
+  You have some engineers, which might help out a lot to besiege Fredericks castle from your side.

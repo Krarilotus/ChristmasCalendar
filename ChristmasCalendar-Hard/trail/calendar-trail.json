@@ -164,8 +164,41 @@
       "click_half": 30,
       "requires": [
         "door03"
+      ]
+    },
+    "door05": {
+      "file": "missions/door05.json",
+      "position": {
+        "x": 239,
+        "y": 495
+      },
+      "click_half": 30,
+      "requires": [
+        "door04"
       ],
       "end": false
+    },
+    "door05bonus": {
+      "file": "missions/door05bonus.json",
+      "position": {
+        "x": 302,
+        "y": 458
+      },
+      "click_half": 30,
+      "kind": "side",
+      "unlock": {
+        "won": {
+          "mission": "door05",
+          "lords_alive": [
+            "yellow",
+            "blue",
+            "black"
+          ]
+        }
+      },
+      "reward": {
+        "chickens": 1
+      }
     }
   }
 }

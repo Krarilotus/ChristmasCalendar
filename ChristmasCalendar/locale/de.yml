@@ -120,3 +120,34 @@ door04_hint6: |
   Deine Burg zu schließen lohnt sich nur, wenn du die Positionsvorteile auch durch Feuerwerfer, Ölkipper und Mördergruben nutzen kannst. Deshalb solltest du zunächst in Armee, dann erst in die Burg investieren.
 door04_hint7: |
   Kaufe Weizen und verkaufe Brot, so machst du Profit!
+door05_story: |
+  ## Türchen 5
+
+  ![Übersicht der Karte von Türchen 5](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door05/Door05_preview.jpg)
+
+  Heute ist endlich der 5. Dezember. Vergiss nicht heute Abend deine Schuhe zu putzen... Oh, was ist das: Ein wilder Friedrich erscheint, die Schweine quieken und euer Strom an Rekruten wird unterbrochen.
+
+  Du musst dich in dieser Mission Friedrich stellen, **ohne eine einzige Einheit zu produzieren!** Deine Startarmee hält gerade noch für den Moment stand und nimmt ab während du gerade diese Broschüre liest. Deine Situation einschätzend wird klar: Du bist trotzdem in einer guten Position! Mit wenig Aufwand wird es dir möglich sein deine Wirtschaft ins Rollen zu bringen und die Geldscheine am Markt auszudrucken. Aber da du selbst keine Truppen ausheben kannst, musst du dich nach alternativen Investitionsmöglichkeiten umschauen. Dies bringt deine Verbündeten ins Spiel: In der oberen linken Ecke Herzog Truffe, in der oberen rechten Ecke auf dem Berg der Herzog von Pigsbury und zu deiner Rechten „Eber“ haben Friedrich in die Zange genommen. Aber diese gierigen Schweine gieren nach Ressourcen. **Deinen Ressourcen!** Kannst du sie mit allem Nötigen austatten um diesen Kampf an Deiner statt auszufechten?
+
+  Wenn du Friedrich besiegst, ohne ein einziges Schwein zu verlieren, erwartet dich ein Leckerbissen: Spähe zum Herrenhaus im Nordosten und rette das Huhn!
+
+  Dieses Mal brauchst du bestimmt keine Hinweise:
+
+  [Hinweis 1](#hint:door05_hint1) [Hinweis 2](#hint:door05_hint2) [Hinweis 3](#hint:door05_hint3) [Hinweis 4](#hint:door05_hint4) [Hinweis 5](#hint:door05_hint5) [Hinweis 6](#hint:door05_hint6) [Hinweis 7](#hint:door05_hint7)
+
+  Viel Spaß in deiner neuen Manager Position und viel Glück!\
+  von Krarilotus
+door05_hint1: |
+  Friedrich greift immer denjenigen mit dem meisten Gold an. Deshalb kannst du dir überlegen: Willst du wirklich den nächsten Schlag kassieren?
+door05_hint2: |
+  Die beste Möglichkeit deinen Verbündeten zu helfen ist es ihnen Grundnahrungsmittel, Eisen und Holz zur Verfügung zu stellen und ein Sortiment aus ihren ausgewählten Waffen. Eine große Summe an Gold macht den Job aber genauso gut!
+door05_hint3: |
+  Die Schweine durchzufüttern ist gut, du kannst aber auch ihre Angriffe koordinieren. Vergiss nicht den Angriffsbefehl abzubrechen, sobald Sie ihn ausgeführt haben um neue Rekrutierungen zu erlauben.
+door05_hint4: |
+  Du solltest deine Armee hinter deine Burg zur Produktion zurückziehen um sie vor Friedrichs Mangenbeschuss zu schützen.
+door05_hint5: |
+  Eine Brotuktion lässt dich schnell und billig große Summen an Gold generieren, Waffenproduktion generiert allerding noch mehr Gold pro Arbeiter. Nur wenn du die Produktion richtig hoch skalierst, wirst du genügend Gold produzieren um deine Schweine mit allem was sie brauchen könnten auszustatten.
+door05_hint6: |
+  Du kannst Fallen einsetzen um etwaige Raids auf deine Wirtschaft zu vereiteln.
+door05_hint7: |
+  Du hast einige Baumeister, welche dir sehr dabei helfen können die Burg von Friedrich von deiner Ecke aus unter Beschuss zu nehmen um auch einen Beitrag zu leisten.

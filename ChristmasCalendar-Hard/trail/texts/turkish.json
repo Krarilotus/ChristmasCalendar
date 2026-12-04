@@ -50,6 +50,30 @@
       "text_description_line_07": "",
       "text_description_line_08": "",
       "scenario_briefing": "Dördüncü kapının ardında pis suikastçılar pusuda. Her yandan geliyorlar. Lorduna ulaşmadan önce tetikte ol... bu arada lordun batı kıtasındaki yolculuğundan yeni döndü. Orada paralı askerlerin ne kadar kolay bulunduğunu görünce şok oldu. Şimdi kendisi de insan satın alıp köleleştirmek istiyor. Ona göz kulak ol ve onu sağ salim, ait olduğu kalesine geri götür! Ha, bir şey daha: taşımız tükenmek üzere..."
+    },
+    "door05": {
+      "mission_name": "Kapı 5",
+      "text_description_line_01": "Kendini patlamaya hazır bir durumda buldun.",
+      "text_description_line_02": "Frederick tüm asker toplama yerlerini yıktı ve",
+      "text_description_line_03": "artık kimse seninle anlaşma imzalamak istemiyor,",
+      "text_description_line_04": "gerçekten kimse! Bu domuzları senin yerine",
+      "text_description_line_05": "savunmaları, yağmalamaları ve saldırmaları için",
+      "text_description_line_06": "yönetmelisin.",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Kendini patlamaya hazır bir durumda buldun. Frederick tüm asker toplama yerlerini yıktı ve artık kimse seninle anlaşma imzalamak istemiyor, gerçekten kimse! Kendin ordu toplayamadığın için bu domuzları senin yerine savunmaları, yağmalamaları ve saldırmaları için yönetmeli, onlara gereken erzakı da sağlamalısın. Son kalan askerlerine iyi bak ve akıllıca oyna, bu iş kolay olmayacak!"
+    },
+    "door05bonus": {
+      "mission_name": "Bonus Kapı 5",
+      "text_description_line_01": "Fareler tavuk kümesini bastı!",
+      "text_description_line_02": "Bu yan piliç görevinde son tavuğu",
+      "text_description_line_03": "kurtarabilirsin: Fare'yi öldür. Yalnız dikkat,",
+      "text_description_line_04": "adamların sınırlı - ve ortada kale yok!",
+      "text_description_line_05": "O yüzden en iyi yönünü göster, tıraş bıçağını",
+      "text_description_line_06": "çıkar ve kasık kıllarını düzelt:",
+      "text_description_line_07": "artık adamlar olma vakti!",
+      "text_description_line_08": "",
+      "scenario_briefing": "Tavuk kümesini fareler bastı! Ve bu yan piliç görevinde olduğun için geriye kalan o tek tavuğu kurtarabilirsin: Fare'yi öldür. Ama dikkatli ol, elinde yalnızca sınırlı sayıda adam var. Ve kale de yok! O yüzden en iyi yönünü göster, tıraş bıçağını çıkar ve kasık kıllarını düzelt: artık adamlar olma vakti!"
     }
   }
 }

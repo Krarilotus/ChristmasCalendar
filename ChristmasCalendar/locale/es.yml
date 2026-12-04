@@ -121,3 +121,34 @@ door04_hint6: |
   Cerrar tu castillo solo te funcionará si aprovechas la ventaja de posición con lanzafuegos, ingenieros de aceite y otras trampas. Por tanto, invierte tu oro y recursos primero en tropas y después en el castillo.
 door04_hint7: |
   Comprar trigo mientras vendes pan te generará beneficios.
+door05_story: |
+  ## Puerta 5
+
+  ![Vista general del mapa de la puerta 5](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door05/Door05_preview.jpg)
+
+  Recuerda, recuerda el 5 de diciembre: aparece un Federico salvaje, los cerdos chillan y nuestro reclutamiento se detiene. ¡Vaya, pero si eso es hoy!
+
+  Tendrás que enfrentarte a Federico **sin producir ninguna unidad**. Tu fuerza inicial apenas aguanta por ahora y ya se está reduciendo mientras lees este panfleto. Al ver tu situación está claro: estás bien posicionado. Solo hace falta un pequeño esfuerzo para poner en marcha tu economía e imprimir oro en el mercado. Pero como no puedes producir unidades, tendrás que gastar tu riqueza de otra manera. Ahí es donde entran tus aliados. En la esquina superior izquierda Duc Truffe, arriba a la derecha en las montañas el Duque de Pigsbury y a tu derecha «El Jabalí» te apoyan y tienen rodeado a Federico. Pero son Cerdos codiciosos, ávidos de recursos: **tus recursos.** ¿Podrás suministrarles lo necesario para que libren esta guerra por ti?
+
+  Si vences a Federico sin perder a ningún Cerdo, te espera una sorpresa: ¡explora hacia la mansión del noreste y rescata a la gallina!
+
+  Esta vez seguro que no necesitarás estas pistas:
+
+  [Pista 1](#hint:door05_hint1) [Pista 2](#hint:door05_hint2) [Pista 3](#hint:door05_hint3) [Pista 4](#hint:door05_hint4) [Pista 5](#hint:door05_hint5) [Pista 6](#hint:door05_hint6) [Pista 7](#hint:door05_hint7)
+
+  ¡Diviértete en tu nuevo puesto de gestión y buena suerte!\
+  por Krarilotus
+door05_hint1: |
+  Federico siempre ataca y saquea a quien tiene más oro. ¿Seguro que quieres recibir tú el golpe?
+door05_hint2: |
+  La mejor forma de ayudar a tus aliados es enviarles sus armas favoritas en pequeñas cantidades. Grandes sumas de oro también sirven perfectamente.
+door05_hint3: |
+  Mantener a los Cerdos bien alimentados en todo momento está bien, pero también puedes coordinar sus asaltos. No olvides cancelar la orden de ataque cuando terminen, o no reclutarán para el siguiente.
+door05_hint4: |
+  Puedes reunir a tu ejército junto a tu zona de producción para mantenerlo a salvo de los mangoneles.
+door05_hint5: |
+  La producción de pan puede ser lo más eficiente para ganar bastante oro rápido al principio, pero las armas te dan mucho más oro por trabajador empleado. Escalar la producción es la clave para mantener un flujo constante de oro hacia tus aliados.
+door05_hint6: |
+  Puedes usar trampas para defender tu economía de los saqueadores.
+door05_hint7: |
+  Tienes algunos ingenieros que pueden ayudarte mucho a asediar el castillo de Federico desde tu lado.

@@ -121,3 +121,34 @@ door04_hint6: |
   A várad bezárása csak akkor válik be, ha ki tudod használni a helyzeti előnyödet tűzhajítókkal, olajöntő mérnökökkel és más csapdákkal. Ezért az aranyadat és nyersanyagaidat előbb csapatokba fektesd, és csak aztán a várba.
 door04_hint7: |
   Ha búzát veszel és kenyeret adsz el, az tiszta hasznot hoz.
+door05_story: |
+  ## 5. ajtó
+
+  ![A(z) 5. ajtó térképének áttekintése](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door05/Door05_preview.jpg)
+
+  Emlékezz, emlékezz december 5-ére! Egy vad Frigyes bukkan fel, a disznók visítanak, a toborzásunk pedig leáll. Nahát, hiszen az pont ma van!
+
+  Frigyessel kell szembenézned úgy, hogy **egyetlen egységet sem képezhetsz**. A kezdő sereged is csak ideig-óráig tart ki, és már most fogyatkozik, miközben ezt a röplapot olvasod. A helyzetedet elnézve egyértelmű: remek helyen vagy. Csak egy kis erőfeszítés kell, hogy beindítsd a gazdaságot, és szinte nyomtasd az aranyat a piacon. De mivel nem tudsz egységeket képezni, máshogy kell elköltened a vagyonodat. Itt jönnek a képbe a szövetségeseid. A bal felső sarokban Duc Truffe, a jobb felső sarokban a hegyeken Pigsbury hercege, tőled jobbra pedig „A Kan” támogat téged, körbezárva Frigyest. De mohó Disznók ők, akik erőforrásokra áhítoznak — **a te erőforrásaidra.** El tudod látni őket mindennel, hogy megvívják helyetted ezt a háborút?
+
+  Ha úgy győzöd le Frigyest, hogy egyetlen Disznót sem veszítesz el, remek meglepetés vár rád: derítsd fel az északkeleti udvarházat, és mentsd meg a csirkét!
+
+  Ezúttal biztosan nem lesz szükséged ezekre a tippekre:
+
+  [Tipp 1](#hint:door05_hint1) [Tipp 2](#hint:door05_hint2) [Tipp 3](#hint:door05_hint3) [Tipp 4](#hint:door05_hint4) [Tipp 5](#hint:door05_hint5) [Tipp 6](#hint:door05_hint6) [Tipp 7](#hint:door05_hint7)
+
+  Jó szórakozást az új menedzseri pozíciódban, és sok szerencsét!\
+  készítette: Krarilotus
+door05_hint1: |
+  Frigyes mindig azt támadja és fosztogatja, akinek a legtöbb aranya van. Biztos, hogy te akarod kapni a pofont?
+door05_hint2: |
+  A legjobb módja a szövetségeseid támogatásának, ha kis mennyiségben küldöd nekik a kedvenc fegyvereiket. A nagyobb aranyadományok is bőven megteszik.
+door05_hint3: |
+  A Disznók folyamatos etetése jó dolog, de a támadásaikat is összehangolhatod. Ne felejtsd el visszavonni a támadási parancsot, miután végeztek, különben nem toboroznak a következőhöz.
+door05_hint4: |
+  A seregedet a termelőépületeid közelében gyűjtheted össze, hogy biztonságban legyen a kővetőgépektől.
+door05_hint5: |
+  Eleinte a kenyértermelés a leggyorsabb módja a pénzszerzésnek, de a fegyverek sokkal több aranyat hoznak munkásonként. A termelés felskálázása a kulcs ahhoz, hogy folyamatos aranyfolyamot biztosíts a szövetségeseidnek.
+door05_hint6: |
+  Csapdákkal megvédheted a gazdaságodat a portyázóktól.
+door05_hint7: |
+  Van néhány mérnököd, akik sokat segíthetnek Frigyes várának ostromában a te oldaladról.

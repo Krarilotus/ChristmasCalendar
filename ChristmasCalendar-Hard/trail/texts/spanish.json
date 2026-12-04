@@ -50,6 +50,30 @@
       "text_description_line_07": "",
       "text_description_line_08": "",
       "scenario_briefing": "Unos asesinos inmundos acechan tras la cuarta puerta. Vienen por todas partes. Ponte en guardia antes de que vayan a por tu señor... y, por cierto, tu señor acaba de volver de su viaje al continente del oeste. Le impresionó lo fácil que es conseguir mercenarios. Ahora quiere comprar gente y esclavizarla él mismo. ¡No lo pierdas de vista y llévalo sano y salvo a su torreón, que es donde debe estar! Ah, y otra cosa: nos estamos quedando sin piedra..."
+    },
+    "door05": {
+      "mission_name": "Puerta 5",
+      "text_description_line_01": "Te encuentras en una situación explosiva. Federico",
+      "text_description_line_02": "destruyó todas tus instalaciones de reclutamiento",
+      "text_description_line_03": "y ahora nadie quiere firmar contigo, ¡pero nadie!",
+      "text_description_line_04": "Tendrás que manejar a esos cerdos para que",
+      "text_description_line_05": "defiendan, saqueen y ataquen por ti.",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Te encuentras en una situación explosiva. Federico destruyó todas tus instalaciones de reclutamiento y ahora nadie quiere firmar contigo, ¡pero nadie! Como no puedes reclutar un ejército propio, tendrás que manejar a esos cerdos para que defiendan, saqueen y ataquen por ti, y darles los suministros necesarios. Cuida de tus últimas tropas y juega con cabeza, ¡que esto no será fácil!"
+    },
+    "door05bonus": {
+      "mission_name": "Puerta bonus 5",
+      "text_description_line_01": "¡Las ratas han plagado el gallinero!",
+      "text_description_line_02": "En esta misión de «gallinita aparte» puedes",
+      "text_description_line_03": "salvar a la última gallina: mata a la Rata.",
+      "text_description_line_04": "Ojo, tus hombres son limitados ¡y sin torreón!",
+      "text_description_line_05": "Así que pon tu mejor perfil, saca la cuchilla",
+      "text_description_line_06": "y recórtate el vello púbico:",
+      "text_description_line_07": "¡es hora de ser todos unos hombres!",
+      "text_description_line_08": "",
+      "scenario_briefing": "¡El gallinero ha sido plagado por las ratas! Y como estás en esta misión de «gallinita aparte», puedes rescatar a la única gallina que queda: mata a la Rata. Pero ten cuidado, solo tienes hombres limitados. ¡Y ningún torreón! Así que pon tu mejor perfil, saca la cuchilla y recórtate el vello púbico: ¡es hora de ser todos unos hombres!"
     }
   }
 }

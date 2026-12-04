@@ -1,0 +1,34 @@
+{
+  "$schema": "https://github.com/gynt/ucp-extension-custom-skirmish-trails/resources/mission.schema.json",
+  "format": 1,
+  "map_name": "Door05Bonus",
+  "mission_type": "skirmish_scenario",
+  "difficulty_scaling": "none",
+  "scenario_player_name": "profile",
+  "text_description": [
+    "Rats have plagued the chicken coop!",
+    "On this side-chick mission you can save the",
+    "last chicken: kill the Rat. Mind you, your",
+    "men are limited - and there is no keep!",
+    "So get your best side forward, get the razor",
+    "out and trim those pubic hairs:",
+    "it is time to men up!",
+    ""
+  ],
+  "mission_name": "Bonus Door 5",
+  "scenario_briefing": "The chicken coop has been plagued by rats! And because you are on this side-chick mission, you can rescue the one chicken that is left: kill the Rat. But be aware, you've only got limited men. And no keep! So get your best side forward, get the razor out and trim those pubic hairs, it is time to men up!",
+  "scenario_campfire": "signpost",
+  "unit_limit": {
+    "formula": {
+      "base": 2500,
+      "offset": 40
+    }
+  },
+  "players": [
+    {}
+  ],
+  "icon": {
+    "available": 101,
+    "won": 102
+  }
+}

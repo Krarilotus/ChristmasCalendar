@@ -50,6 +50,30 @@
       "text_description_line_07": "",
       "text_description_line_08": "",
       "scenario_briefing": "Mocskos orgyilkosok lapulnak a negyedik ajtó mögött. Minden irányból jönnek. Légy résen, mielőtt az urad nyomába erednek... apropó, az urad épp most tért vissza a nyugati kontinensen tett útjáról. Megdöbbentette, milyen könnyű ott zsoldost szerezni. Most ő maga akar embereket venni és rabszolgasorba hajtani. Tartsd szemmel, és kísérd épségben vissza a várába, ahová tartozik! Ja, és még valami: fogytán a kövünk..."
+    },
+    "door05": {
+      "mission_name": "5. ajtó",
+      "text_description_line_01": "Robbanékony helyzetbe kerültél. Frigyes lerombolta",
+      "text_description_line_02": "a toborzóhelyeidet, és most senki sem akar hozzád",
+      "text_description_line_03": "szegődni, na jó, csak pár lándzsával vagy íjjal",
+      "text_description_line_04": "fürge bandita! Neked kell irányítanod a disznókat,",
+      "text_description_line_05": "hogy helyetted védekezzenek, portyázzanak és",
+      "text_description_line_06": "támadjanak.",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Robbanékony helyzetbe kerültél. Frigyes lerombolta a toborzóhelyeidet, és most senki sem akar hozzád szegődni, na jó, senki, csak néhány lándzsával vagy íjjal fürge bandita! Mivel saját sereget alig toborozhatsz, neked kell irányítanod a disznókat, hogy helyetted védekezzenek, portyázzanak és támadjanak, és el kell látnod őket mindennel, ami kell. Vigyázz az utolsó csapataidra és játssz okosan, mert ez nem lesz sétagalopp!"
+    },
+    "door05bonus": {
+      "mission_name": "Bónusz 5. ajtó",
+      "text_description_line_01": "Patkányok lepték el a tyúkólat!",
+      "text_description_line_02": "Ebben a mellékcsirke-küldetésben megmentheted",
+      "text_description_line_03": "az utolsó csirkét: öld meg a Patkányt. De",
+      "text_description_line_04": "vigyázz, kevés az embered - és nincs várad!",
+      "text_description_line_05": "Mutasd a legjobb oldalad, kapd elő a borotvát",
+      "text_description_line_06": "és nyírd meg a fanszőrt:",
+      "text_description_line_07": "ideje férfiaknak lenni!",
+      "text_description_line_08": "",
+      "scenario_briefing": "A tyúkólat ellepték a patkányok! És mivel ezen a mellékcsirke-küldetésen vagy, megmentheted az egyetlen megmaradt csirkét: öld meg a Patkányt. De vigyázz, korlátozott számú embered van. És nincs vár! Szóval mutasd a legjobb oldalad, kapd elő a borotvát és nyírd meg a fanszőrt: ideje férfiaknak lenni!"
     }
   }
 }

@@ -5,6 +5,7 @@
   "mission_name": "Door 4",
   "mission_type": "skirmish_scenario",
   "difficulty_scaling": "none",
+  "scenario_player_name": "profile",
   "text_description": [
     "These filthy assassins lurk behind the fourth",
     "door. They come from all sides. Be aware and",

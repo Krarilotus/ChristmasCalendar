@@ -50,6 +50,30 @@
       "text_description_line_07": "",
       "text_description_line_08": "",
       "scenario_briefing": "Za czwartymi drzwiami czają się plugawi asasyni. Nadciągają ze wszystkich stron. Miej się na baczności, zanim dopadną twojego pana... a przy okazji, twój pan właśnie wrócił z podróży na zachodni kontynent. Zszokowało go, jak łatwo tam o najemników. Teraz sam chce kupować ludzi i robić z nich niewolników. Pilnuj go i odprowadź bezpiecznie do jego twierdzy, tam gdzie jego miejsce! A, i jeszcze jedno: kończy nam się kamień..."
+    },
+    "door05": {
+      "mission_name": "Drzwi 5",
+      "text_description_line_01": "Jesteś w wybuchowej sytuacji. Fryderyk zniszczył",
+      "text_description_line_02": "wszystkie twoje miejsca rekrutacji i nikt nie chce",
+      "text_description_line_03": "się u ciebie zaciągnąć, naprawdę nikt! Musisz",
+      "text_description_line_04": "pokierować tymi świniami, by broniły, łupiły i",
+      "text_description_line_05": "atakowały za ciebie.",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Jesteś w wybuchowej sytuacji. Fryderyk zniszczył wszystkie twoje miejsca rekrutacji i nikt nie chce się u ciebie zaciągnąć, naprawdę nikt! Skoro nie możesz sam zebrać armii, musisz pokierować tymi świniami, by broniły, łupiły i atakowały za ciebie, i zaopatrzyć je we wszystko, czego potrzebują. Dbaj o ostatnie oddziały i graj rozważnie, bo łatwo nie będzie!"
+    },
+    "door05bonus": {
+      "mission_name": "Bonusowe Drzwi 5",
+      "text_description_line_01": "Szczury opanowały kurnik!",
+      "text_description_line_02": "W tej misji z kurką na boku możesz uratować",
+      "text_description_line_03": "ostatnią kurę: zabij Szczura. Uważaj, masz",
+      "text_description_line_04": "ograniczoną liczbę ludzi - i żadnej twierdzy!",
+      "text_description_line_05": "Pokaż się z najlepszej strony, wyciągnij",
+      "text_description_line_06": "maszynkę i przytnij włosy łonowe:",
+      "text_description_line_07": "czas być prawdziwymi mężczyznami!",
+      "text_description_line_08": "",
+      "scenario_briefing": "Kurnik został opanowany przez szczury! A skoro jesteś w tej misji z kurką na boku, możesz uratować jedyną kurę, jaka została: zabij Szczura. Ale uważaj, masz ograniczoną liczbę ludzi. I żadnej twierdzy! Więc pokaż się z najlepszej strony, wyciągnij maszynkę i przytnij włosy łonowe: czas być prawdziwymi mężczyznami!"
     }
   }
 }

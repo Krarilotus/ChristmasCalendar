@@ -50,6 +50,30 @@
       "text_description_line_07": "",
       "text_description_line_08": "",
       "scenario_briefing": "Diese dreckigen Assassinen lauern hinter dem vierten Tuerchen. Sie kommen von allen Seiten! Sei achtsam und verteidige dich und deinen Lord... ach und uebrigens: dein Lord kam gerade erst von seiner Reise ueber den westlichen Kontinent zurueck. Er war schockiert von der Sklaverei und der Verfuegbarkeit von Soeldnern. Er kann es kaum erwarten selbst Leute zu kaufen und zu versklaven. Behalte ihn lieber im Auge, und geleite ihn sicher zurueck auf seinen Bergfried, wo er hingehoert. Ah und noch etwas, unsere Steinvorräte gehen langsam zur Neige..."
+    },
+    "door05": {
+      "mission_name": "Türchen 5",
+      "text_description_line_01": "Du findest dich in einer brisanten Situation",
+      "text_description_line_02": "wieder. Friedrich hat deine Ausbildungsstätten",
+      "text_description_line_03": "zerstoert und nun moechte keiner mehr deiner",
+      "text_description_line_04": "Armee beitreten... na ja, nur Banditen, die",
+      "text_description_line_05": "flink mit Speer oder Bogen sind! Du bist",
+      "text_description_line_06": "darauf angewiesen, dass deine drei Schweine",
+      "text_description_line_07": "fuer dich Friedrich abwehren, ueberfallen und",
+      "text_description_line_08": "letztendlich ueberwältigen.",
+      "scenario_briefing": "Du findest dich in einer brisanten Situation wieder. Friedrich hat deine Ausbildungsstätten zerstoert und nun moechte keiner mehr deiner Armee beitreten... na ja, niemand außer ein paar Banditen, die flink mit Speer oder Bogen sind! Da du selbst kaum eine Armee ausheben kannst, bist du darauf angewiesen, dass deine drei Schweine fuer dich Friedrich abwehren, ueberfallen und letztendlich ueberwältigen. Dieses unkoordinierte Pack braucht allerdings strikte Anweisungen, sonst passiert da nämlich gar nichts. Sie koennten außerdem etwas Unterstuetzung vertragen um ihre Wirtschaft so richtig in Gang zu bringen. Die Mittel hast du ja jetzt! Pass bloß auf, dass du nicht vorher stirbst!"
+    },
+    "door05bonus": {
+      "mission_name": "Bonus-Türchen 5",
+      "text_description_line_01": "Ratten haben den Huehnerstall heimgesucht!",
+      "text_description_line_02": "In dieser Neben-Huehnchen-Mission rettest du",
+      "text_description_line_03": "das letzte Huhn: toete die Ratte. Achtung,",
+      "text_description_line_04": "deine Männer sind knapp - und kein Bergfried!",
+      "text_description_line_05": "Zeig dich von deiner besten Seite, hol den",
+      "text_description_line_06": "Rasierer raus und stutz die Schamhaare:",
+      "text_description_line_07": "Es ist Zeit, deine Männer zu stehen!",
+      "text_description_line_08": "",
+      "scenario_briefing": "Der Huehnerstall wurde von Ratten heimgesucht! Und weil du auf dieser Neben-Huehnchen-Mission bist, kannst du das eine uebrige Huhn retten: toete die Ratte. Aber Achtung, du hast nur begrenzt Männer. Und keinen Bergfried! Also zeig dich von deiner Schokoladenseite, hol den Rasierer raus und stutz die Schamhaare, es ist Zeit, deine Männer zu stehen!"
     }
   }
 }
