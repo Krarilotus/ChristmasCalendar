@@ -1,0 +1,79 @@
+{
+  "trail_title": "Le Noël du croisé",
+  "trail_summary": "Une porte par jour, dès le 1er décembre",
+  "mission_locked_text": "Cette porte s'ouvre le {date}.",
+  "missions": {
+    "door01": {
+      "mission_name": "Porte 1",
+      "text_description_line_01": "Saladin et l'Émir se font la guerre depuis une",
+      "text_description_line_02": "éternité. Saladin a pris l'avantage : il a",
+      "text_description_line_03": "convaincu la plupart des seigneurs du Pays des",
+      "text_description_line_04": "Rivières de se battre pour lui. Il est temps d'en",
+      "text_description_line_05": "finir, de reprendre votre donjon et d'abattre ce",
+      "text_description_line_06": "vieux riche et cruel une bonne fois pour toutes !",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Saladin et l'Émir se font la guerre depuis une éternité. Saladin a pris l'avantage, car il a convaincu la plupart des seigneurs du Pays des Rivières de se battre pour lui. À Noël dernier, pendant votre visite chez l'Émir, le comte Doubletongue, dit « le Serpent », vous a trahi et a rasé votre château. Vous êtes le dernier ami qu'il reste à l'Émir, mais ses réserves s'épuisent... il ne pourra pas vous héberger éternellement. Il a rassemblé quelques troupes et vous en confie le commandement. Battez-vous et reconquérez des terres à l'extrême est. Si vous acceptez, vous aurez peut-être l'occasion d'abattre ce Serpent à la langue de vipère. C'est sûrement l'or brillant de Saladin qui l'a retourné contre vous... Il est temps d'en finir, de reprendre votre donjon et d'abattre ce vieux riche et cruel une bonne fois pour toutes !"
+    },
+    "door02": {
+      "mission_name": "Porte 2",
+      "text_description_line_01": "Le Shérif vous a invité à une partie. Deux Sultans",
+      "text_description_line_02": "vous toisent depuis les hauteurs, et un unique",
+      "text_description_line_03": "couloir à travers les montagnes mène à son",
+      "text_description_line_04": "château, seul chemin par lequel vos ennemis",
+      "text_description_line_05": "peuvent vous atteindre. Vous êtes arrivé pieds",
+      "text_description_line_06": "nus, avec une économie toute nue. Vite, quittez le",
+      "text_description_line_07": "sable avant que les serpents ne mordent, et en",
+      "text_description_line_08": "avant vers l'oasis !",
+      "scenario_briefing": "Le Shérif vous a invité à une partie. Vu d'en haut, ce petit bout de terre a l'air simple. Deux Sultans vous toisent depuis les hauteurs, un de chaque côté, et un unique couloir à travers les montagnes mène au château du Shérif. C'est aussi le seul chemin par lequel vos ennemis peuvent vous atteindre, et ils semblent prêts à frapper à tout instant. Vous êtes arrivé pieds nus, avec une économie dans son plus simple appareil. Vite, quittez le sable avant que les serpents ne mordent, et en avant vers l'oasis !"
+    },
+    "door03": {
+      "mission_name": "Porte 3",
+      "text_description_line_01": "Ces bêtes (et Frédéric) ont pris ce territoire et",
+      "text_description_line_02": "enlevé nos meilleurs artisans. Il nous les faut",
+      "text_description_line_03": "tous avant d'affronter le Loup. Éliminez-les pour",
+      "text_description_line_04": "libérer vos ouvriers. Vous ne pouvez plus",
+      "text_description_line_05": "construire ni murs ni tours.",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Ces bêtes (et Frédéric) ont pris ce territoire et enlevé nos meilleurs artisans : le Serpent détient nos tanneurs, le Rat a enfermé nos tourneurs de piques, le Porc torture nos forgerons et Frédéric a raflé nos armuriers. Il nous les faut tous avant d'affronter le Loup. Alors bougez-vous les fesses et éliminez-les pour récupérer vos ouvriers ! Prudence toutefois : vous ne pouvez plus construire ni murs ni tours, et vos ingénieurs se comptent sur les doigts d'une main. Impossible aussi d'acheter ou de vendre des armes. Faites au mieux avec ce que vous avez !"
+    },
+    "door04": {
+      "mission_name": "Porte 4",
+      "text_description_line_01": "D'immondes assassins rôdent derrière la quatrième",
+      "text_description_line_02": "porte. Ils viennent de partout. Restez sur vos",
+      "text_description_line_03": "gardes avant qu'ils ne s'en prennent à votre",
+      "text_description_line_04": "seigneur... Gardez un œil sur lui et ramenez-le",
+      "text_description_line_05": "sain et sauf dans son donjon, là où est sa place !",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "D'immondes assassins rôdent derrière la quatrième porte. Ils viennent de partout. Restez sur vos gardes avant qu'ils ne s'en prennent à votre seigneur... Au fait, votre seigneur rentre tout juste de son voyage sur le continent de l'ouest. Il a été choqué de voir avec quelle facilité on y loue des mercenaires. Du coup, il veut lui-même acheter des gens et en faire ses esclaves. Gardez un œil sur lui et ramenez-le sain et sauf dans son donjon, là où est sa place ! Ah, et encore une chose : on n'a presque plus de pierre..."
+    },
+    "door05": {
+      "mission_name": "Porte 5",
+      "text_description_line_01": "Vous voilà dans une situation explosive. Frédéric",
+      "text_description_line_02": "a détruit tous vos lieux de recrutement et plus",
+      "text_description_line_03": "personne ne veut signer chez vous, vraiment",
+      "text_description_line_04": "personne ! À vous de diriger ces porcs pour qu'ils",
+      "text_description_line_05": "défendent, pillent et attaquent à votre place.",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Vous voilà dans une situation explosive. Frédéric a détruit tous vos lieux de recrutement et plus personne ne veut signer chez vous, vraiment personne ! Comme vous ne pouvez pas lever d'armée vous-même, à vous de diriger ces porcs pour qu'ils défendent, pillent et attaquent à votre place, en leur fournissant le nécessaire. Prenez soin de vos dernières troupes et jouez finement : ce ne sera pas une partie de plaisir !"
+    },
+    "door05bonus": {
+      "mission_name": "Porte bonus 5",
+      "text_description_line_01": "Les rats ont envahi le poulailler !",
+      "text_description_line_02": "Dans cette mission poulette annexe, sauvez la",
+      "text_description_line_03": "dernière poule : tuez le Rat. Attention, vos",
+      "text_description_line_04": "hommes sont comptés - et il n'y a pas de donjon !",
+      "text_description_line_05": "Montrez votre meilleur profil, sortez le rasoir",
+      "text_description_line_06": "et taillez ces poils pubiens :",
+      "text_description_line_07": "il est temps d'être de vrais hommes !",
+      "text_description_line_08": "",
+      "scenario_briefing": "Le poulailler a été envahi par les rats ! Et comme vous êtes sur cette mission poulette annexe, vous pouvez secourir la seule poule qui reste : tuez le Rat. Mais prenez garde, vous n'avez que des hommes en nombre limité. Et pas de donjon ! Alors montrez votre meilleur profil, sortez le rasoir et taillez ces poils pubiens : il est temps d'être de vrais hommes !"
+    }
+  }
+}

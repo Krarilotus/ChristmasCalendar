@@ -1,0 +1,79 @@
+{
+  "trail_title": "Święta krzyżowca",
+  "trail_summary": "Jedne drzwi dziennie, od 1 grudnia",
+  "mission_locked_text": "Te drzwi otworzą się {date}.",
+  "missions": {
+    "door01": {
+      "mission_name": "Drzwi 1",
+      "text_description_line_01": "Saladyn i Emir walczą ze sobą od wieków. Saladyn",
+      "text_description_line_02": "zdobył przewagę: przekonał większość panów Krainy",
+      "text_description_line_03": "Rzek, by walczyli po jego stronie. Czas skończyć",
+      "text_description_line_04": "tę wojnę, odzyskać twierdzę i raz na zawsze",
+      "text_description_line_05": "rozprawić się z tym okrutnym bogaczem!",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Saladyn i Emir walczą ze sobą od wieków. Saladyn zdobył przewagę, bo przekonał większość panów Krainy Rzek, by walczyli po jego stronie. W ostatnie święta, gdy gościłeś u Emira, hrabia Doubletongue, zwany Wężem, zdradził cię i zrównał twój zamek z ziemią. Jesteś ostatnim przyjacielem Emira, ale jego zapasy się kończą... nie może cię gościć w nieskończoność. Zebrał trochę wojska i oddał ci dowództwo. Walcz i odbij dla siebie ziemie na dalekim wschodzie. Jeśli się zgodzisz, może nadarzy się okazja, by zabić tego dwulicowego Węża. To pewnie lśniące złoto Saladyna obróciło go przeciwko tobie... Czas skończyć tę wojnę, odzyskać twierdzę i raz na zawsze rozprawić się z tym okrutnym bogaczem!"
+    },
+    "door02": {
+      "mission_name": "Drzwi 2",
+      "text_description_line_01": "Szeryf zaprosił cię na potyczkę. Po obu stronach",
+      "text_description_line_02": "górują nad tobą dwaj Sułtani, a jedyny korytarz",
+      "text_description_line_03": "przez góry prowadzi do jego zamku, jedynej drogi,",
+      "text_description_line_04": "którą wrogowie mogą do ciebie dotrzeć. Przyszedłeś",
+      "text_description_line_05": "boso, a gospodarkę masz gołą. Pospiesz się, wyjdź",
+      "text_description_line_06": "z piasków, zanim ugryzą cię węże, i ruszaj z",
+      "text_description_line_07": "kopyta do oazy!",
+      "text_description_line_08": "",
+      "scenario_briefing": "Szeryf zaprosił cię na potyczkę. Z góry ta maleńka kraina wygląda na prostą. Po obu stronach górują nad tobą dwaj Sułtani, a jedyny korytarz przez góry prowadzi do zamku Szeryfa. To także jedyna droga, którą wrogowie mogą do ciebie dotrzeć, a wyglądają, jakby mieli uderzyć w każdej chwili. Przyszedłeś boso, a gospodarkę masz gołą jak święty turecki. Pospiesz się, wyjdź z piasków, zanim ugryzą cię węże, i ruszaj z kopyta do oazy!"
+    },
+    "door03": {
+      "mission_name": "Drzwi 3",
+      "text_description_line_01": "Te zwierzęta (i Fryderyk) zajęły to terytorium i",
+      "text_description_line_02": "porwały naszych najlepszych rzemieślników.",
+      "text_description_line_03": "Potrzebujemy ich wszystkich, zanim staniemy",
+      "text_description_line_04": "przeciw Wilkowi. Pokonaj ich, by odzyskać",
+      "text_description_line_05": "robotników. Nie możesz też budować murów ani wież.",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Te zwierzęta (i Fryderyk) zajęły to terytorium i porwały naszych najlepszych rzemieślników: Wąż ma naszych garbarzy, Szczur uwięził tokarzy pik, Świnia torturuje kowali, a Fryderyk porwał płatnerzy. Potrzebujemy ich wszystkich, zanim staniemy przeciw Wilkowi. Rusz więc tyłek i pokonaj ich, by odzyskać robotników! Ale uważaj: nie możesz budować murów ani wież, a inżynierów masz jak na lekarstwo. Nie kupisz też ani nie sprzedasz broni. Rób, co możesz, z tym, co masz!"
+    },
+    "door04": {
+      "mission_name": "Drzwi 4",
+      "text_description_line_01": "Za czwartymi drzwiami czają się plugawi asasyni.",
+      "text_description_line_02": "Nadciągają ze wszystkich stron. Miej się na",
+      "text_description_line_03": "baczności, zanim dopadną twojego pana... Pilnuj go",
+      "text_description_line_04": "i odprowadź bezpiecznie do jego twierdzy, tam",
+      "text_description_line_05": "gdzie jego miejsce!",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Za czwartymi drzwiami czają się plugawi asasyni. Nadciągają ze wszystkich stron. Miej się na baczności, zanim dopadną twojego pana... a przy okazji, twój pan właśnie wrócił z podróży na zachodni kontynent. Zszokowało go, jak łatwo tam o najemników. Teraz sam chce kupować ludzi i robić z nich niewolników. Pilnuj go i odprowadź bezpiecznie do jego twierdzy, tam gdzie jego miejsce! A, i jeszcze jedno: kończy nam się kamień..."
+    },
+    "door05": {
+      "mission_name": "Drzwi 5",
+      "text_description_line_01": "Jesteś w wybuchowej sytuacji. Fryderyk zdemolował",
+      "text_description_line_02": "twoje miejsca rekrutacji i większość ludzi chowa",
+      "text_description_line_03": "się pod łóżkiem: tylko garstka śmiałków wciąż",
+      "text_description_line_04": "się u ciebie zaciąga. Pokieruj tymi świniami,",
+      "text_description_line_05": "by broniły, łupiły i atakowały za ciebie.",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Jesteś w wybuchowej sytuacji. Fryderyk zdemolował twoje miejsca rekrutacji i większość ludzi chowa się pod łóżkiem: tylko garstka śmiałków wciąż się u ciebie zaciąga. Mając tylko niewielką własną armię, musisz pokierować tymi świniami, by broniły, łupiły i atakowały za ciebie, i zaopatrzyć je we wszystko, czego potrzebują. Dbaj o swoje oddziały i graj rozważnie!"
+    },
+    "door05bonus": {
+      "mission_name": "Bonusowe Drzwi 5",
+      "text_description_line_01": "Szczury opanowały kurnik!",
+      "text_description_line_02": "W tej misji z kurką na boku możesz uratować",
+      "text_description_line_03": "ostatnią kurę: zabij Szczura. Uważaj, masz",
+      "text_description_line_04": "ograniczoną liczbę ludzi - i żadnej twierdzy!",
+      "text_description_line_05": "Pokaż się z najlepszej strony, wyciągnij",
+      "text_description_line_06": "maszynkę i przytnij włosy łonowe:",
+      "text_description_line_07": "czas być prawdziwymi mężczyznami!",
+      "text_description_line_08": "",
+      "scenario_briefing": "Kurnik został opanowany przez szczury! A skoro jesteś w tej misji z kurką na boku, możesz uratować jedyną kurę, jaka została: zabij Szczura. Ale uważaj, masz ograniczoną liczbę ludzi. I żadnej twierdzy! Więc pokaż się z najlepszej strony, wyciągnij maszynkę i przytnij włosy łonowe: czas być prawdziwymi mężczyznami!"
+    }
+  }
+}

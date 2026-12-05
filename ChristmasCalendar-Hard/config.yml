@@ -1,0 +1,494 @@
+config-sparse:
+  modules:
+    aiSwapper:
+      config:
+        ai:
+          rat:
+            portrait:
+              contents:
+                suggested-value:
+                  name: Rat
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Rat/
+                  active: true
+            aic:
+              contents:
+                suggested-value:
+                  name: "Rat"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Rat/
+                  active: true
+            lord:
+              contents:
+                suggested-value:
+                  name: "Rat"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Rat/
+                  active: true
+            startTroops:
+              contents:
+                suggested-value:
+                  name: "Rat"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Rat/
+                  active: true
+          snake:
+            portrait:
+              contents:
+                suggested-value:
+                  name: Snake
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Snake/
+                  active: true
+            aic:
+              contents:
+                suggested-value:
+                  name: "Snake"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Snake/
+                  active: true
+            lord:
+              contents:
+                suggested-value:
+                  name: "Snake"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Snake/
+                  active: true
+            startTroops:
+              contents:
+                suggested-value:
+                  name: "Snake"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Snake/
+                  active: true
+          pig:
+            portrait:
+              contents:
+                suggested-value:
+                  name: Pig
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Pig/
+                  active: true
+            aic:
+              contents:
+                suggested-value:
+                  name: "Pig"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Pig/
+                  active: true
+            lord:
+              contents:
+                suggested-value:
+                  name: "Pig"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Pig/
+                  active: true
+            startTroops:
+              contents:
+                suggested-value:
+                  name: "Pig"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Pig/
+                  active: true
+          wolf:
+            portrait:
+              contents:
+                suggested-value:
+                  name: Wolf
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Wolf/
+                  active: true
+            aic:
+              contents:
+                suggested-value:
+                  name: "Wolf"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Wolf/
+                  active: true
+            lord:
+              contents:
+                suggested-value:
+                  name: "Wolf"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Wolf/
+                  active: true
+            startTroops:
+              contents:
+                suggested-value:
+                  name: "Wolf"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Wolf/
+                  active: true
+          saladin:
+            portrait:
+              contents:
+                suggested-value:
+                  name: Saladin
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Saladin/
+                  active: true
+            aic:
+              contents:
+                suggested-value:
+                  name: "Saladin"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Saladin/
+                  active: true
+            lord:
+              contents:
+                suggested-value:
+                  name: "Saladin"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Saladin/
+                  active: true
+            startTroops:
+              contents:
+                suggested-value:
+                  name: "Saladin"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Saladin/
+                  active: true
+          caliph:
+            portrait:
+              contents:
+                suggested-value:
+                  name: Caliph
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Caliph/
+                  active: true
+            aic:
+              contents:
+                suggested-value:
+                  name: "Caliph"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Caliph/
+                  active: true
+            lord:
+              contents:
+                suggested-value:
+                  name: "Caliph"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Caliph/
+                  active: true
+            startTroops:
+              contents:
+                suggested-value:
+                  name: "Caliph"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Caliph/
+                  active: true
+          sultan:
+            portrait:
+              contents:
+                suggested-value:
+                  name: Sultan
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Sultan/
+                  active: true
+            aic:
+              contents:
+                suggested-value:
+                  name: "Sultan"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Sultan/
+                  active: true
+            lord:
+              contents:
+                suggested-value:
+                  name: "Sultan"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Sultan/
+                  active: true
+            startTroops:
+              contents:
+                suggested-value:
+                  name: "Sultan"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Sultan/
+                  active: true
+          richard:
+            portrait:
+              contents:
+                suggested-value:
+                  name: Richard
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Richard/
+                  active: true
+            aic:
+              contents:
+                suggested-value:
+                  name: "Richard"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Richard/
+                  active: true
+            lord:
+              contents:
+                suggested-value:
+                  name: "Richard"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Richard/
+                  active: true
+            startTroops:
+              contents:
+                suggested-value:
+                  name: "Richard"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Richard/
+                  active: true
+          frederick:
+            portrait:
+              contents:
+                suggested-value:
+                  name: Frederick
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Frederick/
+                  active: true
+            aic:
+              contents:
+                suggested-value:
+                  name: "Frederick"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Frederick/
+                  active: true
+            lord:
+              contents:
+                suggested-value:
+                  name: "Frederick"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Frederick/
+                  active: true
+            startTroops:
+              contents:
+                suggested-value:
+                  name: "Frederick"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Frederick/
+                  active: true
+          phillip:
+            portrait:
+              contents:
+                suggested-value:
+                  name: Phillip
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Phillip/
+                  active: true
+            aic:
+              contents:
+                suggested-value:
+                  name: "Phillip"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Phillip/
+                  active: true
+            lord:
+              contents:
+                suggested-value:
+                  name: "Phillip"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Phillip/
+                  active: true
+            startTroops:
+              contents:
+                suggested-value:
+                  name: "Phillip"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Phillip/
+                  active: true
+          wazir:
+            portrait:
+              contents:
+                suggested-value:
+                  name: Wazir
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Wazir/
+                  active: true
+            aic:
+              contents:
+                suggested-value:
+                  name: "Wazir"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Wazir/
+                  active: true
+            lord:
+              contents:
+                suggested-value:
+                  name: "Wazir"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Wazir/
+                  active: true
+            startTroops:
+              contents:
+                suggested-value:
+                  name: "Wazir"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Wazir/
+                  active: true
+          emir:
+            portrait:
+              contents:
+                suggested-value:
+                  name: Emir
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Emir/
+                  active: true
+            aic:
+              contents:
+                suggested-value:
+                  name: "Emir"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Emir/
+                  active: true
+            lord:
+              contents:
+                suggested-value:
+                  name: "Emir"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Emir/
+                  active: true
+            startTroops:
+              contents:
+                suggested-value:
+                  name: "Emir"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Emir/
+                  active: true
+          nizar:
+            portrait:
+              contents:
+                suggested-value:
+                  name: Nizar
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Nizar/
+                  active: true
+            aic:
+              contents:
+                suggested-value:
+                  name: "Nizar"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Nizar/
+                  active: true
+            lord:
+              contents:
+                suggested-value:
+                  name: "Nizar"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Nizar/
+                  active: true
+            startTroops:
+              contents:
+                suggested-value:
+                  name: "Nizar"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Nizar/
+                  active: true
+          sheriff:
+            portrait:
+              contents:
+                suggested-value:
+                  name: Sheriff
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Sheriff/
+                  active: true
+            aic:
+              contents:
+                suggested-value:
+                  name: "Sheriff"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Sheriff/
+                  active: true
+            lord:
+              contents:
+                suggested-value:
+                  name: "Sheriff"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Sheriff/
+                  active: true
+            startTroops:
+              contents:
+                suggested-value:
+                  name: "Sheriff"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Sheriff/
+                  active: true
+          marshal:
+            portrait:
+              contents:
+                suggested-value:
+                  name: Marshal
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Marshal/
+                  active: true
+            aic:
+              contents:
+                suggested-value:
+                  name: "Marshal"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Marshal/
+                  active: true
+            lord:
+              contents:
+                suggested-value:
+                  name: "Marshal"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Marshal/
+                  active: true
+            startTroops:
+              contents:
+                suggested-value:
+                  name: "Marshal"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Marshal/
+                  active: true
+          abbot:
+            portrait:
+              contents:
+                suggested-value:
+                  name: Abbot
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Abbot/
+                  active: true
+            aic:
+              contents:
+                suggested-value:
+                  name: "Abbot"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Abbot/
+                  active: true
+            lord:
+              contents:
+                suggested-value:
+                  name: "Abbot"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Abbot/
+                  active: true
+            startTroops:
+              contents:
+                suggested-value:
+                  name: "Abbot"
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/hard/Abbot/
+                  active: true
+    custom-skirmish-trails:
+      config:
+        extremetrail:
+          source:
+            path:
+              contents:
+                suggested-value: ucp/plugins/ChristmasCalendar-Hard/trail/calendar-trail.json
+    ucp2-legacy:
+      config:
+        ai_addattack:
+          contents:
+            suggested-value:
+              enabled: true
+              choice: relative
+              choices:
+                absolute:
+                  slider: 5
+                relative:
+                  slider: 0.5
+        ai_resources_rebuy:
+          flour:
+            contents:
+              suggested-value:
+                enabled: true
+                sliderValue: 2
+          iron:
+            contents:
+              suggested-value:
+                enabled: true
+                sliderValue: 1
+          wood:
+            contents:
+              suggested-value:
+                enabled: true
+                sliderValue: 1
+        ai_demolish:
+          ai_demolish_trapped:
+            enabled:
+              contents:
+                suggested-value: true
+          ai_demolish_eco:
+            enabled:
+              contents:
+                suggested-value: true
+        o_firecooldown:
+          contents:
+            suggested-value:
+              enabled: false
+              sliderValue: 2000
+    automarket:
+      config:
+        logic:
+          marketFee:
+            contents:
+              suggested-value:
+                enabled: true
+                sliderValue: 17
+    ally-deliveries:
+      config:
+        tax:
+          contents:
+            suggested-value: 10
+  plugins:
+    ChristmasCalendar-Maps:
+      config:
+        difficulty:
+          contents:
+            suggested-value: hard
+    ConqueringChristmas:
+      config:
+        attackStorms:
+          contents:
+            suggested-value: normal
+        stormStrength:
+          contents:
+            suggested-value: wild
+        snowiness:
+          contents:
+            suggested-value: normal
+    ChristmasCalendar-Balance:
+      config: {}
+    ChristmasCalendar-AI:
+      config: {}
+    ChristmasCalendar-Settings:
+      config: {}
+    ChristmasCalendar:
+      config: {}
+meta:
+  version: 1.0.0

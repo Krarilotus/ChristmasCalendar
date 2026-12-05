@@ -1,0 +1,205 @@
+{
+  "$schema": "https://github.com/gynt/ucp-extension-custom-skirmish-trails/resources/trail-settings.schema.json",
+  "trail_type": "Extreme",
+  "trail_id": "christmas-calendar-story",
+  "trail_title": "A Crusader's Christmas",
+  "trail_summary": "One door a day, from 1 December",
+  "mission_locked_text": "This door opens on {date}.",
+  "trail_missions": {
+    "base_name": "calendar-trail"
+  },
+  "trail_text_files": "texts/",
+  "trail_visuals": {
+    "trail_background": "ucp/plugins/ChristmasCalendar/trail/background.png",
+    "mission_icons": "ucp/plugins/ChristmasCalendar/trail/doors.gm1",
+    "trail_background_small": "ucp/plugins/ChristmasCalendar/trail/background-small.png",
+    "mission_icons_small": "ucp/plugins/ChristmasCalendar/trail/doors-small.gm1",
+    "title": {
+      "x": -92,
+      "y": -66,
+      "small": {
+        "x": 8,
+        "y": 6
+      }
+    },
+    "date": {
+      "x": -32,
+      "y": -2,
+      "small": {
+        "x": 68,
+        "y": 70
+      }
+    },
+    "year": {
+      "x": -62,
+      "y": -34,
+      "small": {
+        "x": 38,
+        "y": 38
+      }
+    },
+    "finished": {
+      "x": 588,
+      "y": 665,
+      "small": {
+        "x": 590,
+        "y": 583
+      }
+    },
+    "chicken": {
+      "x": 727,
+      "y": 499,
+      "small": {
+        "x": 615,
+        "y": 415
+      }
+    },
+    "next": {
+      "x": 592,
+      "y": 503,
+      "small": {
+        "x": 484,
+        "y": 420
+      }
+    },
+    "back": {
+      "x": 481,
+      "y": 504,
+      "small": {
+        "x": 377,
+        "y": 420
+      }
+    },
+    "skirmish_masters": {
+      "x": 810,
+      "y": 451,
+      "small": {
+        "x": 704,
+        "y": 366
+      }
+    },
+    "chicken_highlighted": [
+      "ucp/plugins/ChristmasCalendar/trail/buttons/chicken_highlighted/00.png",
+      "ucp/plugins/ChristmasCalendar/trail/buttons/chicken_highlighted/01.png",
+      "ucp/plugins/ChristmasCalendar/trail/buttons/chicken_highlighted/02.png",
+      "ucp/plugins/ChristmasCalendar/trail/buttons/chicken_highlighted/03.png",
+      "ucp/plugins/ChristmasCalendar/trail/buttons/chicken_highlighted/04.png",
+      "ucp/plugins/ChristmasCalendar/trail/buttons/chicken_highlighted/05.png",
+      "ucp/plugins/ChristmasCalendar/trail/buttons/chicken_highlighted/06.png",
+      "ucp/plugins/ChristmasCalendar/trail/buttons/chicken_highlighted/07.png",
+      "ucp/plugins/ChristmasCalendar/trail/buttons/chicken_highlighted/08.png",
+      "ucp/plugins/ChristmasCalendar/trail/buttons/chicken_highlighted/09.png",
+      "ucp/plugins/ChristmasCalendar/trail/buttons/chicken_highlighted/10.png",
+      "ucp/plugins/ChristmasCalendar/trail/buttons/chicken_highlighted/11.png"
+    ],
+    "chicken_idle": [
+      "ucp/plugins/ChristmasCalendar/trail/buttons/chicken_idle/00.png",
+      "ucp/plugins/ChristmasCalendar/trail/buttons/chicken_idle/01.png",
+      "ucp/plugins/ChristmasCalendar/trail/buttons/chicken_idle/02.png",
+      "ucp/plugins/ChristmasCalendar/trail/buttons/chicken_idle/03.png",
+      "ucp/plugins/ChristmasCalendar/trail/buttons/chicken_idle/04.png",
+      "ucp/plugins/ChristmasCalendar/trail/buttons/chicken_idle/05.png",
+      "ucp/plugins/ChristmasCalendar/trail/buttons/chicken_idle/06.png",
+      "ucp/plugins/ChristmasCalendar/trail/buttons/chicken_idle/07.png",
+      "ucp/plugins/ChristmasCalendar/trail/buttons/chicken_idle/08.png",
+      "ucp/plugins/ChristmasCalendar/trail/buttons/chicken_idle/09.png",
+      "ucp/plugins/ChristmasCalendar/trail/buttons/chicken_idle/10.png",
+      "ucp/plugins/ChristmasCalendar/trail/buttons/chicken_idle/11.png"
+    ],
+    "selected_icons": [
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123
+    ]
+  },
+  "chickens": "unlimited",
+  "starting_year": 2026,
+  "starting_month": 12,
+  "trail_route": {
+    "door01": {
+      "file": "missions/door01.json",
+      "position": {
+        "x": 80,
+        "y": 464
+      },
+      "click_half": 48
+    },
+    "door02": {
+      "file": "missions/door02.json",
+      "position": {
+        "x": -16,
+        "y": 376
+      },
+      "click_half": 30,
+      "requires": [
+        "door01"
+      ]
+    },
+    "door03": {
+      "file": "missions/door03.json",
+      "position": {
+        "x": 162,
+        "y": 565
+      },
+      "click_half": 30,
+      "requires": [
+        "door02"
+      ]
+    },
+    "door04": {
+      "file": "missions/door04.json",
+      "position": {
+        "x": 614,
+        "y": 365
+      },
+      "click_half": 30,
+      "requires": [
+        "door03"
+      ]
+    },
+    "door05": {
+      "file": "missions/door05.json",
+      "position": {
+        "x": 239,
+        "y": 495
+      },
+      "click_half": 30,
+      "requires": [
+        "door04"
+      ],
+      "end": false
+    },
+    "door05bonus": {
+      "file": "missions/door05bonus.json",
+      "position": {
+        "x": 302,
+        "y": 458
+      },
+      "click_half": 30,
+      "kind": "side",
+      "unlock": {
+        "won": {
+          "mission": "door05",
+          "lords_alive": [
+            "yellow",
+            "blue",
+            "black"
+          ]
+        }
+      },
+      "label": "5b",
+      "reward": {
+        "chickens": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,154 @@
+door01_story: |
+  ## Porte 1
+
+  ![Vue d'ensemble de la carte de la porte 1](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door01/Door01_preview.jpg)
+
+  Un grand grincement s'échappe des gonds de ce vieux portail ouvrant sur le monde de Crusader… *depuis combien de temps était-il fermé ?*
+
+  Tu te retrouves dans un univers médiéval fantastique, soumis aux règles de Stronghold Crusader. Nous avons pris une vue d'ensemble de la mission à venir : jette un œil à l'image ci-dessus pour mesurer l'urgence de la situation.
+
+  **Ton Seigneur commence dans le coin inférieur gauche, accompagné d'une armée** que t'a fournie ton ami [**Émir**](#color:#0000ff). **La première chose que tu verras, c'est ton château en ruines** sur la droite, encerclé par tes ennemis : le [**Serpent**](#color:purple), le [**Rat**](#color:#005900) et [**Saladin**](#color:#005555).
+
+  Le [**Sultan**](#color:#614706) protège la porte nord du château de Saladin, tandis que le [**Shérif**](#color:#000000) s'approprie le haut de la carte, mettant l'Émir sous pression dans un combat en côte.
+
+  C'est le moment de **planifier ta stratégie à l'avance**. Tes forces de départ comprennent quelques ingénieurs pour assiéger un château ennemi, mais tu n'auras pas accès aux boucliers mobiles.
+
+  Comme promis, chaque carte s'accompagne de quelques indices. Je te conseille de n'y jeter un œil qu'en cas de grosse galère :
+
+  [Indice 1](#hint:door01_hint1) [Indice 2](#hint:door01_hint2) [Indice 3](#hint:door01_hint3) [Indice 4](#hint:door01_hint4) [Indice 5](#hint:door01_hint5) [Indice 6](#hint:door01_hint6) [Indice 7](#hint:door01_hint7)
+
+  **Il est temps de partir au combat. Amuse-toi bien et bonne chance !**
+
+  par Krarilotus
+door01_hint1: |
+  Si tu as besoin de renforts pour viser un ennemi en particulier ou si tu manques de ressources, l'Émir est sans doute le bon allié à solliciter.
+door01_hint2: |
+  Avec une petite population, le bonus de combat maximal du facteur de peur positif s'obtient déjà en construisant 5 éléments positifs.
+door01_hint3: |
+  Les ingénieurs ne sont pas obligés de mourir avec leur engin de siège : ils peuvent en descendre et être réutilisés.
+door01_hint4: |
+  Les lanceurs de feu infligent des dégâts colossaux. Je te conseille d'éviter de rester en contrebas à leur portée, ou de les éliminer avant de marcher sur un château.
+door01_hint5: |
+  Prendre le contrôle des défenses ennemies avec tes propres troupes en gravissant leurs escaliers te donnera un gros avantage, tout en les en privant au même moment.
+door01_hint6: |
+  Les mangonneaux et les trébuchets sont d'excellents outils pour assiéger les grands châteaux. Les trébuchets peuvent tirer hors de portée des tours équipées de balistes en visant le sol juste devant elles avec l'ordre d'attaque.
+door01_hint7: |
+  Éliminer des Seigneurs augmentera ta limite d'armée pour affronter des ennemis plus coriaces.
+door02_story: |
+  ## Porte 2
+
+  ![Vue d'ensemble de la carte de la porte 2](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door02/Door02_preview.jpg)
+
+  Derrière le rideau de la deuxième porte se cache une invitation à disputer un duel contre le Shérif. Tu prépares déjà ta stratégie en observant la vue d'ensemble de cette petite contrée.
+
+  Tu disposes déjà du strict minimum d'une économie. Deux Sultans te surplombent de chaque côté. Un couloir à travers les montagnes mène au château du Shérif, et c'est aussi le seul passage par lequel tes ennemis peuvent t'approcher. À ta place, je me dépêcherais, car ils semblent prêts à frapper d'une seconde à l'autre. Mais qui suis-je pour donner des leçons ? Je n'ai fait que créer ce bazar. Maintenant, c'est à toi de faire le ménage ! Es-tu à la hauteur ?
+
+  J'ai peut-être trouvé quelques indices stratégiques de base pour te donner l'avantage. Je suis sûr que tu\
+  n'en auras pas besoin, mais au cas où, les voici :
+
+  [Indice 1](#hint:door02_hint1) [Indice 2](#hint:door02_hint2) [Indice 3](#hint:door02_hint3) [Indice 4](#hint:door02_hint4) [Indice 5](#hint:door02_hint5)
+
+  Bien équipé, tu marches vers le champ de bataille. Pour la puissance et la gloire !\
+  Amuse-toi bien et bonne chance.\
+  par Krarilotus
+door02_hint1: |
+  Recruter tout de suite une défense de base avec tes armes de départ te laissera assez de temps pour développer ton économie par la suite.
+door02_hint2: |
+  Condamner le couloir avec un mur ou des douves coûte très peu cher.
+door02_hint3: |
+  Les terres arables offrent plus de place que tu ne le penses. Après tout, la production de pain est très lucrative.
+door02_hint4: |
+  Harceler l'économie de tes ennemis les tiendra à distance.
+door02_hint5: |
+  Les unités de tes ennemis semblent particulièrement vulnérables aux carreaux d'arbalète.
+door03_story: |
+  ## Porte 3
+
+  ![Vue d'ensemble de la carte de la porte 3](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door03/Door03_preview.jpg)
+
+  Tu n'as pas pu résister à l'envie d'ouvrir la troisième porte. Ça ne sentirait pas un peu le design de carte non conventionnel ?
+
+  Quelque chose t'empêche d'utiliser tes bâtiments de production. C'est une blague ? Eh non ! On t'en a privé. Pour y regagner accès, tu dois éliminer tes ennemis un par un. Mais si tu attends trop longtemps, ils risquent de t'écraser en profitant de tes faibles capacités à lever une armée. Le manque d'armes n'est pas ton seul souci : tu n'auras pas de mercenaires et, au passage, tes ingénieurs ont été capturés et ne seront débloqués qu'avec tes artisans.
+
+  Je sais que tu apprécies toujours un petit coup de main, pas vrai ? Je peux te donner quelques conseils, ayant moi-même souvent manqué d'approvisionnement :
+
+  [Indice 1](#hint:door03_hint1) [Indice 2](#hint:door03_hint2) [Indice 3](#hint:door03_hint3) [Indice 4](#hint:door03_hint4) [Indice 5](#hint:door03_hint5) [Indice 6](#hint:door03_hint6)
+
+  Un conseil gratuit d'entrée de jeu : sauvegarder régulièrement ta progression te fera gagner un temps précieux ! Cela vaut évidemment pour toutes les cartes suivantes, car elles ne feront que devenir plus difficiles de différentes manières.\
+  Tes artisans t'attendent. Amuse-toi bien et bonne chance.\
+  par Krarilotus
+door03_hint1: |
+  Économiser tes ingénieurs pour les sièges importants t'assurera la victoire.
+door03_hint2: |
+  Éliminer le Serpent te donnera accès aux arbalètes, ce qui renforcera considérablement tes défenses.
+door03_hint3: |
+  Accumuler des facteurs d'arcs au début peut être une bonne idée, même si en réduire le nombre plus tard t'offrira une meilleure composition d'armée.
+door03_hint4: |
+  Lors du siège contre le Loup, faire passer des chevaliers au-delà de ses défenses pour détruire son économie extérieure, puis attaquer seulement après qu'il a gaspillé toute une armée contre tes murs, finira par précipiter sa chute.
+door03_hint5: |
+  Plus tu tardes à débloquer tes technologies, plus les attaques ennemies deviennent violentes.
+door03_hint6: |
+  Les moines peuvent être efficaces au début, mais beaucoup moins par la suite. Je te conseille de débloquer les technologies dans cet ordre : Lanciers → Arbalétriers → Massiers ou Piquiers → Épéistes et Chevaliers.
+door04_story: |
+  ## Porte 4
+
+  ![Vue d'ensemble de la carte de la porte 4](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door04/Door04_preview.jpg)
+
+  As-tu triché en regardant en avance ? Ou est-il déjà l'heure d'ouvrir la porte 4 ?
+
+  Dans cette carte, tu fais face à la menace constante d'**assassins** qui rôdent autour de ton territoire et escaladent les murs de ton château, tandis que toi-même dois compter uniquement sur les troupes mercenaires pour te défendre. Ça paraît tout simple, mais comment gérer ces tueurs invisibles qui frappent là où tu t'y attends le moins ? Ça reste avant tout un défi de réflexion stratégique. Qu'est-ce qui est prioritaire ? Où prendre l'avantage et quelles positions éviter ?
+
+  C'est précisément pour ça que tu devrais regarder l'aperçu ci-dessus avant de plonger dans le chaos. En haut à gauche et en bas à droite se cachent des Nizar furtifs camouflés en [**vert**](#color:#1c5539) et en **noir**. [**Émir**](#color:#0000ff), l'autre menace, t'attaque avec les pièces bleues depuis le coin supérieur droit. Le marais qui t'entoure ralentit les unités, ce qui fera parfois manquer leur cible à tes archers.
+
+  Comme c'est sans doute la première carte qu'il te faudra tenter au moins deux fois, je peux te faire gagner du temps si tu es à court d'idées grâce à ces quelques pistes utiles :
+
+  [Indice 1](#hint:door04_hint1) [Indice 2](#hint:door04_hint2) [Indice 3](#hint:door04_hint3) [Indice 4](#hint:door04_hint4) [Indice 5](#hint:door04_hint5) [Indice 6](#hint:door04_hint6) [Indice 7](#hint:door04_hint7)
+
+  Profite bien de la partie. Ou comme diraient certains : **bonne infiltration !**\
+  Bonne chance et amuse-toi bien.\
+  par Krarilotus
+door04_hint1: |
+  Tu devras décider s'il est plus rentable de reconstruire rapidement tes bâtiments économiques extérieurs pillés ou de les défendre avec des unités coûteuses.
+door04_hint2: |
+  Une position à moitié défendue n'est qu'un gaspillage de troupes.
+door04_hint3: |
+  Une économie florissante et saine commence par lancer ta production de bois en priorité, avant d'investir dans d'autres chaînes de production.
+door04_hint4: |
+  Les balistes incendiaires se gèrent plus facilement en les ciblant manuellement avec tes balistes de tour.
+door04_hint5: |
+  Puisque tes ennemis occupent 3 coins de la carte, t'étendre vers le 4e coin facilitera ton essor économique.
+door04_hint6: |
+  Fermer ton château ne te sera utile que si tu peux exploiter ton avantage de position avec des lanceurs de feu, des ingénieurs d'huile bouillante et d'autres pièges. Investis donc d'abord ton or et tes ressources dans les troupes, puis dans le château.
+door04_hint7: |
+  Acheter du blé tout en vendant du pain te rapportera des bénéfices.
+door05_story: |
+  ## Porte 5
+
+  ![Vue d'ensemble de la carte de la porte 5](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door05/Door05_preview.jpg)
+
+  Souviens-toi, souviens-toi du 5 décembre : un Frédéric sauvage qui apparaît, des porcs qui couinent et notre recrutement à l'arrêt. Tiens, mais c'est aujourd'hui !
+
+  Tu vas devoir affronter Frédéric **sans produire une seule unité**. Ta force de départ ne tient bon que pour le moment et s'effrite déjà pendant que tu lis ce parchemin. En examinant ta position, c'est clair : tu es bien installé. Un petit effort suffit pour lancer ton économie et faire tourner la planche à or au marché. Mais comme tu ne peux pas produire d'unités, il faudra dépenser ta fortune autrement. C'est là que tes alliés entrent en scène. Dans le coin supérieur gauche, Duc Truffe, en haut à droite sur les montagnes le Duc de Pigsbury et à ta droite « Le Verrat » te soutiennent et encerclent Frédéric. Mais ce sont des Porcs cupides, avides de ressources : **tes ressources.** Sauras-tu leur fournir le nécessaire pour mener cette guerre à ta place ?
+
+  Si tu bats Frédéric sans perdre un seul Porc, une belle surprise t'attend : pars en éclaireur vers le manoir au nord-est et sauve la poule !
+
+  Cette fois, c'est certain, tu n'auras pas besoin de ces indices :
+
+  [Indice 1](#hint:door05_hint1) [Indice 2](#hint:door05_hint2) [Indice 3](#hint:door05_hint3) [Indice 4](#hint:door05_hint4) [Indice 5](#hint:door05_hint5) [Indice 6](#hint:door05_hint6) [Indice 7](#hint:door05_hint7)
+
+  Amuse-toi bien dans ton nouveau poste de gestionnaire, et bonne chance !\
+  par Krarilotus
+door05_hint1: |
+  Frédéric attaque et pille toujours celui qui possède le plus d'or. As-tu vraiment envie d'encaisser le coup ?
+door05_hint2: |
+  Le meilleur moyen d'aider tes alliés est de leur envoyer leurs armes de prédilection en petites quantités. De grosses sommes d'or font aussi très bien l'affaire.
+door05_hint3: |
+  Nourrir les Porcs en permanence est une bonne chose, mais tu peux aussi coordonner leurs assauts. N'oublie pas d'annuler l'ordre d'attaque une fois l'assaut terminé, sinon ils ne recruteront pas pour le suivant.
+door05_hint4: |
+  Tu peux regrouper ton armée près de ta zone de production pour la garder à l'abri des mangonneaux.
+door05_hint5: |
+  La production de pain est peut-être le moyen le plus efficace de gagner vite beaucoup d'or au début, mais les armes rapportent bien plus d'or par ouvrier employé. Développer ta production à grande échelle est la clé d'un flux d'or constant pour tes alliés.
+door05_hint6: |
+  Tu peux utiliser des pièges pour protéger ton économie contre les raids.
+door05_hint7: |
+  Tu disposes de quelques ingénieurs qui peuvent grandement t'aider à assiéger le château de Frédéric depuis ton côté.

@@ -1,0 +1,79 @@
+{
+  "trail_title": "Bir Haçlının Noeli",
+  "trail_summary": "1 Aralık'tan itibaren her gün bir kapı",
+  "mission_locked_text": "Bu kapı {date} tarihinde açılır.",
+  "missions": {
+    "door01": {
+      "mission_name": "Kapı 1",
+      "text_description_line_01": "Selahaddin ve Emir çağlardır savaşıyor. Selahaddin",
+      "text_description_line_02": "üstünlüğü ele geçirdi: Nehir Diyarı'nın",
+      "text_description_line_03": "lordlarının çoğunu kendi safında savaşmaya ikna",
+      "text_description_line_04": "etti. Bu savaşı bitirmenin, kaleni geri almanın ve",
+      "text_description_line_05": "bu zalim zengin ihtiyarın işini bir kez ve tamamen",
+      "text_description_line_06": "bitirmenin vakti geldi!",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Selahaddin ve Emir çağlardır savaşıyor. Selahaddin üstünlüğü ele geçirdi, çünkü Nehir Diyarı'nın lordlarının çoğunu kendi safında savaşmaya ikna etti. Geçen Noel, Emir'i ziyaret ederken \"Yılan\" denen Kont Doubletongue sana ihanet etti ve kaleni yerle bir etti. Emir'in kalan son dostu sensin, ama erzakı tükeniyor... sana sonsuza dek kucak açamaz. Biraz asker topladı ve komutayı sana verdi. Savaş ve uzak doğuda kendine toprak kazan. Kabul edersen, belki bu iki yüzlü Yılan'ın icabına bakma fırsatı doğar. Onu sana karşı çeviren, Selahaddin'in parlak altını olmalı... Bu savaşı bitirmenin, kaleni geri almanın ve bu zalim zengin ihtiyarın işini bir kez ve tamamen bitirmenin vakti geldi!"
+    },
+    "door02": {
+      "mission_name": "Kapı 2",
+      "text_description_line_01": "Şerif seni bir maça davet etti. İki yanında birer",
+      "text_description_line_02": "Sultan sana tepeden bakıyor, dağların arasından",
+      "text_description_line_03": "geçen tek bir koridor da Şerif'in kalesine",
+      "text_description_line_04": "çıkıyor; düşmanlarının sana ulaşabileceği tek yol",
+      "text_description_line_05": "bu. Yalınayak geldin, ekonomin de yalın mı yalın.",
+      "text_description_line_06": "Acele et, yılanlar ısırmadan kumlardan çık ve tam",
+      "text_description_line_07": "gaz vahaya!",
+      "text_description_line_08": "",
+      "scenario_briefing": "Şerif seni bir maça davet etti. Yukarıdan bakınca bu minicik toprak basit görünüyor. İki yanında birer Sultan yükseklerden sana tepeden bakıyor, dağların arasından geçen tek bir koridor da Şerif'in kalesine çıkıyor. Bu aynı zamanda düşmanlarının sana ulaşabileceği tek yol ve her an saldırmaya hazır görünüyorlar. Yalınayak geldin, ekonomin de yalın mı yalın. Acele et, yılanlar ısırmadan kumlardan çık ve tam gaz vahaya!"
+    },
+    "door03": {
+      "mission_name": "Kapı 3",
+      "text_description_line_01": "Bu hayvanlar (ve Frederick) bölgeyi ele geçirip en",
+      "text_description_line_02": "usta zanaatkârlarımızı kaçırdı. Kurt'la",
+      "text_description_line_03": "yüzleşmeden önce hepsine ihtiyacımız var.",
+      "text_description_line_04": "İşçilerini geri almak için onları yok et. Yeni sur",
+      "text_description_line_05": "ve kule de inşa edemezsin.",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Bu hayvanlar (ve Frederick) bölgeyi ele geçirip en usta zanaatkârlarımızı kaçırdı: Yılan tabaklarımızı aldı, Fare mızrak ustalarımızı hapsetti, Domuz demircilerimize işkence ediyor ve Frederick zırhçılarımızı kaptı. Kurt'la yüzleşmeden önce hepsine ihtiyacımız var. Yani kıçını kaldır ve işçilerini geri almak için onları yok et! Ama dikkat: yeni sur ve kule inşa edemezsin, mühendislerin de bir elin parmaklarını geçmez. Silah da alıp satamazsın. Elindekiyle idare et!"
+    },
+    "door04": {
+      "mission_name": "Kapı 4",
+      "text_description_line_01": "Dördüncü kapının ardında pis suikastçılar pusuda.",
+      "text_description_line_02": "Her yandan geliyorlar. Lorduna ulaşmadan önce",
+      "text_description_line_03": "tetikte ol... Ona göz kulak ol ve onu sağ salim,",
+      "text_description_line_04": "ait olduğu kalesine geri götür!",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Dördüncü kapının ardında pis suikastçılar pusuda. Her yandan geliyorlar. Lorduna ulaşmadan önce tetikte ol... bu arada lordun batı kıtasındaki yolculuğundan yeni döndü. Orada paralı askerlerin ne kadar kolay bulunduğunu görünce şok oldu. Şimdi kendisi de insan satın alıp köleleştirmek istiyor. Ona göz kulak ol ve onu sağ salim, ait olduğu kalesine geri götür! Ha, bir şey daha: taşımız tükenmek üzere..."
+    },
+    "door05": {
+      "mission_name": "Kapı 5",
+      "text_description_line_01": "Kendini patlamaya hazır bir durumda buldun.",
+      "text_description_line_02": "Frederick asker toplama yerlerini yıktı ve artık",
+      "text_description_line_03": "kimse seninle anlaşma imzalamak istemiyor, yani",
+      "text_description_line_04": "mızrak ya da yayda çevik haydutlar hariç!",
+      "text_description_line_05": "Bu domuzları senin yerine savunmaları,",
+      "text_description_line_06": "yağmalamaları ve saldırmaları için yönetmelisin.",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Kendini patlamaya hazır bir durumda buldun. Frederick asker toplama yerlerini yıktı ve artık kimse seninle anlaşma imzalamak istemiyor, yani mızrak ya da yayda çevik birkaç haydut dışında kimse! Kendin neredeyse hiç ordu toplayamadığın için bu domuzları senin yerine savunmaları, yağmalamaları ve saldırmaları için yönetmeli, onlara gereken erzakı da sağlamalısın. Son kalan askerlerine iyi bak ve akıllıca oyna, bu iş kolay olmayacak!"
+    },
+    "door05bonus": {
+      "mission_name": "Bonus Kapı 5",
+      "text_description_line_01": "Fareler tavuk kümesini bastı!",
+      "text_description_line_02": "Bu yan piliç görevinde son tavuğu",
+      "text_description_line_03": "kurtarabilirsin: Fare'yi öldür. Yalnız dikkat,",
+      "text_description_line_04": "adamların sınırlı - ve ortada kale yok!",
+      "text_description_line_05": "O yüzden en iyi yönünü göster, tıraş bıçağını",
+      "text_description_line_06": "çıkar ve kasık kıllarını düzelt:",
+      "text_description_line_07": "artık adamlar olma vakti!",
+      "text_description_line_08": "",
+      "scenario_briefing": "Tavuk kümesini fareler bastı! Ve bu yan piliç görevinde olduğun için geriye kalan o tek tavuğu kurtarabilirsin: Fare'yi öldür. Ama dikkatli ol, elinde yalnızca sınırlı sayıda adam var. Ve kale de yok! O yüzden en iyi yönünü göster, tıraş bıçağını çıkar ve kasık kıllarını düzelt: artık adamlar olma vakti!"
+    }
+  }
+}

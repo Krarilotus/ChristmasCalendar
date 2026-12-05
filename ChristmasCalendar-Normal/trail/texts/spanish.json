@@ -1,0 +1,79 @@
+{
+  "trail_title": "La Navidad del cruzado",
+  "trail_summary": "Una puerta al día, desde el 1 de diciembre",
+  "mission_locked_text": "Esta puerta se abre el {date}.",
+  "missions": {
+    "door01": {
+      "mission_name": "Puerta 1",
+      "text_description_line_01": "Saladino y el Emir llevan siglos en guerra.",
+      "text_description_line_02": "Saladino ha tomado ventaja: ha convencido a la",
+      "text_description_line_03": "mayoría de los señores de la Tierra de los Ríos",
+      "text_description_line_04": "para que luchen por él. ¡Es hora de acabar con",
+      "text_description_line_05": "esta guerra, recuperar tu torreón y acabar con ese",
+      "text_description_line_06": "ricachón cruel de una vez por todas!",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Saladino y el Emir llevan siglos en guerra. Saladino ha tomado ventaja, porque ha convencido a la mayoría de los señores de la Tierra de los Ríos para que luchen por él. La Navidad pasada, mientras visitabas al Emir, el conde Doubletongue, la llamada «Serpiente», te traicionó y arrasó tu castillo. Eres el último amigo que le queda al Emir, pero sus reservas se agotan... no podrá darte cobijo para siempre. Ha reunido algunas tropas y te ha dado el mando. Lucha y recupera tierras en el lejano este. Si aceptas, quizá tengas ocasión de acabar con esa Serpiente de lengua bífida. Seguro que fue el oro reluciente de Saladino lo que la puso en tu contra... ¡Es hora de acabar con esta guerra, recuperar tu torreón y acabar con ese ricachón cruel de una vez por todas!"
+    },
+    "door02": {
+      "mission_name": "Puerta 2",
+      "text_description_line_01": "El Sheriff te ha invitado a una partida. Dos",
+      "text_description_line_02": "Sultanes se alzan sobre ti, uno a cada lado, y un",
+      "text_description_line_03": "único pasillo entre las montañas lleva a su",
+      "text_description_line_04": "castillo, el único camino por el que tus enemigos",
+      "text_description_line_05": "pueden llegar hasta ti. Llegaste descalzo y con la",
+      "text_description_line_06": "economía en cueros. ¡Rápido, sal de la arena antes",
+      "text_description_line_07": "de que te piquen las serpientes y al oasis!",
+      "text_description_line_08": "",
+      "scenario_briefing": "El Sheriff te ha invitado a una partida. Desde arriba, esta pequeña tierra parece sencilla. Dos Sultanes se alzan sobre ti, uno a cada lado, y un único pasillo entre las montañas lleva al castillo del Sheriff. También es el único camino por el que tus enemigos pueden llegar hasta ti, y parecen listos para atacar en cualquier momento. Llegaste descalzo y con la economía en cueros. ¡Rápido, sal de la arena antes de que te piquen las serpientes y a toda marcha hacia el oasis!"
+    },
+    "door03": {
+      "mission_name": "Puerta 3",
+      "text_description_line_01": "Estos animales (y Federico) se han quedado con",
+      "text_description_line_02": "este territorio y han secuestrado a nuestros",
+      "text_description_line_03": "mejores artesanos. Los necesitamos a todos antes",
+      "text_description_line_04": "de enfrentarnos al Lobo. Acaba con ellos para",
+      "text_description_line_05": "recuperar a tus trabajadores. Tampoco puedes",
+      "text_description_line_06": "construir más murallas ni torres.",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Estos animales (y Federico) se han quedado con este territorio y han secuestrado a nuestros mejores artesanos: la Serpiente tiene a nuestros curtidores, la Rata encerró a nuestros torneros de picas, el Cerdo tortura a nuestros herreros y Federico se llevó a nuestros armeros. Los necesitamos a todos antes de enfrentarnos al Lobo. ¡Así que mueve el culo y acaba con ellos para recuperar a tus trabajadores! Pero cuidado: no puedes construir más murallas ni torres y te quedan poquísimos ingenieros. Tampoco puedes comprar ni vender armas. ¡Apáñatelas con lo que tienes!"
+    },
+    "door04": {
+      "mission_name": "Puerta 4",
+      "text_description_line_01": "Unos asesinos inmundos acechan tras la cuarta",
+      "text_description_line_02": "puerta. Vienen por todas partes. Ponte en guardia",
+      "text_description_line_03": "antes de que vayan a por tu señor... ¡No lo",
+      "text_description_line_04": "pierdas de vista y llévalo sano y salvo a su",
+      "text_description_line_05": "torreón, que es donde debe estar!",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Unos asesinos inmundos acechan tras la cuarta puerta. Vienen por todas partes. Ponte en guardia antes de que vayan a por tu señor... y, por cierto, tu señor acaba de volver de su viaje al continente del oeste. Le impresionó lo fácil que es conseguir mercenarios. Ahora quiere comprar gente y esclavizarla él mismo. ¡No lo pierdas de vista y llévalo sano y salvo a su torreón, que es donde debe estar! Ah, y otra cosa: nos estamos quedando sin piedra..."
+    },
+    "door05": {
+      "mission_name": "Puerta 5",
+      "text_description_line_01": "Te encuentras en una situación explosiva. Federico",
+      "text_description_line_02": "destruyó tus instalaciones de reclutamiento y",
+      "text_description_line_03": "ahora nadie quiere firmar contigo, bueno, ¡solo",
+      "text_description_line_04": "bandidos rápidos con la lanza o el arco! Tendrás",
+      "text_description_line_05": "que manejar a esos cerdos para que defiendan,",
+      "text_description_line_06": "saqueen y ataquen por ti.",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Te encuentras en una situación explosiva. Federico destruyó tus instalaciones de reclutamiento y ahora nadie quiere firmar contigo, bueno, ¡nadie salvo unos pocos bandidos rápidos con la lanza o el arco! Como apenas puedes reclutar un ejército propio, tendrás que manejar a esos cerdos para que defiendan, saqueen y ataquen por ti, y darles los suministros necesarios. Cuida de tus últimas tropas y juega con cabeza, ¡que esto no será fácil!"
+    },
+    "door05bonus": {
+      "mission_name": "Puerta bonus 5",
+      "text_description_line_01": "¡Las ratas han plagado el gallinero!",
+      "text_description_line_02": "En esta misión de «gallinita aparte» puedes",
+      "text_description_line_03": "salvar a la última gallina: mata a la Rata.",
+      "text_description_line_04": "Ojo, tus hombres son limitados ¡y sin torreón!",
+      "text_description_line_05": "Así que pon tu mejor perfil, saca la cuchilla",
+      "text_description_line_06": "y recórtate el vello púbico:",
+      "text_description_line_07": "¡es hora de ser todos unos hombres!",
+      "text_description_line_08": "",
+      "scenario_briefing": "¡El gallinero ha sido plagado por las ratas! Y como estás en esta misión de «gallinita aparte», puedes rescatar a la única gallina que queda: mata a la Rata. Pero ten cuidado, solo tienes hombres limitados. ¡Y ningún torreón! Así que pon tu mejor perfil, saca la cuchilla y recórtate el vello púbico: ¡es hora de ser todos unos hombres!"
+    }
+  }
+}

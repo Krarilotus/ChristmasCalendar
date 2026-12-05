@@ -1,0 +1,79 @@
+{
+  "trail_title": "Il Natale del crociato",
+  "trail_summary": "Una porta al giorno, dal 1º dicembre",
+  "mission_locked_text": "Questa porta si apre il {date}.",
+  "missions": {
+    "door01": {
+      "mission_name": "Porta 1",
+      "text_description_line_01": "Saladino e l'Emiro sono in guerra da secoli.",
+      "text_description_line_02": "Saladino ha preso il sopravvento: ha convinto",
+      "text_description_line_03": "quasi tutti i signori della Terra dei Fiumi a",
+      "text_description_line_04": "combattere per lui. È ora di chiudere questa",
+      "text_description_line_05": "guerra, riprendere il tuo mastio e far fuori quel",
+      "text_description_line_06": "vecchio ricco e crudele una volta per tutte!",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Saladino e l'Emiro sono in guerra da secoli. Saladino ha preso il sopravvento, perché ha convinto quasi tutti i signori della Terra dei Fiumi a combattere per lui. Lo scorso Natale, mentre eri in visita dall'Emiro, il conte Doubletongue, detto «il Serpente», ti ha tradito e ha raso al suolo il tuo castello. Sei l'ultimo amico rimasto all'Emiro, ma le sue scorte si esauriscono... non potrà ospitarti per sempre. Ha radunato qualche truppa e te ne ha affidato il comando. Combatti e riconquista delle terre nell'estremo est. Se accetti, forse avrai l'occasione di far fuori quel Serpente dalla lingua biforcuta. Dev'essere stato l'oro scintillante di Saladino a metterlo contro di te... È ora di chiudere questa guerra, riprendere il tuo mastio e far fuori quel vecchio ricco e crudele una volta per tutte!"
+    },
+    "door02": {
+      "mission_name": "Porta 2",
+      "text_description_line_01": "Lo Sceriffo ti ha invitato a una partita. Due",
+      "text_description_line_02": "Sultani ti sovrastano dalle alture, uno per lato,",
+      "text_description_line_03": "e un unico corridoio tra le montagne porta al suo",
+      "text_description_line_04": "castello, l'unica via da cui i nemici possono",
+      "text_description_line_05": "raggiungerti. Sei arrivato a piedi nudi e con",
+      "text_description_line_06": "un'economia nuda e cruda. Svelto, esci dalla",
+      "text_description_line_07": "sabbia prima che i serpenti mordano, e verso",
+      "text_description_line_08": "l'oasi!",
+      "scenario_briefing": "Lo Sceriffo ti ha invitato a una partita. Vista dall'alto, questa piccola terra sembra semplice. Due Sultani ti sovrastano dalle alture, uno per lato, e un unico corridoio tra le montagne porta al castello dello Sceriffo. È anche l'unica via da cui i nemici possono raggiungerti, e sembrano pronti a colpire da un momento all'altro. Sei arrivato a piedi nudi e con un'economia nuda e cruda. Svelto, esci dalla sabbia prima che i serpenti mordano, e datti una mossa verso l'oasi!"
+    },
+    "door03": {
+      "mission_name": "Porta 3",
+      "text_description_line_01": "Queste bestie (e Federico) si sono prese il",
+      "text_description_line_02": "territorio e hanno rapito i nostri migliori",
+      "text_description_line_03": "artigiani. Ci servono tutti prima di affrontare il",
+      "text_description_line_04": "Lupo. Eliminali per riavere i tuoi operai. Non",
+      "text_description_line_05": "puoi più costruire mura né torri.",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Queste bestie (e Federico) si sono prese il territorio e hanno rapito i nostri migliori artigiani: il Serpente ha i nostri conciatori, il Ratto ha imprigionato i nostri tornitori di picche, il Maiale tortura i nostri fabbri e Federico si è preso i nostri armaioli. Ci servono tutti prima di affrontare il Lupo. Quindi alza le chiappe ed eliminali per riavere i tuoi operai! Ma attento: non puoi più costruire mura né torri e gli ingegneri si contano sulle dita di una mano. Non puoi nemmeno comprare o vendere armi. Arrangiati con quello che hai!"
+    },
+    "door04": {
+      "mission_name": "Porta 4",
+      "text_description_line_01": "Sudici assassini si nascondono dietro la quarta",
+      "text_description_line_02": "porta. Arrivano da ogni lato. Stai all'erta prima",
+      "text_description_line_03": "che vengano a prendere il tuo signore... Tienilo",
+      "text_description_line_04": "d'occhio e riportalo sano e salvo nel suo mastio,",
+      "text_description_line_05": "dove deve stare!",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Sudici assassini si nascondono dietro la quarta porta. Arrivano da ogni lato. Stai all'erta prima che vengano a prendere il tuo signore... e a proposito, il tuo signore è appena tornato dal suo viaggio nel continente occidentale. È rimasto colpito da quanto sia facile trovare mercenari. Ora vuole comprare gente e farne schiavi lui stesso. Tienilo d'occhio e riportalo sano e salvo nel suo mastio, dove deve stare! Ah, e un'altra cosa: siamo quasi senza pietra..."
+    },
+    "door05": {
+      "mission_name": "Porta 5",
+      "text_description_line_01": "Sei in una situazione esplosiva. Federico ha",
+      "text_description_line_02": "distrutto i tuoi luoghi di reclutamento e ora",
+      "text_description_line_03": "nessuno vuole firmare con te, be', solo banditi",
+      "text_description_line_04": "svelti con la lancia o l'arco! Devi gestire quei",
+      "text_description_line_05": "maiali perché difendano, razzino e attacchino al",
+      "text_description_line_06": "posto tuo.",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Sei in una situazione esplosiva. Federico ha distrutto i tuoi luoghi di reclutamento e ora nessuno vuole firmare con te, be', nessuno tranne qualche bandito svelto con la lancia o l'arco! Visto che riesci a malapena ad arruolare un esercito tuo, devi gestire quei maiali perché difendano, razzino e attacchino al posto tuo, fornendo loro i rifornimenti necessari. Abbi cura delle tue ultime truppe e gioca d'astuzia: non sarà una passeggiata!"
+    },
+    "door05bonus": {
+      "mission_name": "Porta bonus 5",
+      "text_description_line_01": "I ratti hanno infestato il pollaio!",
+      "text_description_line_02": "In questa missione «pollastrella extra» puoi",
+      "text_description_line_03": "salvare l'ultima gallina: uccidi il Ratto.",
+      "text_description_line_04": "Occhio, i tuoi uomini sono contati e non c'è",
+      "text_description_line_05": "mastio! Mostra il lato migliore, tira fuori",
+      "text_description_line_06": "il rasoio e spunta quei peli pubici:",
+      "text_description_line_07": "è ora di fare gli uomini!",
+      "text_description_line_08": "",
+      "scenario_briefing": "Il pollaio è stato infestato dai ratti! E visto che sei in questa missione «pollastrella extra», puoi salvare l'unica gallina rimasta: uccidi il Ratto. Ma stai attento, hai solo uomini limitati. E niente mastio! Quindi mostra il tuo lato migliore, tira fuori il rasoio e spunta quei peli pubici: è ora di fare gli uomini!"
+    }
+  }
+}
