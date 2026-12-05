@@ -261,7 +261,6 @@
     "AICTactics_SiegeScreenExtraGroups": 0,
     "AICTactics_LordHuntRetarget": true,
     "AICTactics_LordHuntSiege": "HidingCastle",
-    "AICTactics_LordHuntSwitchPercent": 40,
     "AICTactics_LordHuntShare": 10,
     "AICTactics_LordHuntSplitShare": 20,
     "AICTactics_AllyRelief": true,

@@ -26,18 +26,9 @@ config-sparse:
         largerSiegeForces:
           contents:
             suggested-value: true
-        siegeForceMax:
-          contents:
-            suggested-value: 0
-        patrolOrders:
-          contents:
-            suggested-value: AllGroups
-        patrolFormation:
+        patrolMode:
           contents:
             suggested-value: Routes
-        patrolSpacing:
-          contents:
-            suggested-value: 12
         patrolExtraGroups:
           contents:
             suggested-value: 0
@@ -65,12 +56,14 @@ config-sparse:
         lordHuntSplitShare:
           contents:
             suggested-value: 10
-        lordHuntSwitchPercent:
-          contents:
-            suggested-value: 80
         lordHuntShare:
           contents:
             suggested-value: 50
+        attackWave:
+          contents:
+            suggested-value:
+              enabled: true
+              sliderValue: 1
         allyRelief:
           contents:
             suggested-value: true

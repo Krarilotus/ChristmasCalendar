@@ -184,6 +184,7 @@
     "AttUnitPatrol": "HorseArcher",
     "AttUnitPatrolMax": 380,
     "AttUnitPatrolGroupsCount": 1,
+    "AICTactics_PatrolRadius": 18,
     "AttUnitBackup": "None",
     "AttUnitBackupMax": 0,
     "AttUnitBackupGroupsCount": 0,

@@ -273,11 +273,6 @@ config-sparse:
           enabled:
             contents:
               suggested-value: true
-        ai_attackwave:
-          contents:
-            suggested-value:
-              enabled: true
-              sliderValue: 7
         ai_recruitstate_initialtimer:
           contents:
             suggested-value:
