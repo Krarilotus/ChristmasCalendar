@@ -63,6 +63,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Kendini patlamaya hazır bir durumda buldun. Frederick tüm asker toplama yerlerini yıktı ve artık kimse seninle anlaşma imzalamak istemiyor, gerçekten kimse! Kendin ordu toplayamadığın için bu domuzları senin yerine savunmaları, yağmalamaları ve saldırmaları için yönetmeli, onlara gereken erzakı da sağlamalısın. Son kalan askerlerine iyi bak ve akıllıca oyna, bu iş kolay olmayacak!"
     },
+    "door06": {
+      "mission_name": "Kapı 6",
+      "text_description_line_01": "Sonunda Selahaddin öldü. Kalesinin altında üzerine",
+      "text_description_line_02": "sihirli bir isim listesi kazınmış büyük bir kasa",
+      "text_description_line_03": "buldun. Birkaç gün sonra dağların derinliklerinde",
+      "text_description_line_04": "bir vadiye vardın. Hay aksi! Tuzak... Fare yolunu",
+      "text_description_line_05": "kesiyor. Belki Faremiz'i bir şekilde atlatıp",
+      "text_description_line_06": "batıdaki terk edilmiş köyü alabilirsin?",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Sonunda Selahaddin öldü. Göz açıp kapayıncaya kadar ihtiyar gitmişti. Ama bu da ne? Kalesinin altında, üzerine sihirli bir isim listesi kazınmış büyük bir kasa. İçten içe biliyorsun: işi berbat ettin. Selahaddin bir gücün etkisi altındaydı... ve sen daha ne olduğunu anlamadan bir büyü seni onun mirasını sürdürmeye zorluyor. Ama nasıl? Kasayı açmayı bile bilmiyorsun! Sadık adamlarınla Selahaddin'in oğullarını aramaya çıkıyorsun; belki bu dev sihirli kutuyu açmayı onlar bilir. Birkaç gün sonra dağların derinliklerinde bir vadiye varıyorsun, oğullar hemen ileride. Hay aksi! Tuzak... Fare yolunu kesiyor. O ve Domuz, Selahaddin'in düşüşünü duyup topraklarını isteyen kudretli Kurt'un emrinde. Belki Faremiz'i bir şekilde atlatıp batıdaki terk edilmiş köyü alabilirsin? Savaş vakti!"
+    },
     "door05bonus": {
       "mission_name": "Bonus Kapı 5",
       "text_description_line_01": "Fareler tavuk kümesini bastı!",

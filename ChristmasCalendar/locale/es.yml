@@ -152,3 +152,59 @@ door05_hint6: |
   Puedes usar trampas para defender tu economía de los saqueadores.
 door05_hint7: |
   Tienes algunos ingenieros que pueden ayudarte mucho a asediar el castillo de Federico desde tu lado.
+door06_story: |
+  ## Puerta 6
+
+  ![Vista general del mapa de la puerta 6](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door06/Door06_preview.jpg)
+
+  En el **día de San Nicolás** continúas el viaje que empezó el primer día. Si no te importa, déjame presentarte el escenario; no te preocupes, no tardaré mucho antes de que puedas saltar a la partida, si es que no lo has hecho ya...
+
+  La descripción del juego continúa la historia del primer mapa. Has remontado el río y te topas con la Rata. **Has caído de lleno en su trampa**, preparada para bloquear el valle. Debes abrirte paso para reclamar la aldea abandonada en la esquina inferior izquierda. No solo eso: además de la Rata, hay un Cerdo en azul claro instalado arriba a la izquierda, que pronto estará listo para asaltarte con sus hombres rápidos. Ambos obedecen al Lobo, que está construyendo una enorme fortaleza arriba a la derecha, extendiéndose sobre el cañón. Prepárate para ataques severos desde su lado. Por cierto: nadie comerciará armas contigo...
+
+  La zona de abajo a la izquierda tiene algunos árboles repartidos alrededor de unos pocos terrenos fértiles. También puedes recoger recursos en varios puntos a cada lado, junto a las montañas. **Puede parecer duro al principio, pero con algo de ingenio saldrás adelante sin problemas.**
+
+  Esta vez he reunido unas cuantas pistas más porque el mapa lleva más tiempo completarlo. Espero que te diviertas descubriendo la mayoría por tu cuenta antes de consultarlas si te ves en apuros serios. Aquí van:
+
+  [Pista 1](#hint:door06_hint1) [Pista 2](#hint:door06_hint2) [Pista 3](#hint:door06_hint3) [Pista 4](#hint:door06_hint4) [Pista 5](#hint:door06_hint5) [Pista 6](#hint:door06_hint6) [Pista 7](#hint:door06_hint7) [Pista 8](#hint:door06_hint8) [Pista 9](#hint:door06_hint9) [Pista 10](#hint:door06_hint10)
+
+  A continuación van algunas pistas más detalladas, quizá útiles, quizá no:
+
+  [Pista 11](#hint:door06_hint11) [Pista 12](#hint:door06_hint12) [Pista 13](#hint:door06_hint13) [Pista 14](#hint:door06_hint14) [Pista 15](#hint:door06_hint15) [Pista 16](#hint:door06_hint16) [Pista 17](#hint:door06_hint17)
+
+  Si tienes algún problema o quieres compartir tu opinión tras completar la misión, no dudes en comentar donde descubriste el calendario. ¡Se agradece muchísimo!\
+  ¡Diviértete y buena suerte como siempre!\
+  por Krarilotus
+door06_hint1: |
+  Cuanto más cerca esté tu almacén de los recursos que recolectas, más fácil te resultará protegerlos también.
+door06_hint2: |
+  Piénsatelo dos veces antes de matar a la Rata, ya que perderías el acceso a los recursos de la colina inferior.
+door06_hint3: |
+  Para tomar el control de la puerta con tus asesinos, debes lanzarlos antes de que la puerta se cierre. Luego acaba con tantos lanceros como puedas usando tus unidades a distancia antes de que lleguen.
+door06_hint4: |
+  Lejos de cualquier ciudad, no puedes comprar ni vender armas. Para formar ballesteros, monta una granja lechera y produce armadura de cuero cuanto antes.
+door06_hint5: |
+  Producir pan con trigo comprado es una opción viable para impulsar tu economía inicial. Mientras tanto, mantener contentos a tus campesinos con cerveza te dará un enorme impulso en impuestos. Otra opción es lograr una gran población y cobrarle el máximo de impuestos, pero eso exige mucha habilidad y control.
+door06_hint6: |
+  Si dejaste viva a la Rata, una torre en la pequeña colina con tierra de cultivo y algunos ballesteros debería bastar para asegurar esa zona. Si controlas aún más el castillo de la Rata, también podrás explotar sus recursos.
+door06_hint7: |
+  El Lobo no reconstruye sus torres exteriores ni su gran puerta junto al río. Puedes aprovecharlo y reclamar esa zona en algún momento.
+door06_hint8: |
+  Cuando no tienes trabuquetes, las catapultas funcionan igual de bien si las usas desde el ángulo adecuado.
+door06_hint9: |
+  Los arqueros a caballo en gran número van muy bien para limpiar torres enemigas, pero ten cuidado porque puede haber trampas de brea colocadas en pasos estrechos.
+door06_hint10: |
+  El Lobo atacará con un ejército enorme y saqueará con montones de caballeros. Te sugiero dos soluciones defensivas: cerrar tu fortaleza pronto con un castillo pequeño, o construir una muralla exterior desde las montañas de la izquierda hasta las de la derecha. Dos o tres torres cuadradas con balistas y un buen grupo de ballesteros deberían bastar para rechazar sus ataques.
+door06_hint11: |
+  Puedes usar asesinos para escalar las puertas del Lobo y colocar a tus propios ballesteros y arqueros en sus torres. Hay muchas formas de asaltar su castillo, ¡así que deja volar tu creatividad!
+door06_hint12: |
+  Si logras no matar al Señor de la Rata mientras paralizas su producción en tu primer ataque, tendrás un inicio mucho más cómodo gracias a todos los recursos extra disponibles.
+door06_hint13: |
+  Puedes evitar comprar madera constantemente si cultivas tu propio bosquecillo en la retaguardia.
+door06_hint14: |
+  Solo tienes unos pocos huecos para granjas, pero son bastante lucrativos. Una granja lechera es prácticamente obligatoria. Para el resto, el trigo es el recurso más valioso para cultivar, mientras que el lúpulo se compra barato.
+door06_hint15: |
+  Asegúrate de no quedarte nunca sin trigo, lúpulo ni madera. Si mantienes tu economía funcionando, nadarás en oro antes de que el Lobo ataque por primera vez.
+door06_hint16: |
+  Cuando el Lobo alcance las 600 tropas, ¡atacará por primera vez muy pronto! ¡Más te vale estar preparado!
+door06_hint17: |
+  No olvides cobrar impuestos a tu población desde el principio. Con una posada por cada 30 habitantes conseguirás el bono máximo de +8 de popularidad por cerveza.

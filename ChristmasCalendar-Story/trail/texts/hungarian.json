@@ -63,6 +63,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Robbanékony helyzetbe kerültél. Frigyes szétverte a toborzóhelyeidet, a legtöbben pedig az ágy alá bújnak: csak pár bátor lélek szegődik még hozzád. Csak egy kis saját sereggel neked kell irányítanod a disznókat, hogy helyetted védekezzenek, portyázzanak és támadjanak, és el kell látnod őket mindennel, ami kell. Vigyázz a csapataidra és játssz okosan!"
     },
+    "door06": {
+      "mission_name": "6. ajtó",
+      "text_description_line_01": "Szaladin végre halott. A vára alatt egy nagy",
+      "text_description_line_02": "széfet találsz, rajta egy varázslatos névsorral.",
+      "text_description_line_03": "Néhány nappal később egy völgybe érsz a hegyek",
+      "text_description_line_04": "mélyén. A mindenit! Csapda... A Patkány elállja az",
+      "text_description_line_05": "utad. Talán valahogy kicselezheted a Patkánykát,",
+      "text_description_line_06": "és elfoglalhatod a nyugati elhagyott falut?",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Szaladin végre halott. Egy pislantás, és az öreg már nem is volt. De mi ez? A vára alatt egy nagy széf, rajta varázslatos névsor. Legbelül tudod: ezt elszúrtad. Szaladin valamilyen erő hatalmában volt... és mire észbe kapsz, egy varázslat kényszerít, hogy folytasd az örökségét. De hogyan? Még a széfet sem tudod kinyitni! Hűséges embereiddel elindulsz Szaladin fiai után: talán ők tudják, hogyan nyílik ez a varázsláda. Néhány nappal később egy völgybe érsz a hegyek mélyén, a fiúk nyomában. A mindenit! Csapda... A Patkány elállja az utad. Ő és a Disznó a hatalmas Farkasnak engedelmeskednek, aki bizonyára hallott Szaladin bukásáról, és a földjeire pályázik. Talán valahogy kicselezheted a Patkánykát, és elfoglalhatod a nyugati elhagyott falut? Harcra!"
+    },
     "door05bonus": {
       "mission_name": "Bónusz 5. ajtó",
       "text_description_line_01": "Patkányok lepték el a tyúkólat!",

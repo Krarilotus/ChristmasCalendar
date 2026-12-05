@@ -152,3 +152,59 @@ door05_hint6: |
   Tu peux utiliser des pièges pour protéger ton économie contre les raids.
 door05_hint7: |
   Tu disposes de quelques ingénieurs qui peuvent grandement t'aider à assiéger le château de Frédéric depuis ton côté.
+door06_story: |
+  ## Porte 6
+
+  ![Vue d'ensemble de la carte de la porte 6](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door06/Door06_preview.jpg)
+
+  En ce jour de la **Saint-Nicolas**, tu poursuis le voyage entamé le premier jour. Si tu veux bien, laisse-moi te présenter le scénario — rassure-toi, ce ne sera pas long avant que tu puisses plonger dans la partie, si ce n'est pas déjà fait...
+
+  La description en jeu poursuit l'histoire de la première carte. Tu as longé la rivière et tu tombes sur le Rat. **Tu as foncé droit dans son piège**, tendu pour bloquer la vallée. Tu dois forcer le passage pour t'emparer du village abandonné dans le coin inférieur gauche. Et ce n'est pas tout : en plus du Rat, un Porc en bleu clair s'est installé en haut à gauche et sera bientôt prêt à t'assaillir avec ses troupes rapides. Tous deux obéissent au Loup, qui érige une immense forteresse en haut à droite, s'étendant par-delà le canyon. Attends-toi à de violentes attaques de sa part. Au passage : personne ne voudra faire commerce d'armes avec toi...
+
+  La zone en bas à gauche compte quelques arbres disséminés autour de rares parcelles fertiles. Tu peux aussi récolter des ressources à divers endroits de chaque côté, près des montagnes. **Cela peut paraître rude au début, mais avec un peu d'imagination, tu t'en sortiras très bien !**
+
+  Cette fois-ci, j'ai rassemblé un peu plus d'indices, car la carte demande plus de temps à terminer. J'espère que tu t'amuseras à découvrir la plupart de ces astuces par toi-même avant d'y jeter un œil en cas de grosse difficulté. Les voici :
+
+  [Indice 1](#hint:door06_hint1) [Indice 2](#hint:door06_hint2) [Indice 3](#hint:door06_hint3) [Indice 4](#hint:door06_hint4) [Indice 5](#hint:door06_hint5) [Indice 6](#hint:door06_hint6) [Indice 7](#hint:door06_hint7) [Indice 8](#hint:door06_hint8) [Indice 9](#hint:door06_hint9) [Indice 10](#hint:door06_hint10)
+
+  Voici quelques indices plus détaillés — peut-être utiles, peut-être pas :
+
+  [Indice 11](#hint:door06_hint11) [Indice 12](#hint:door06_hint12) [Indice 13](#hint:door06_hint13) [Indice 14](#hint:door06_hint14) [Indice 15](#hint:door06_hint15) [Indice 16](#hint:door06_hint16) [Indice 17](#hint:door06_hint17)
+
+  Si tu rencontres la moindre difficulté, ou si tu veux partager ton avis après avoir terminé la mission, n'hésite pas à laisser un commentaire là où tu as découvert ce calendrier. C'est toujours très apprécié !\
+  Amuse-toi bien et bonne chance comme toujours !\
+  par Krarilotus
+door06_hint1: |
+  Plus ta réserve est proche des ressources que tu récoltes, plus il te sera facile de les protéger.
+door06_hint2: |
+  Réfléchis à deux fois avant de tuer le Rat, car tu perdrais l'accès aux ressources de la colline du bas.
+door06_hint3: |
+  Pour prendre le contrôle de la porte avec tes assassins, tu dois les lancer avant qu'elle ne se referme. Élimine ensuite autant de lanciers que possible avec tes unités à distance avant leur arrivée.
+door06_hint4: |
+  Loin de toute cité, tu ne peux ni acheter ni vendre d'armes. Pour former des arbalétriers, construis une ferme laitière et produis des armures de cuir le plus tôt possible.
+door06_hint5: |
+  Produire du pain à partir de blé acheté est une option viable pour lancer ton économie. En parallèle, satisfaire tes paysans avec de la bière t'offrira un énorme bonus d'impôts. Une autre option consiste à viser une très grande population et à la taxer au maximum, mais cela demande beaucoup de maîtrise et de gestion.
+door06_hint6: |
+  Si tu as laissé le Rat en vie, une tour sur la petite colline fertile avec quelques arbalétriers devrait suffire à sécuriser la zone. Si tu contrôles encore mieux le château du Rat, tu peux même exploiter ses ressources.
+door06_hint7: |
+  Le Loup ne reconstruit ni ses tourelles extérieures ni sa grande porte près de la rivière. Profites-en pour t'emparer de cette zone le moment venu.
+door06_hint8: |
+  Quand tu n'as pas de trébuchets, les catapultes font tout aussi bien l'affaire si tu les utilises sous le bon angle.
+door06_hint9: |
+  En grand nombre, les archers montés sont très efficaces pour nettoyer les tours ennemies, mais prends garde aux pièges de brai posés dans les passages étroits.
+door06_hint10: |
+  Le Loup attaquera avec une armée gigantesque et mènera des raids avec une foule de chevaliers. Je te propose deux solutions défensives : soit fermer ton donjon très tôt avec un petit château, soit bâtir un mur extérieur des montagnes de gauche jusqu'à celles de droite. 2 ou 3 tours carrées équipées de balistes et un bon groupe d'arbalétriers devraient suffire à repousser ses assauts.
+door06_hint11: |
+  Tu peux utiliser des assassins pour escalader les portes du Loup et placer tes propres arbalétriers et archers sur ses tours. Il y a mille façons de prendre son château d'assaut, alors laisse libre cours à ta créativité !
+door06_hint12: |
+  Si tu arrives à ne pas tuer le Seigneur du Rat tout en paralysant sa production dès ta première attaque, toutes ces ressources supplémentaires t'offriront un démarrage bien plus facile.
+door06_hint13: |
+  Tu peux éviter d'avoir à acheter du bois sans arrêt en laissant pousser ta propre petite forêt derrière chez toi.
+door06_hint14: |
+  Tu ne disposes que de quelques emplacements de fermes, mais ils sont très rentables. Une ferme laitière est indispensable. Pour le reste, le blé est la ressource la plus précieuse à cultiver, tandis que le houblon s'achète à bas prix.
+door06_hint15: |
+  Veille à ne jamais tomber à court de blé, de houblon ou de bois. Si ton économie tourne sans interruption, tu nageras dans l'or avant la première attaque du Loup.
+door06_hint16: |
+  Quand le Loup atteint 600 troupes, sa première attaque est imminente ! Tu as intérêt à être prêt !
+door06_hint17: |
+  N'oublie pas de taxer ta population dès le début. Avec une auberge pour 30 habitants, tu obtiendras le bonus de popularité maximal de +8 grâce à la bière.

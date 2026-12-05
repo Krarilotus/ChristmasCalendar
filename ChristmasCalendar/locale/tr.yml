@@ -152,3 +152,59 @@ door05_hint6: |
   Ekonomini akıncılardan korumak için tuzaklar kullanabilirsin.
 door05_hint7: |
   Elinde birkaç mühendis var; kendi tarafından Frederick'in kalesini kuşatmak için çok işine yarayabilirler.
+door06_story: |
+  ## Kapı 6
+
+  ![6. kapının haritasına genel bakış](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door06/Door06_preview.jpg)
+
+  **Aziz Nikola Günü'nde**, ilk gün başlayan yolculuğumuza devam ediyorsun. Sakıncası yoksa senaryoyu kısaca tanıtayım; merak etme, zaten çoktan girmediysen bile maça atlamana pek az kaldı...
+
+  Oyun içi açıklama ilk haritanın hikâyesini devam ettiriyor. Nehir boyunca ilerledin ve Fare ile karşılaştın. **Doğrudan onun tuzağına düştün** — vadiyi kapatmak için kurulmuş bir pusu. Sol alt köşedeki terk edilmiş köyü ele geçirmek için yarmak zorundasın. Üstelik sadece Fare değil: sol üst köşede açık mavi bir Domuz konuşlanmış ve hızlı adamlarıyla sana saldırmaya yakında hazır olacak. İkisine de Kurt komuta ediyor; sağ üstte kanyon boyunca uzanan devasa bir kale inşa ediyor. Onun tarafından sert saldırılar beklemelisin. Bu arada küçük bir not: Kimse sana silah satmayacak...
+
+  Sol alt köşedeki alanda birkaç verimli arazi parçası etrafına dağılmış ağaçlar var. Ayrıca dağların kenarında her iki taraftaki çeşitli noktalardan kaynak toplayabilirsin. **Başta zorlu görünebilir ama biraz yaratıcı düşünmeyle rahatça üstesinden gelirsin!**
+
+  Bu haritayı tamamlamak daha uzun sürdüğü için bu sefer biraz daha fazla ipucu topladım. Umarım ciddi anlamda tıkanıp bunlara başvurmadan önce çoğunu kendin keşfederken eğlenirsin. İşte ipuçları:
+
+  [İpucu 1](#hint:door06_hint1) [İpucu 2](#hint:door06_hint2) [İpucu 3](#hint:door06_hint3) [İpucu 4](#hint:door06_hint4) [İpucu 5](#hint:door06_hint5) [İpucu 6](#hint:door06_hint6) [İpucu 7](#hint:door06_hint7) [İpucu 8](#hint:door06_hint8) [İpucu 9](#hint:door06_hint9) [İpucu 10](#hint:door06_hint10)
+
+  Aşağıda birkaç ayrıntılı ipucu daha var — belki işe yarar, belki yaramaz:
+
+  [İpucu 11](#hint:door06_hint11) [İpucu 12](#hint:door06_hint12) [İpucu 13](#hint:door06_hint13) [İpucu 14](#hint:door06_hint14) [İpucu 15](#hint:door06_hint15) [İpucu 16](#hint:door06_hint16) [İpucu 17](#hint:door06_hint17)
+
+  Herhangi bir sorun yaşarsan ya da görevi tamamladıktan sonra fikrini paylaşmak istersen, takvimi öğrendiğin yerde yorum bırakmaktan çekinme. Geri bildirimlerin çok değerli!\
+  Her zamanki gibi iyi eğlenceler ve bol şans!\
+  Krarilotus tarafından
+door06_hint1: |
+  Depon topladığın kaynaklara ne kadar yakınsa, onları korumak da o kadar kolay olur.
+door06_hint2: |
+  Fare'yi öldürmeden önce iki kez düşün; yoksa alt tepedeki kaynaklara erişimini kaybedersin.
+door06_hint3: |
+  Suikastçılarınla kapıyı ele geçirmek için kapı kapanmadan önce onları harekete geçirmen gerekir. Ardından ulaşmadan önce menzilli birliklerinle olabildiğince çok mızrakçıyı indir.
+door06_hint4: |
+  Herhangi bir şehirden uzakta olduğun için silah alıp satamazsın. Arbaletçi yapmak için bir an önce bir mandıra kur ve deri zırh üretmeye başla.
+door06_hint5: |
+  Satın alınan buğdaydan ekmek üretmek erken ekonomini canlandırmak için geçerli bir seçenek. Bu sırada köylülerini birayla memnun etmek büyük bir vergi artışı sağlar. Diğer bir seçenek de devasa bir nüfusa ulaşıp olabildiğince vergi kesmektir, ama bu çok beceri ve kontrol gerektirir.
+door06_hint6: |
+  Fare'yi hayatta bıraktıysan, tarım arazili küçük tepedeki bir kule ve birkaç arbaletçi o bölgeyi güvenceye almak için fazlasıyla yeter. Fare'nin kalesi üzerinde daha da fazla kontrol kurarsan onun kaynaklarını bile çıkarabilirsin.
+door06_hint7: |
+  Kurt dış kulelerini ve nehir yakınındaki büyük kapısını yeniden inşa etmez. Bunu lehine kullanıp bir noktada o bölgeyi ele geçirebilirsin.
+door06_hint8: |
+  Trebuşen olmadığında, doğru açıdan kullanılırsa mancınıklar da en az o kadar iyi iş görür.
+door06_hint9: |
+  Kalabalık atlı okçular düşman kulelerini temizlemek için harikadır, ama dar geçitlerde gizli zift tuzakları olabileceğini unutma.
+door06_hint10: |
+  Kurt devasa bir orduyla saldıracak ve sürüyle şövalyeyle akın düzenleyecek. Savunma için iki çözüm öneriyorum: Ya iç kaleni erkenden küçük bir kaleyle kapat ya da soldaki dağlardan sağdakilere uzanan bir dış sur çek. Balistalı 2–3 kare kule ve sağlam bir grup arbaletçi saldırılarını durdurmaya yetecektir.
+door06_hint11: |
+  Kurt'un kapılarına suikastçılarla tırmanıp kendi arbaletçilerini ve okçularını onun kulelerine yerleştirebilirsin. Kalesini basmanın pek çok yolu var, yaratıcılığını serbest bırak!
+door06_hint12: |
+  İlk saldırında Fare'nin lordunu öldürmeden üretimini durdurmayı başarırsan, elindeki tüm fazladan kaynaklar sayesinde çok daha rahat bir başlangıç yaparsın.
+door06_hint13: |
+  Arka bahçende kendi küçük ormanını yetiştirirsen sürekli odun satın alma derdinden kurtulabilirsin.
+door06_hint14: |
+  Yalnızca birkaç tarım alanın var ama oldukça verimliler. Bir mandıra şart gibi. Geri kalanlar için ekilebilecek en değerli ürün buğday, şerbetçiotunu ise ucuza satın alabilirsin.
+door06_hint15: |
+  Buğdayın, şerbetçiotunun ve odunun asla bitmediğinden emin ol. Ekonomini durmadan çalıştırırsan Kurt ilk kez saldırmadan önce altın içinde yüzersin.
+door06_hint16: |
+  Kurt'un 600 askeri olduğunda ilk saldırısı an meselesidir! Hazır olsan iyi edersin!
+door06_hint17: |
+  En başından itibaren nüfusundan vergi almayı unutma. Her 30 nüfus için bir han ile biradan en yüksek +8 popülerlik bonusunu alırsın.

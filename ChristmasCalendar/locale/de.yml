@@ -151,3 +151,59 @@ door05_hint6: |
   Du kannst Fallen einsetzen um etwaige Raids auf deine Wirtschaft zu vereiteln.
 door05_hint7: |
   Du hast einige Baumeister, welche dir sehr dabei helfen können die Burg von Friedrich von deiner Ecke aus unter Beschuss zu nehmen um auch einen Beitrag zu leisten.
+door06_story: |
+  ## Türchen 6
+
+  ![Übersicht der Karte von Türchen 6](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door06/Door06_preview.jpg)
+
+  Am **Sankt Nikolaustag** knüpft die Mission an die des ersten Tages an. Falls es dir nichts ausmacht, lass mich dich kurz in das Szenario einführen. Keine Sorge, es wird nicht lange dauern und dann kannst du gleich loslegen, falls du dies nicht schon getan hast...
+
+  Die Szenariobeschreibung im Spiel führt die Geschichte vom ersten Türchen fort. Du bist den Fluss hinauf gereist und triffst auf die Ratte. **Du bist ihr direkt in die Falle gelaufen**, eine Blockade versperrt den Weg vorwärts durch das Tal. Du musst sie überwinden um dich zum verlassenen Dorf unten links durchzuschlagen. Aber nicht nur die Ratte setzt dir zu, oben links ist ein Schwein, welches sich breit macht um dich mit schnellen Truppen zu überfallen. Beide werden befehligt von einem Wolf, welcher seine riesige Festung über die Karte und durch die Schlucht in der Mitte ausbreitet. Sobald er bereit ist, wird er dich mit einer großen Armee angreifen. Ah und am Rande: Keiner handelt Waffen mit dir...
+
+  Das Gebiet um das Dorf besitzt einige Bäume verstreut um die fruchtbaren Flächen. Einige wenige Ressourcen schmiegen sich an die das Plateau umgebenden Bergwände. **Es mag am Anfang etwas entmutigend aussehen, aber ich versichere dir, mit ein wenig kreativem Geschick wirst du dich ganz gut behaupten!**
+
+  Dieses Mal gibt es auch ein paar mehr Hinweise, da die Mission auch etwas länger dauern könnte. Ich hoffe du hast Spaß dabei die meisten davon selbst herauszufinden, bevor du doch anfängst zu lunzen:
+
+  [Hinweis 1](#hint:door06_hint1) [Hinweis 2](#hint:door06_hint2) [Hinweis 3](#hint:door06_hint3) [Hinweis 4](#hint:door06_hint4) [Hinweis 5](#hint:door06_hint5) [Hinweis 6](#hint:door06_hint6) [Hinweis 7](#hint:door06_hint7) [Hinweis 8](#hint:door06_hint8) [Hinweis 9](#hint:door06_hint9) [Hinweis 10](#hint:door06_hint10)
+
+  Einige weitere Hinweise im Detail folgen, vielleicht sind sie hilfreich, vielleicht auch nicht:
+
+  [Hinweis 11](#hint:door06_hint11) [Hinweis 12](#hint:door06_hint12) [Hinweis 13](#hint:door06_hint13) [Hinweis 14](#hint:door06_hint14) [Hinweis 15](#hint:door06_hint15) [Hinweis 16](#hint:door06_hint16) [Hinweis 17](#hint:door06_hint17)
+
+  Solltest du trotz allem Schwierigkeiten haben oder deine Meinung nach der erfolgreichen Vollendung der Mission kundtun wollen, so zögere nicht und erzähle von deinen Erfahrungen an dem Ort, wo du vom Kalender erfahren hast. Dies würde mich sehr freuen!\
+  Viel Spaß und viel Glück, wie immer.\
+  von Krarilotus
+door06_hint1: |
+  Um so näher du dein Vorratslager an deine Ressourcen platzierst, umso einfacher wirst du diese auch verteidigen können!
+door06_hint2: |
+  Denke zweimal darüber nach, wann du die Ratte ausschaltest. Wenn du dies tust, verlierst du Zugriff auf die Ressourcen auf dem unteren Hügel.
+door06_hint3: |
+  Um das Torhaus der Blockade mit deinen Assassinen zu erklimmen, musst du den Befehl zum Klettern geben, bevor sich das Tor schließt. Anschließend kannst du mit deinen Fernkämpfern möglichst viele der dort patrollierenden Speerkämpfer dezimieren bevor deine Assassinen ankommen!
+door06_hint4: |
+  Um die Limitationen des Waffenkaufs zu umgehen, solltest du möglichst bald in eine Käsefarm für Lederrüstungen investieren.
+door06_hint5: |
+  Früh Weizen zu kaufen um durch die Brotuktion deine Wirtschaft aufzupeppen ist eine Option, deine Bauern sind allerdings auch glücklich über etwas Bier! Um so mehr Leute du versorgen kannst, um so mehr Steuern bekommst du schließlich.
+door06_hint6: |
+  Solltest du die Ratte am Leben gelassen haben, kannst du das Gebiet auf dem Hügel mit einem hohen Turm und ein paar Armbrustschützen sichern. Solltest du noch mehr Kontrolle über die Burg der Ratte erlangen bist du auch in der Lage seine Ressourcen abzubauen.
+door06_hint7: |
+  Der Wolf wird weder seine äußeren Türme noch das große Tor neben dem Fluss reparieren. Sichere dir diese Gebiete daher im laufe des Spiels selbst!
+door06_hint8: |
+  Auch wenn du keine Triböcke bauen kannst, Katapulte sind vom richtigen Winkel her fast genauso nützlich!
+door06_hint9: |
+  Berittene Bogenschützen mögen gut sein um gegnerische Türme leer zu räumen, allerdings solltest du dich vor den Pechfallen an engen Passagen in Acht nehmen!
+door06_hint10: |
+  Der Wolf wird mit einer riesigen Armee und einer großen Schar Ritter zum überfallen deiner Wirtschaft ausrücken. Um dich abzusichern bietet es sich an einen Wall zwischen dem linken und dem rechten Bergkamm des Halbplateaus zu ziehen, dies gibt dir im Falle einer anrückenden Gefahr genügend Zeit zu reagieren.
+door06_hint11: |
+  Du kannst mit Assassinen die Torhäuser des Wolfes nutze um deine Truppen auf seine Strukturen zu bringen. Es gibt allerdings viele Möglichkeiten seine Burg zu belagern, setze deiner Kreativität keine Grenzen!
+door06_hint12: |
+  Falls du es schaffst den Lord der Ratte nicht anzufassen während du trotzdem seine Wirtschaft lahm legst, wirst du durch die extra Ressourcen die dir zur Verfügung stehen einen deutlich einfacheren Start haben.
+door06_hint13: |
+  Du kannst es vermeiden konstant Holz kaufen zu müssen, falls du dem Wald in deinem Hinterland etwas Ruhe zur ausbreitung gönnst.
+door06_hint14: |
+  Da du nur ein paar wenige fruchtbare Flächen zur Verfügung hast, solltest du neben deiner Käsefarm für den höchsten Ertrag pro Fläche Weizen anbauen. Hopfen lässt sich deutlich günstiger kaufen.
+door06_hint15: |
+  Stelle sicher, dass du Holz, Weizen und Hopfen konstant nachkaufst, sodass deiner Wirtschaft niemals der Hahn abgedreht wird.
+door06_hint16: |
+  Der Wolf greift das erste Mal an, wenn er um die 600 Truppen rekrutiert hat. Du kannst dir also mit der dicken Verteidigung bis zu diesem Zeitpunkt noch etwas Zeit lassen.
+door06_hint17: |
+  Stelle sicher, dass du von Anfang an Steuern eintreibst. Mit Bierausschank kannst du für jede angefangenen 30 Bevölkerung +8 Beliebtheit mit je einer Schenke generieren.

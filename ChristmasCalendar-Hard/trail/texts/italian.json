@@ -63,6 +63,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Sei in una situazione esplosiva. Federico ha distrutto tutti i tuoi luoghi di reclutamento e ora nessuno vuole firmare con te, proprio nessuno! Visto che non puoi arruolare un esercito tuo, devi gestire quei maiali perché difendano, razzino e attacchino al posto tuo, fornendo loro i rifornimenti necessari. Abbi cura delle tue ultime truppe e gioca d'astuzia: non sarà una passeggiata!"
     },
+    "door06": {
+      "mission_name": "Porta 6",
+      "text_description_line_01": "Finalmente Saladino è morto. Sotto il suo mastio",
+      "text_description_line_02": "trovi un grande forziere con incisa una lista",
+      "text_description_line_03": "magica di nomi. Qualche giorno dopo raggiungi una",
+      "text_description_line_04": "valle tra i monti. Accidenti! Una trappola... Il",
+      "text_description_line_05": "Ratto ti sbarra la strada. Riuscirai a superare il",
+      "text_description_line_06": "Rattino e prendere il villaggio abbandonato a",
+      "text_description_line_07": "ovest?",
+      "text_description_line_08": "",
+      "scenario_briefing": "Finalmente Saladino è morto. Un battito di ciglia e il vecchio non c'era più. Ma che cos'è questo? Sotto il suo mastio, un grande forziere con incisa una lista magica di nomi. In fondo lo sai: hai combinato un guaio. Saladino era sotto il controllo di qualche forza... e prima che tu te ne accorga, un incantesimo ti costringe a portarne avanti l'eredità. Ma come? Non sai nemmeno aprire il forziere! Con i tuoi fedeli parti alla ricerca dei figli di Saladino: forse loro sanno aprire questa scatola magica. Qualche giorno dopo raggiungi una valle tra i monti, con i figli poco più avanti. Accidenti! Una trappola... Il Ratto ti sbarra la strada. Lui e il Maiale obbediscono al potente Lupo, che avrà saputo della caduta di Saladino e vuole le sue terre. Riuscirai a superare il Rattino e prendere il villaggio abbandonato a ovest? Alle armi!"
+    },
     "door05bonus": {
       "mission_name": "Porta bonus 5",
       "text_description_line_01": "I ratti hanno infestato il pollaio!",

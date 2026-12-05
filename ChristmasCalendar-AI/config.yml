@@ -14,6 +14,9 @@ config-sparse:
         safeSiegePlacement:
           contents:
             suggested-value: true
+        raidRetarget:
+          contents:
+            suggested-value: true
         actualSiegeResourcePayment:
           contents:
             suggested-value: true

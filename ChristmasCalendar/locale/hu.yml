@@ -152,3 +152,59 @@ door05_hint6: |
   Csapdákkal megvédheted a gazdaságodat a portyázóktól.
 door05_hint7: |
   Van néhány mérnököd, akik sokat segíthetnek Frigyes várának ostromában a te oldaladról.
+door06_story: |
+  ## 6. ajtó
+
+  ![A(z) 6. ajtó térképének áttekintése](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door06/Door06_preview.jpg)
+
+  **Mikulás napján** folytatod az első napon megkezdett utazásunkat. Ha nem bánod, hadd mutassam be röviden a küldetést — ne aggódj, nem tart sokáig, és már ugorhatsz is a játékba, ha még nem tetted meg...
+
+  A játékbeli leírás folytatja az első pálya történetét. Felhajóztál a folyón, és belefutottál a Patkányba. **Egyenesen a csapdájába sétáltál**, amellyel eltorlaszolta a völgyet. Át kell törnöd rajta, hogy elfoglald az elhagyatott falut a bal alsó sarokban. Sőt, a Patkány mellett egy világoskék Disznó is berendezkedett a bal felső sarokban, aki hamarosan készen áll, hogy gyors embereivel rád rontson. Mindkettejüket a Farkas irányítja, aki hatalmas erődöt épít a jobb felső sarokban, átnyúlva a kanyonon. Kemény támadásokra számíthatsz felőle. És mellesleg: senki nem fog fegyverrel kereskedni veled...
+
+  A bal alsó sarokban néhány fa szóródik szét pár termékeny folt körül. Emellett mindkét oldalon, a hegyek tövében több helyen gyűjthetsz nyersanyagot. **Eleinte rázósnak tűnhet, de némi kreatív gondolkodással remekül boldogulsz majd!**
+
+  Ezúttal kicsit több tippet gyűjtöttem össze, mert ezt a pályát hosszabb idő teljesíteni. Remélem, élvezed, hogy a legtöbbre magadtól jössz rá, mielőtt végső elkeseredésedben belesel ide. Íme:
+
+  [Tipp 1](#hint:door06_hint1) [Tipp 2](#hint:door06_hint2) [Tipp 3](#hint:door06_hint3) [Tipp 4](#hint:door06_hint4) [Tipp 5](#hint:door06_hint5) [Tipp 6](#hint:door06_hint6) [Tipp 7](#hint:door06_hint7) [Tipp 8](#hint:door06_hint8) [Tipp 9](#hint:door06_hint9) [Tipp 10](#hint:door06_hint10)
+
+  Következzen néhány részletesebb tipp — talán hasznosak, talán nem:
+
+  [Tipp 11](#hint:door06_hint11) [Tipp 12](#hint:door06_hint12) [Tipp 13](#hint:door06_hint13) [Tipp 14](#hint:door06_hint14) [Tipp 15](#hint:door06_hint15) [Tipp 16](#hint:door06_hint16) [Tipp 17](#hint:door06_hint17)
+
+  Ha bármi gondod akad, vagy a küldetés teljesítése után megosztanád a véleményedet, írj bátran oda, ahol a naptárról hallottál. Nagyon örülök minden visszajelzésnek!\
+  Jó szórakozást és sok szerencsét, mint mindig!\
+  készítette: Krarilotus
+door06_hint1: |
+  Minél közelebb van a raktárad a kitermelt nyersanyagokhoz, annál könnyebb megvédeni is őket.
+door06_hint2: |
+  Gondold meg kétszer, mielőtt megölöd a Patkányt, mert elveszíted a hozzáférést az alsó domb nyersanyagaihoz.
+door06_hint3: |
+  Ahhoz, hogy orgyilkosokkal elfoglald a kaput, még a bezárulása előtt meg kell indítanod őket. Ezután távolsági egységeiddel iktass ki minél több lándzsást, mielőtt odaérnek.
+door06_hint4: |
+  Minden várostól távol nem tudsz fegyvert venni vagy eladni. Számszeríjászokhoz minél hamarabb építs egy tejgazdaságot, és gyárts bőrpáncélt.
+door06_hint5: |
+  A vásárolt búzából való kenyérsütés jól működik a korai gazdaság felpörgetéséhez. Közben a sörrel elégedetten tartott parasztok hatalmas adóbevételt hoznak. Egy másik megoldás a nagy népesség és a maximális adóztatás, de ahhoz komoly ügyesség és kontroll kell.
+door06_hint6: |
+  Ha életben hagytad a Patkányt, egy torony a kis termőföldes dombon néhány számszeríjásszal remekül biztosítja azt a területet. Ha még jobban ellenőrzésed alá vonod a Patkány várát, az ő nyersanyagait is kitermelheted.
+door06_hint7: |
+  A Farkas nem építi újra a külső tornyait és a folyó melletti nagy kapuját sem. Ezt kihasználva idővel elfoglalhatod azt a területet.
+door06_hint8: |
+  Ha nincs hajítógéped, a katapultok is ugyanolyan jól működnek, ha a megfelelő szögből használod őket.
+door06_hint9: |
+  Nagy számban a lovasíjászok kiválóan tisztítják az ellenséges tornyokat, de vigyázz a szűk helyeken lerakott olajcsapdákkal.
+door06_hint10: |
+  A Farkas hatalmas sereggel támad és rengeteg lovaggal portyázik. Két védelmi megoldást javaslok: vagy zárd körbe korán a vártornyodat egy kis várral, vagy húzz külső falat a bal oldali hegyektől a jobb oldaliakig. 2–3 szögletes torony ballisztákkal és jó pár számszeríjász elég kell legyen a támadásai kivédéséhez.
+door06_hint11: |
+  Orgyilkosokkal felmászhatsz a Farkas kapuira, és a saját számszeríjászaidat és íjászaidat ültetheted a tornyaira. Rengeteg módja van a vára bevételének, engedd szabadjára a kreativitásodat!
+door06_hint12: |
+  Ha az első támadásoddal úgy bénítod meg a Patkány termelését, hogy a lordját életben hagyod, a sok extra nyersanyagnak köszönhetően jóval könnyebb rajtot kapsz.
+door06_hint13: |
+  Elkerülheted a folyamatos favásárlást, ha saját kis erdőt nevelsz a hátországodban.
+door06_hint14: |
+  Csak pár termőhelyed van, de azok nagyon jövedelmezők. Egy tejgazdaság gyakorlatilag kötelező. A többire búzát a legértékesebb vetni, míg komlót olcsón is vehetsz.
+door06_hint15: |
+  Ügyelj rá, hogy soha ne fogyj ki búzából, komlóból és fából. Ha folyamatosan pörög a gazdaságod, aranyban fogsz úszni, mire a Farkas először támad.
+door06_hint16: |
+  Amikor a Farkas eléri a 600 katonát, hamarosan megindítja az első támadását! Jobb, ha készen állsz!
+door06_hint17: |
+  Ne felejts el már az elejétől adóztatni. Minden 30 lakosonként egy fogadóval megkapod a maximális +8 népszerűségi bónuszt a sörből.

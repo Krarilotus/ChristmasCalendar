@@ -63,6 +63,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Jesteś w wybuchowej sytuacji. Fryderyk zdemolował twoje miejsca rekrutacji i większość ludzi chowa się pod łóżkiem: tylko garstka śmiałków wciąż się u ciebie zaciąga. Mając tylko niewielką własną armię, musisz pokierować tymi świniami, by broniły, łupiły i atakowały za ciebie, i zaopatrzyć je we wszystko, czego potrzebują. Dbaj o swoje oddziały i graj rozważnie!"
     },
+    "door06": {
+      "mission_name": "Drzwi 6",
+      "text_description_line_01": "Saladyn wreszcie nie żyje. Pod jego twierdzą",
+      "text_description_line_02": "znajdujesz wielki sejf z wyrytą magiczną listą",
+      "text_description_line_03": "imion. Kilka dni później docierasz do doliny w",
+      "text_description_line_04": "sercu gór. Kurczę! Pułapka... Szczur zagradza ci",
+      "text_description_line_05": "drogę. Może zdołasz jakoś ominąć Szczurka i zająć",
+      "text_description_line_06": "opuszczoną wioskę na zachodzie?",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Saladyn wreszcie nie żyje. Mrugnięcie oka i starca już nie było. Ale co to? Pod jego twierdzą wielki sejf z wyrytą magiczną listą imion. W głębi duszy wiesz: narobiłeś bigosu. Saladyn był pod wpływem jakiejś siły... i zanim się obejrzysz, zaklęcie zmusza cię do kontynuowania jego dziedzictwa. Ale jak? Nie umiesz nawet otworzyć sejfu! Z wiernymi ludźmi ruszasz na poszukiwanie synów Saladyna, może oni wiedzą, jak otworzyć tę magiczną skrzynię. Kilka dni później docierasz do doliny w sercu gór, a synowie są tuż przed tobą. Kurczę! Pułapka... Szczur zagradza ci drogę. On i Świnia słuchają potężnego Wilka, który pewnie usłyszał o upadku Saladyna i chce jego ziem. Może zdołasz jakoś ominąć Szczurka i zająć opuszczoną wioskę na zachodzie? Do boju!"
+    },
     "door05bonus": {
       "mission_name": "Bonusowe Drzwi 5",
       "text_description_line_01": "Szczury opanowały kurnik!",

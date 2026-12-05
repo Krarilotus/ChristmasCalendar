@@ -63,6 +63,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Te encuentras en una situación explosiva. Federico destruyó todas tus instalaciones de reclutamiento y ahora nadie quiere firmar contigo, ¡pero nadie! Como no puedes reclutar un ejército propio, tendrás que manejar a esos cerdos para que defiendan, saqueen y ataquen por ti, y darles los suministros necesarios. Cuida de tus últimas tropas y juega con cabeza, ¡que esto no será fácil!"
     },
+    "door06": {
+      "mission_name": "Puerta 6",
+      "text_description_line_01": "Por fin Saladino ha muerto. Bajo su torreón",
+      "text_description_line_02": "encuentras un gran cofre con una lista mágica de",
+      "text_description_line_03": "nombres grabada. Días después llegas a un valle en",
+      "text_description_line_04": "lo profundo de las montañas. ¡Ostras! Una",
+      "text_description_line_05": "trampa... La Rata te corta el paso. ¿Podrás",
+      "text_description_line_06": "esquivar a la Ratita y tomar la aldea abandonada",
+      "text_description_line_07": "del oeste?",
+      "text_description_line_08": "",
+      "scenario_briefing": "Por fin Saladino ha muerto. Un parpadeo y el viejo ya no estaba. Pero, ¿qué es esto? Bajo su torreón, un gran cofre con una lista mágica de nombres grabada. En el fondo lo sabes: la has fastidiado. Saladino estaba bajo el dominio de alguna fuerza... y antes de darte cuenta, un hechizo te obliga a continuar su legado. ¿Pero cómo? ¡Si ni siquiera sabes abrir el cofre! Con tus hombres leales partes en busca de los hijos de Saladino: quizá ellos sepan abrir esta caja mágica. Días después llegas a un valle en lo profundo de las montañas, con los hijos justo detrás. ¡Ostras! Una trampa... La Rata te corta el paso. Él y el Cerdo obedecen al poderoso Lobo, que se habrá enterado de la caída de Saladino y quiere sus tierras. ¿Podrás esquivar a la Ratita y tomar la aldea abandonada del oeste? ¡A luchar!"
+    },
     "door05bonus": {
       "mission_name": "Puerta bonus 5",
       "text_description_line_01": "¡Las ratas han plagado el gallinero!",

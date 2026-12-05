@@ -63,6 +63,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Du findest dich in einer brisanten Situation wieder. Friedrich hat alle deine Ausbildungsstätten zerstoert und nun moechte keiner mehr deiner Armee beitreten... wirklich niemand! Ohne die Moeglichkeiten selbst eine Armee auszuheben, bist du darauf angewiesen, dass deine drei Schweine fuer dich Friedrich abwehren, ueberfallen und letztendlich ueberwältigen. Dieses unkoordinierte Pack braucht allerdings strikte Anweisungen, sonst passiert da nämlich gar nichts. Sie koennten außerdem etwas Unterstuetzung vertragen um ihre Wirtschaft so richtig in Gang zu bringen. Die Mittel hast du ja jetzt! Pass bloß auf, dass du nicht vorher stirbst!"
     },
+    "door06": {
+      "mission_name": "Türchen 6",
+      "text_description_line_01": "Endlich! Saladin ist tot! Auf seinem Tresor",
+      "text_description_line_02": "leuchtet eine eingravierte Liste von Namen magisch",
+      "text_description_line_03": "auf. Nach wenigen Tagen erreichst du ein",
+      "text_description_line_04": "friedliches Tal, tief in den Bergen... Oh",
+      "text_description_line_05": "Scheibenkleister! Eine Falle... Die Ratte",
+      "text_description_line_06": "versperrt dir den Weg. Bahne dir einen Weg zum",
+      "text_description_line_07": "verlassenen Dorf im Westen.",
+      "text_description_line_08": "",
+      "scenario_briefing": "Endlich! Saladin ist tot! Es ging schneller als gedacht... aber, was ist das? Auf seinem Tresor leuchtet eine nun erkenntliche eingravierte Liste von Namen magisch auf. Bei ihrem Anblick ueberfährt dich ein Schauer: Du hast verkackt! Saladin muss von irgend einer Macht besessen worden sein... bevor du dich versiehst, fuehlst du den Zauber, er zwingt dich Saladins Vermächtnis fortzufuehren. Aber wie? Du weißt noch nicht einmal wie du den Tresor oeffnen sollst. Was bedeutet das alles? Du sammelst deine treusten Männer und marschierst weiter, auf der Suche nach Saladins Soehnen. Diese riesige magische Kiste muss doch irgendwie aufgehen! Nach wenigen Tagen erreichst du ein friedliches Tal, tief in den Bergen... Oh Scheibenkleister! Eine Falle... Die Ratte versperrt dir den Weg. Wie das Schwein ein Gesandter des Wolfs! Will er die Ländereien von Saladin beanspruchen? Bahne dir einen Weg zum verlassenen Dorf im Westen. Zeit zu kämpfen"
+    },
     "door05bonus": {
       "mission_name": "Bonus-Türchen 5",
       "text_description_line_01": "Ratten haben den Huehnerstall heimgesucht!",
