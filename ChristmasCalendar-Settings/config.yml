@@ -93,6 +93,9 @@ config-sparse:
             contents:
               suggested-value: 10
         towers:
+          crew:
+            contents:
+              suggested-value: true
           orders:
             contents:
               suggested-value: true
@@ -274,7 +277,7 @@ config-sparse:
           contents:
             suggested-value:
               enabled: true
-              sliderValue: 6
+              sliderValue: 7
         ai_recruitstate_initialtimer:
           contents:
             suggested-value:

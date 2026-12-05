@@ -2,6 +2,9 @@ config-sparse:
   modules:
     aic-tactics:
       config:
+        lordHuntBreachBuildings:
+          contents:
+            suggested-value: true
         correctEngineerRoleCounting:
           contents:
             suggested-value: false
