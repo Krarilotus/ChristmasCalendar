@@ -21,8 +21,7 @@
     }
   },
   "aic": {
-    "AttackTargetPolicy": "Inherit",
-    "AttackTargetCommitment": "Default",
+    "AttackTargetPolicy": "InheritPerAttack",
     "WallDecoration": 13,
     "Unknown001": 0,
     "Unknown002": 0,

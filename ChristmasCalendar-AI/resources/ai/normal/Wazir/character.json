@@ -22,8 +22,7 @@
     }
   },
   "aic": {
-    "AttackTargetPolicy": "Inherit",
-    "AttackTargetCommitment": "Default",
+    "AttackTargetPolicy": "InheritPerAttack",
     "AttackPreparation": "Native",
     "SafeSiegePlacement": true,
     "RaidTargetPolicy": "Native",

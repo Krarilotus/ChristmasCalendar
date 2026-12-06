@@ -20,8 +20,7 @@
     }
   },
   "aic": {
-    "AttackTargetPolicy": "Inherit",
-    "AttackTargetCommitment": "Default",
+    "AttackTargetPolicy": "InheritPerAttack",
     "RaidTargetPolicy": "Native",
     "RaidGroupCount": 1,
     "RaidRiskTolerance": "Medium",
