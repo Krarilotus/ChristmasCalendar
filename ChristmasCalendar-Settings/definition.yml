@@ -1,7 +1,7 @@
 name: ChristmasCalendar-Settings
 display-name: "A Crusader's Christmas: Settings"
 author: Krarilotus, Monsterfish
-version: 1.0.12
+version: 1.0.13
 type: plugin
 game: [SHCE==1.41]
 tags: [scenarios]
@@ -13,7 +13,7 @@ dependencies:
   custom-hotkeys: =0.3.3
   smooth-zoom: =1.0.4
   map-render: =0.1.0
-  map-weather: =0.1.0
+  map-weather: =0.1.1
   ConqueringChristmas: =1.0.3
   full-minimap: ^1.0.0
   smarter-walls: =1.0.26
@@ -34,20 +34,20 @@ dependencies:
   citizens: =1.0.2
   workers: =0.0.2
   build-over-workers: =1.1.1
-  gatehouse-capture-fix: =0.2.1
-  hunter-targeting-fix: =0.2.1
+  gatehouse-capture-fix: =0.2.2
+  hunter-targeting-fix: =0.2.2
   fixed-engineers: =0.3.1
   route-search: =1.0.3
-  hopfarm-limit-fix: =0.2.1
-  worker-delivery-fix: =0.2.1
+  hopfarm-limit-fix: =0.2.2
+  worker-delivery-fix: =0.2.2
   map-layer-fixes: =0.1.4
-  scenario-settings-fix: =0.1.0
+  scenario-settings-fix: =0.1.1
   audio-fixes: =0.2.0
   autoclicker: =1.0.3
   themed-buildings: =1.0.6
   timeprovider: =0.1.0
   autosave: =1.0.4
-  map-editor-improvements: =1.0.90
+  map-editor-improvements: =1.0.92
   map-png: =0.3.0
   maploader: =1.1.0
   steam-multiplayer: =1.2.3

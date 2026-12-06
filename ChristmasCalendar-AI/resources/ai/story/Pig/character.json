@@ -236,6 +236,8 @@
     "RaidTargetPolicy": "Native",
     "RaidGroupCount": 1,
     "RaidRiskTolerance": "Medium",
-    "RaidFocus": "Any"
+    "RaidFocus": "Any",
+    "AICTactics_CrossFords": false,
+    "AICTactics_DefenceDistances": false
   }
 }

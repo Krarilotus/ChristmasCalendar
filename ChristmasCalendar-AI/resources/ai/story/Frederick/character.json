@@ -234,6 +234,8 @@
     "AttackTargetPolicy": "Inherit",
     "AttackTargetCommitment": "Default",
     "SafeSiegePlacement": true,
-    "AttackActivation": "Immediate"
+    "AttackActivation": "Immediate",
+    "AICTactics_CrossFords": false,
+    "AICTactics_DefenceDistances": false
   }
 }

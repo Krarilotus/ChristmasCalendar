@@ -193,6 +193,8 @@
     "AttUnitMain4": "Swordsman",
     "AttMaxDefault": 200,
     "AttMainGroupsCount": 2,
-    "TargetChoice": "Balanced"
+    "TargetChoice": "Balanced",
+    "AICTactics_CrossFords": false,
+    "AICTactics_DefenceDistances": false
   }
 }

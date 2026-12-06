@@ -199,6 +199,8 @@
     "AttUnitMain4": "Maceman",
     "AttMaxDefault": 200,
     "AttMainGroupsCount": 3,
-    "TargetChoice": "Balanced"
+    "TargetChoice": "Balanced",
+    "AICTactics_CrossFords": false,
+    "AICTactics_DefenceDistances": false
   }
 }

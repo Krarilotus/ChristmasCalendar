@@ -237,6 +237,8 @@
     "RaidGroupCount": 1,
     "RaidRiskTolerance": "Medium",
     "RaidFocus": "Any",
-    "RaidEnemyScope": "PrimeTarget"
+    "RaidEnemyScope": "PrimeTarget",
+    "AICTactics_CrossFords": false,
+    "AICTactics_DefenceDistances": false
   }
 }

@@ -29,6 +29,12 @@ config-sparse:
         largerSiegeForces:
           contents:
             suggested-value: true
+        crossFords:
+          contents:
+            suggested-value: true
+        defenceDistances:
+          contents:
+            suggested-value: true
         patrolMode:
           contents:
             suggested-value: Routes

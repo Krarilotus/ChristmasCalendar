@@ -246,6 +246,8 @@
     "AttackTargetCommitment": "Default",
     "AttackActivation": "Immediate",
     "RaidFocus": "Any",
-    "AttackPreparation": "Native"
+    "AttackPreparation": "Native",
+    "AICTactics_CrossFords": false,
+    "AICTactics_DefenceDistances": false
   }
 }

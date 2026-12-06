@@ -193,6 +193,8 @@
     "AttUnitMain4": "None",
     "AttMaxDefault": 200,
     "AttMainGroupsCount": 3,
-    "TargetChoice": "Closest"
+    "TargetChoice": "Closest",
+    "AICTactics_CrossFords": false,
+    "AICTactics_DefenceDistances": false
   }
 }

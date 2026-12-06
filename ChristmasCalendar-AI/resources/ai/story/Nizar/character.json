@@ -239,6 +239,8 @@
     "RaidFocus": "Any",
     "RaidEnemyScope": "PrimeTarget",
     "BuildingRepairInterval": 50,
-    "BuildingRepairMinimumGold": 1000
+    "BuildingRepairMinimumGold": 1000,
+    "AICTactics_CrossFords": false,
+    "AICTactics_DefenceDistances": false
   }
 }
