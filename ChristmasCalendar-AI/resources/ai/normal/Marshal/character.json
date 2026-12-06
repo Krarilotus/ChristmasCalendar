@@ -194,6 +194,7 @@
     "AttUnitMain4": "None",
     "AttMaxDefault": 200,
     "AttMainGroupsCount": 2,
-    "TargetChoice": "Balanced"
+    "TargetChoice": "Balanced",
+    "ImprovedSiegeEngines_DefensiveCrews": false
   }
 }

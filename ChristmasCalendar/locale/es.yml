@@ -208,3 +208,43 @@ door06_hint16: |
   Cuando el Lobo alcance las 600 tropas, ¡atacará por primera vez muy pronto! ¡Más te vale estar preparado!
 door06_hint17: |
   No olvides cobrar impuestos a tu población desde el principio. Con una posada por cada 30 habitantes conseguirás el bono máximo de +8 de popularidad por cerveza.
+door07_story: |
+  ## Puerta 7
+
+  ![Vista general del mapa de la puerta 7](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door07/Door07_preview.jpg)
+
+  Ayer resolviste una misión profunda y muy bien pensada. Hoy te lo pasarás en grande experimentando. ¡Oh, no! Tu mercado ha desaparecido.\
+  Eso va a ser un problema...
+
+  Debido a la guerra en curso, **el mercado ha tenido que cerrar**. He explorado el perímetro y puedo decirlo claro: ¡estás rodeado! Los señores europeos están en guerra con los señores árabes. [**Federico**](#color:#0000ff) y el [**Sheriff**](#color:#800080) morado, arriba a la izquierda, parecen invertir fuerte en infraestructura. En cuanto se asienten, se volverán monstruosos.\
+  Su aliado [**Ricardo**](#color:#6d4100) está separado abajo a la derecha. [**Emir**](#color:#1c5539) y el [**Califa**](#color:#614706) arriba a la derecha están a punto de completar sus castillos. Su aliado **Nizar** también ha quedado aislado, intentando sobrevivir a la desesperada abajo a la izquierda.\
+  Piensa en positivo: dispones de un montón de recursos iniciales y estás muy bien situado en terreno elevado.
+
+  Diviértete y buena suerte :D
+
+  Ah, espera, te esperabas que dejara consejos, ¿verdad?\
+  Hmmmmm, aquí tienes. Siéntete libre de ignorarlos si ya dominas las partidas sin mercado:
+
+  [Pista 1](#hint:door07_hint1) [Pista 2](#hint:door07_hint2) [Pista 3](#hint:door07_hint3) [Pista 4](#hint:door07_hint4) [Pista 5](#hint:door07_hint5) [Pista 6](#hint:door07_hint6) [Pista 7](#hint:door07_hint7) [Pista 8](#hint:door07_hint8) [Pista 9](#hint:door07_hint9) [Pista 10](#hint:door07_hint10)
+
+  por Krarilotus
+door07_hint1: |
+  Ricardo y Nizar irán a por ti: siempre atacan a su enemigo más cercano. Deshazte al menos de uno de ellos cuanto antes.
+door07_hint2: |
+  Federico y el Emir siempre van a por quien tiene más oro. Gastar oro es fácil; ganarlo, no tanto.
+door07_hint3: |
+  El Sheriff y el Califa siempre atacan a su enemigo más débil. ¡Así que no caigas al último puesto de la clasificación!
+door07_hint4: |
+  Los mangoneles desde lo alto de la colina te darán una gran ventaja contra los rivales cercanos. ¡Úsalos con cabeza!
+door07_hint5: |
+  El castillo de Nizar arde de maravilla, así que colocar unas cuantas balistas de fuego obrará milagros.
+door07_hint6: |
+  Podrías eliminar rápido a Ricardo o a Nizar, pero deberías tener espacio de sobra en tu pequeña colina del sur. Mantenerlos vivos también puede traerte ventajas, ¡ya que los enemigos los atacarán a ellos en vez de a ti!
+door07_hint7: |
+  Procura mantener vivo al menos un grupo de árboles para no quedarte sin una madera que no puedes comprar. ¡También puedes borrar fosos mortales que no necesites para conseguir madera rápida!
+door07_hint8: |
+  Mientras ambos bandos tengan miembros vivos, lo más probable es que se hostiguen entre sí, dejándote libre para reclutar y expandirte.
+door07_hint9: |
+  Asegúrate de que los edificios que levantes estén a salvo. No los desperdicies al alcance de mangoneles y trabuquetes enemigos: ¡su madera vale más que el oro que sacas de los impuestos! La excepción es, claro, la catedral, ¡pero esa vale todavía más!
+door07_hint10: |
+  Un almacén más grande facilita muchísimo gestionar los recursos. Procura acumular los bienes que no puedes comprar pero necesitas sin parar: no conseguirás más brea, ¡y siempre necesitarás trigo, lúpulo y madera!

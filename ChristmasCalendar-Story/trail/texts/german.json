@@ -75,6 +75,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Endlich! Saladin ist tot! Es ging schneller als gedacht... aber, was ist das? Auf seinem Tresor leuchtet eine nun erkenntliche eingravierte Liste von Namen magisch auf. Bei ihrem Anblick ueberfährt dich ein Schauer: Du hast verkackt! Saladin muss von irgend einer Macht besessen worden sein... bevor du dich versiehst, fuehlst du den Zauber, er zwingt dich Saladins Vermächtnis fortzufuehren. Aber wie? Du weißt noch nicht einmal wie du den Tresor oeffnen sollst. Was bedeutet das alles? Du sammelst deine treusten Männer und marschierst weiter, auf der Suche nach Saladins Soehnen. Diese riesige magische Kiste muss doch irgendwie aufgehen! Nach wenigen Tagen erreichst du ein friedliches Tal, tief in den Bergen... Oh Scheibenkleister! Eine Falle... Die Ratte versperrt dir den Weg. Wie das Schwein ein Gesandter des Wolfs! Will er die Ländereien von Saladin beanspruchen? Bahne dir einen Weg zum verlassenen Dorf im Westen. Zeit zu kämpfen"
     },
+    "door07": {
+      "mission_name": "Türchen 7",
+      "text_description_line_01": "In diesem wilden Land wurden die Märkte wegen des",
+      "text_description_line_02": "andauernden Konfliktes zwischen den europäischen",
+      "text_description_line_03": "und den arabischen Fuersten geschlossen. Spiele",
+      "text_description_line_04": "sie gegeneinander aus ohne dich selbst zu sehr ins",
+      "text_description_line_05": "Rampenlicht zu begeben.",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "In diesem wilden Land wurden die Märkte wegen des andauernden Konfliktes zwischen den europäischen und den arabischen Fuersten geschlossen. Jetzt ist deine Chance gekommen, sich die Herrschaft unbemerkt unter den Nagel zu reißen! Spiele sie gegeneinander aus ohne dich selbst zu sehr ins Rampenlicht zu begeben. Frueher oder später werden sie sich auch gegen dich wenden, versuche dies moeglichst lange hinauszuzoegern. Wie kannst du mit den beschränkten Ressourcen haushalten? Baue eine ausbalancierte Wirtschaft auf, welche nachhaltig Gueter und Truppen produziert! Viel Glueck mein Lord."
+    },
     "door05bonus": {
       "mission_name": "Bonus-Türchen 5",
       "text_description_line_01": "Ratten haben den Huehnerstall heimgesucht!",

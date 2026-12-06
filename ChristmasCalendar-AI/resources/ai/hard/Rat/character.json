@@ -258,6 +258,9 @@
     "AttackPreparation": "DuringAttack",
     "AICTactics_LordHuntRetarget": false,
     "AICTactics_AllyRelief": false,
-    "AICTactics_AllyGoods": false
+    "AICTactics_AllyGoods": false,
+    "AICTactics_CrossFords": true,
+    "AICTactics_DefenceDistances": true,
+    "AICTactics_LordHuntBreachBuildings": true
   }
 }

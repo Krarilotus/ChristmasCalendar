@@ -246,6 +246,7 @@
     "RunningUnits_Macemen": 1,
     "RunningUnits_Slingers": 1,
     "RunningUnits_Spearmen": 1,
-    "RunningUnits_Slaves": 1
+    "RunningUnits_Slaves": 1,
+    "ImprovedSiegeEngines_DefensiveCrews": false
   }
 }

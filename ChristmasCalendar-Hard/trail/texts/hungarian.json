@@ -75,6 +75,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Szaladin végre halott. Egy pislantás, és az öreg már nem is volt. De mi ez? A vára alatt egy nagy széf, rajta varázslatos névsor. Legbelül tudod: ezt elszúrtad. Szaladin valamilyen erő hatalmában volt... és mire észbe kapsz, egy varázslat kényszerít, hogy folytasd az örökségét. De hogyan? Még a széfet sem tudod kinyitni! Hűséges embereiddel elindulsz Szaladin fiai után: talán ők tudják, hogyan nyílik ez a varázsláda. Néhány nappal később egy völgybe érsz a hegyek mélyén, a fiúk nyomában. A mindenit! Csapda... A Patkány elállja az utad. Ő és a Disznó a hatalmas Farkasnak engedelmeskednek, aki bizonyára hallott Szaladin bukásáról, és a földjeire pályázik. Talán valahogy kicselezheted a Patkánykát, és elfoglalhatod a nyugati elhagyott falut? Harcra!"
     },
+    "door07": {
+      "mission_name": "7. ajtó",
+      "text_description_line_01": "Ezen a vad földön bezárt a piac az arab és az",
+      "text_description_line_02": "európai urak háborúja miatt. Itt a lehetőség:",
+      "text_description_line_03": "harmadik félként játszd ki őket egymás ellen, és",
+      "text_description_line_04": "arasd le a győzelmet!",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Ezen a vad földön bezárt a piac az arab és az európai urak háborúja miatt. Itt a lehetőség: harmadik félként játszd ki őket egymás ellen, és arasd le a győzelmet! Mialatt ellenük szövetkezel, maradj a lehető legkevésbé feltűnő. Előbb-utóbb ellened fordulnak: meddig tudod ezt halogatni? És hogyan birkózol meg az áruhiánnyal? Hozd egyensúlyba a fogyasztást és a termelést, és szerezd meg a trónt. Sok sikert, Uram!"
+    },
     "door05bonus": {
       "mission_name": "Bónusz 5. ajtó",
       "text_description_line_01": "Patkányok lepték el a tyúkólat!",

@@ -24,7 +24,7 @@
   "aic": {
     "AttackTargetPolicy": "Inherit",
     "AttackTargetCommitment": "Default",
-    "AttackPreparation": "Native",
+    "AttackPreparation": "DuringAttack",
     "SafeSiegePlacement": true,
     "RaidTargetPolicy": "Native",
     "RaidGroupCount": 1,
@@ -199,6 +199,9 @@
     "AttUnitMain4": "Maceman",
     "AttMaxDefault": 200,
     "AttMainGroupsCount": 3,
-    "TargetChoice": "Balanced"
+    "TargetChoice": "Balanced",
+    "AICTactics_CrossFords": true,
+    "AICTactics_DefenceDistances": true,
+    "AICTactics_LordHuntBreachBuildings": true
   }
 }

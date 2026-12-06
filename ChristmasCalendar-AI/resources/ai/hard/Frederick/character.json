@@ -259,6 +259,7 @@
     "AICTactics_LordHuntSiege": "HidingCastle",
     "AICTactics_LordHuntShare": 10,
     "AICTactics_LordHuntSplitShare": 30,
+    "AICTactics_LordHuntBreachBuildings": true,
     "AICTactics_AllyRelief": false,
     "AICTactics_AllyGoods": true,
     "AICTactics_AllyGoldKeep": 2000,
@@ -280,6 +281,8 @@
     "AIOxTethers_MinimumOxTethersPerQuarry": 2,
     "AIOxTethers_MaximumOxTethersPerQuarry": 4,
     "AIOxTethers_ThresholdStoneLoad": 10,
-    "RunningUnits_Slaves": 1
+    "RunningUnits_Slaves": 1,
+    "AICTactics_CrossFords": true,
+    "AICTactics_DefenceDistances": true
   }
 }

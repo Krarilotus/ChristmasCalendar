@@ -252,6 +252,7 @@
     "RunningUnits_Slaves": 1,
     "AICTactics_LordHuntRetarget": false,
     "AICTactics_AllyRelief": false,
-    "AICTactics_AllyGoods": false
+    "AICTactics_AllyGoods": false,
+    "ImprovedSiegeEngines_DefensiveCrews": false
   }
 }

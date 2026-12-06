@@ -186,6 +186,17 @@
       "click_half": 42,
       "requires": [
         "door05"
+      ]
+    },
+    "door07": {
+      "file": "missions/door07.json",
+      "position": {
+        "x": 18,
+        "y": 280
+      },
+      "click_half": 30,
+      "requires": [
+        "door06"
       ],
       "end": false
     },

@@ -75,6 +75,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Saladin est enfin mort. Un battement de cils, et le vieux n'était plus. Mais qu'est-ce donc ? Sous son donjon, un grand coffre gravé d'une liste magique de noms. Au fond de vous, vous le savez : vous avez fait une bêtise. Saladin était sous l'emprise d'une force... et déjà un sort vous pousse à poursuivre son héritage. Mais comment ? Vous ne savez même pas ouvrir le coffre ! Avec vos fidèles, vous partez chercher les fils de Saladin : eux sauront peut-être ouvrir cette boîte magique. Quelques jours plus tard, vous atteignez une vallée au cœur des montagnes, les fils juste derrière. Mince ! Un piège... Le Rat vous barre la route. Lui et le Porc obéissent au puissant Loup, qui a dû apprendre la chute de Saladin et veut ses terres. Peut-être pourrez-vous contourner le Raton et prendre le village abandonné à l'ouest ? Aux armes !"
     },
+    "door07": {
+      "mission_name": "Porte 7",
+      "text_description_line_01": "Sur cette terre sauvage, le marché a fermé à cause",
+      "text_description_line_02": "de la guerre entre seigneurs arabes et européens.",
+      "text_description_line_03": "C'est votre chance : en tiers, montez-les les uns",
+      "text_description_line_04": "contre les autres et raflez la victoire.",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Sur cette terre sauvage, le marché a fermé à cause de la guerre entre seigneurs arabes et européens. C'est votre chance : en tiers, montez-les les uns contre les autres et raflez la victoire. Pour comploter, faites-vous aussi discret que possible. Tôt ou tard, ils se retourneront contre vous : arriverez-vous à retarder ce moment ? Et comment ferez-vous face à la pénurie ? Équilibrez consommation et production, et emparez-vous du trône. Bonne chance, Sire !"
+    },
     "door05bonus": {
       "mission_name": "Porte bonus 5",
       "text_description_line_01": "Les rats ont envahi le poulailler !",

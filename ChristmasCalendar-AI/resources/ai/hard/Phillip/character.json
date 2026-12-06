@@ -191,6 +191,10 @@
     "AttUnitMain4": "None",
     "AttMaxDefault": 200,
     "AttMainGroupsCount": 2,
-    "TargetChoice": "Balanced"
+    "TargetChoice": "Balanced",
+    "AttackPreparation": "DuringAttack",
+    "AICTactics_CrossFords": true,
+    "AICTactics_DefenceDistances": true,
+    "AICTactics_LordHuntBreachBuildings": true
   }
 }

@@ -207,3 +207,43 @@ door06_hint16: |
   Der Wolf greift das erste Mal an, wenn er um die 600 Truppen rekrutiert hat. Du kannst dir also mit der dicken Verteidigung bis zu diesem Zeitpunkt noch etwas Zeit lassen.
 door06_hint17: |
   Stelle sicher, dass du von Anfang an Steuern eintreibst. Mit Bierausschank kannst du für jede angefangenen 30 Bevölkerung +8 Beliebtheit mit je einer Schenke generieren.
+door07_story: |
+  ## Türchen 7
+
+  ![Übersicht der Karte von Türchen 7](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door07/Door07_preview.jpg)
+
+  Gestern gab es eine lange und gut durchdachte Mission. Heute wird es deutlich experimenteller... Oh Nein! Dein Market ist weg...\
+  Das wird sicher zum Problem!
+
+  Wegen des andauernden Krieges musste **der Markt leider geschlossen werden!** Ich habe für dich bereits die Umgebung erkundet und es wird schnell klar: Du bist umzingelt! Die Europäer sind im Konflikt mit der Arabern gefangen. [**Friedrich**](#color:#0000ff) und [**Sheriff**](#color:#800080) in der linken oberen Ecke scheinen stark in Infrastruktur zu investieren. Sobald sie einmal aufgebaut sind werden sie zu Monstern!\
+  Ihr Verbündeter [**Richard**](#color:#6d4100) hat sich rechts unten in der Ecke verkrochen. [**Emir**](#color:#1c5539) und [**Kalif**](#color:#614706) in der oberen rechten Ecke kämpfen darum ihre Burgen zu vervollständigen. Ihr Verbündeter **Nizar** verzweifelt unten links irgendwie seine Wirtschaft zum Laufen zu bringen.\
+  Denk positiv! Du hast eine Menge an Startressourcen zur Verfügung und befindest dich immerhin auf dem Plateau im strategischen Vorteil.
+
+  Viel Glück und viel Spaß :D
+
+  Ah warte, du erwartest ein paar Hinweise, nicht wahr?\
+  Hmmmmm, Da sind sie. Es steht dir natürlich frei diese zu ignorieren, wenn du dich bereits mit Spielen ohne Markt auskennst.
+
+  [Hinweis 1](#hint:door07_hint1) [Hinweis 2](#hint:door07_hint2) [Hinweis 3](#hint:door07_hint3) [Hinweis 4](#hint:door07_hint4) [Hinweis 5](#hint:door07_hint5) [Hinweis 6](#hint:door07_hint6) [Hinweis 7](#hint:door07_hint7) [Hinweis 8](#hint:door07_hint8) [Hinweis 9](#hint:door07_hint9) [Hinweis 10](#hint:door07_hint10)
+
+  von Krarilotus
+door07_hint1: |
+  Richard und Nizar haben sich voll auf dich fokussiert, sie werden immer den ihnen am nächsten situierten Gegner angreifen. Es wäre gut, wenigstens einen von ihnen möglichst bald loszuwerden.
+door07_hint2: |
+  Friedrich und Emir werden immer den mit dem meisten Gold angreifen. Gold auszugeben ist einfach, Gold zu erwirtschaften ohne Markt hingegen nur durch Steuern möglich.
+door07_hint3: |
+  Sheriff und Kalif greifen immer den Schwächsten an. Pass auf, dass es nicht du bist, an dessen Leid sie sich laben.
+door07_hint4: |
+  Mangen vom Kopf des Berges aus geben dir einen großen Vorteil wenn es um lange dreckige Kämpfe geht.
+door07_hint5: |
+  Nizars Burg ist durchzogen von Pech. Seine Burg brennt sogar noch besser als der Weihnachtsbaum bei Oma im Wohnzimmer.
+door07_hint6: |
+  Du könntest zwar sowohl Richard als auch Nizar schnell über den Jordan schicken, allerdings können sie auch als Opfer für Kalif und Nizar herhalten!
+door07_hint7: |
+  Versuche dir einen gesunden Baumbestand am Leben zu erhalten, sonst wird dir irgendwann das Holz ausgehen!
+door07_hint8: |
+  Solange von beiden Teams jemand am leben ist, werden sie sich weiterhin gegenseitig an die Gurgel gehen und dir mehr Zeit dich selbst auszubreiten geben.
+door07_hint9: |
+  Stelle sicher, dass du deine Gebäude nicht in die Mangen oder Tribock Reichweite stellst, da du es dir nicht leisten kannst das Holz für dessen Aufbau zu verlieren. Selbiges gilt natürlich für deine Kathedrale, die du früher oder später bauen solltest.
+door07_hint10: |
+  Ein größeres Lager macht das Leben deutlich einfacher in dieser Mission. Versuche die Ressourcen die deine Wirtschaft braucht anzusammeln, damit du eventuelle Engpässe während einer Belagerung gut überstehst. Dazu zählen unter anderem Weizen, Hopfen und Holz.

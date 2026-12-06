@@ -75,6 +75,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Finalmente Saladino è morto. Un battito di ciglia e il vecchio non c'era più. Ma che cos'è questo? Sotto il suo mastio, un grande forziere con incisa una lista magica di nomi. In fondo lo sai: hai combinato un guaio. Saladino era sotto il controllo di qualche forza... e prima che tu te ne accorga, un incantesimo ti costringe a portarne avanti l'eredità. Ma come? Non sai nemmeno aprire il forziere! Con i tuoi fedeli parti alla ricerca dei figli di Saladino: forse loro sanno aprire questa scatola magica. Qualche giorno dopo raggiungi una valle tra i monti, con i figli poco più avanti. Accidenti! Una trappola... Il Ratto ti sbarra la strada. Lui e il Maiale obbediscono al potente Lupo, che avrà saputo della caduta di Saladino e vuole le sue terre. Riuscirai a superare il Rattino e prendere il villaggio abbandonato a ovest? Alle armi!"
     },
+    "door07": {
+      "mission_name": "Porta 7",
+      "text_description_line_01": "In questa terra selvaggia il mercato è chiuso per",
+      "text_description_line_02": "la guerra tra signori arabi ed europei. È la tua",
+      "text_description_line_03": "occasione: da terzo incomodo, mettili gli uni",
+      "text_description_line_04": "contro gli altri e prenditi la vittoria.",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "In questa terra selvaggia il mercato è chiuso per la guerra tra signori arabi ed europei. È la tua occasione: da terzo incomodo, mettili gli uni contro gli altri e prenditi la vittoria. Per tramare contro di loro, fatti notare il meno possibile. Prima o poi si rivolteranno contro di te: riuscirai a rimandarlo il più a lungo possibile? E come affronterai la scarsità di merci? Bilancia consumi e produzione e conquista il trono. Buona fortuna, mio signore!"
+    },
     "door05bonus": {
       "mission_name": "Porta bonus 5",
       "text_description_line_01": "I ratti hanno infestato il pollaio!",

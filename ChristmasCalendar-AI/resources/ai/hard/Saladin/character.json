@@ -232,7 +232,7 @@
     "AttMainGroupsCount": 4,
     "TargetChoice": "Gold",
     "AttackTargetPolicy": "InheritPerAttack",
-    "AttackPreparation": "Native",
+    "AttackPreparation": "DuringAttack",
     "SafeSiegePlacement": true,
     "RaidTargetPolicy": "RandomNearby",
     "RaidGroupCount": 4,
@@ -262,6 +262,7 @@
     "AICTactics_LordHuntSiege": "HidingCastle",
     "AICTactics_LordHuntShare": 10,
     "AICTactics_LordHuntSplitShare": 0,
+    "AICTactics_LordHuntBreachBuildings": true,
     "AICTactics_AllyRelief": true,
     "AICTactics_AllyGoods": true,
     "AICTactics_AllyGoldKeep": 5000,
@@ -278,6 +279,8 @@
       "WaveReady"
     ],
     "AICTactics_AllyReliefTopUp": false,
-    "AICTactics_AllyReliefPauseMonths": 6
+    "AICTactics_AllyReliefPauseMonths": 6,
+    "AICTactics_CrossFords": true,
+    "AICTactics_DefenceDistances": true
   }
 }

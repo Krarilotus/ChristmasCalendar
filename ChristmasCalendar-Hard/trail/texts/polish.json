@@ -75,6 +75,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Saladyn wreszcie nie żyje. Mrugnięcie oka i starca już nie było. Ale co to? Pod jego twierdzą wielki sejf z wyrytą magiczną listą imion. W głębi duszy wiesz: narobiłeś bigosu. Saladyn był pod wpływem jakiejś siły... i zanim się obejrzysz, zaklęcie zmusza cię do kontynuowania jego dziedzictwa. Ale jak? Nie umiesz nawet otworzyć sejfu! Z wiernymi ludźmi ruszasz na poszukiwanie synów Saladyna, może oni wiedzą, jak otworzyć tę magiczną skrzynię. Kilka dni później docierasz do doliny w sercu gór, a synowie są tuż przed tobą. Kurczę! Pułapka... Szczur zagradza ci drogę. On i Świnia słuchają potężnego Wilka, który pewnie usłyszał o upadku Saladyna i chce jego ziem. Może zdołasz jakoś ominąć Szczurka i zająć opuszczoną wioskę na zachodzie? Do boju!"
     },
+    "door07": {
+      "mission_name": "Drzwi 7",
+      "text_description_line_01": "W tej dzikiej krainie targ zamknięto z powodu",
+      "text_description_line_02": "wojny między panami arabskimi i europejskimi. To",
+      "text_description_line_03": "twoja szansa: jako trzecia strona napuść ich na",
+      "text_description_line_04": "siebie i sięgnij po zwycięstwo.",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "W tej dzikiej krainie targ zamknięto z powodu wojny między panami arabskimi i europejskimi. To twoja szansa: jako trzecia strona napuść ich na siebie i sięgnij po zwycięstwo. Spiskując, rzucaj się w oczy jak najmniej. Prędzej czy później zwrócą się przeciw tobie: zdołasz to jak najdłużej opóźnić? I jak poradzisz sobie z niedoborem towarów? Zrównoważ zużycie i produkcję, i zdobądź tron. Powodzenia, panie!"
+    },
     "door05bonus": {
       "mission_name": "Bonusowe Drzwi 5",
       "text_description_line_01": "Szczury opanowały kurnik!",

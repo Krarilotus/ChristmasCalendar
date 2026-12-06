@@ -1,7 +1,7 @@
 name: ChristmasCalendar-AI
 display-name: "A Crusader's Christmas: AI"
 author: Krarilotus
-version: 1.0.15
+version: 1.0.16
 type: plugin
 game: [SHCE==1.41]
 tags: [ai, aic]

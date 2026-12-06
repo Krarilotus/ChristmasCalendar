@@ -176,7 +176,7 @@
     "RaidUnit5": "Knight",
     "RaidUnit6": "Knight",
     "RaidUnit7": "Knight",
-    "RaidUnit8": "Slave",
+    "RaidUnit8": "None",
     "HarassingSiegeEngine1": "Catapult",
     "HarassingSiegeEngine2": "Catapult",
     "HarassingSiegeEngine3": "FireBallista",
@@ -283,6 +283,7 @@
     "AICTactics_LordHuntSiege": "HidingCastle",
     "AICTactics_LordHuntShare": 0,
     "AICTactics_LordHuntSplitShare": 5,
+    "AICTactics_LordHuntBreachBuildings": true,
     "AICTactics_PatrolMode": "Routes",
     "AICTactics_PatrolRadius": 25,
     "AICTactics_PatrolExtraGroups": 3,
@@ -301,6 +302,9 @@
       "AllyCalm"
     ],
     "AICTactics_AllyReliefTopUp": false,
-    "AICTactics_AllyReliefPauseMonths": 6
+    "AICTactics_AllyReliefPauseMonths": 6,
+    "AttackPreparation": "DuringAttack",
+    "AICTactics_CrossFords": true,
+    "AICTactics_DefenceDistances": true
   }
 }

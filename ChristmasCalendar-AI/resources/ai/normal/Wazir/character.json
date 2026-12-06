@@ -185,6 +185,7 @@
     "AttUnitPatrolMax": 380,
     "AttUnitPatrolGroupsCount": 1,
     "AICTactics_PatrolRadius": 18,
+    "ImprovedSiegeEngines_DefensiveCrews": false,
     "AttUnitBackup": "None",
     "AttUnitBackupMax": 0,
     "AttUnitBackupGroupsCount": 0,

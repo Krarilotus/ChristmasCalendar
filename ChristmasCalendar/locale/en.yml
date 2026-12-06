@@ -208,3 +208,43 @@ door06_hint16: |
   When Wolf has 600 troops, he is attacking soon for the first time! You should better be ready!
 door06_hint17: |
   Don’t forget to tax your population from the start. With one Inn per 30 population you will have the maximum popularity bonus of +8 from ale.
+door07_story: |
+  ## Door 7
+
+  ![Overview of the map of door 7](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door07/Door07_preview.jpg)
+
+  Yesterday you solved a deep and thought-through mission. Today you will have a lot of fun experimenting around. Oh no! Your market is gone.\
+  That will be a problem...
+
+  Because of the ongoing war, **the market had to be shut down**. I have scouted the perimeter and can now clearly tell: you are surrounded! The European lords are in a war with the Arabian lords. The [**Frederick**](#color:#0000ff) and the purple [**Sheriff**](#color:#800080) in the top left corner look like they will heavily invest into infrastructure. Once they are set up, they'll become monstrous.\
+  Their ally [**Richard**](#color:#6d4100) is split off to the bottom right. [**Emir**](#color:#1c5539) and [**Caliph**](#color:#614706) in the top right corner are close to completing their castles. Their ally **Nizar** is also split off, trying to survive desperately in the left bottom.\
+  Think positive: You got a lot of starting resources at your disposal and you are situated well on the high ground there.
+
+  Have fun and good luck :D
+
+  Ah wait, you expected me to post tips, didn’t you?\
+  Hmmmmm, here you go. Feel free to ignore them if you are familiar with no-market-games:
+
+  [Hint 1](#hint:door07_hint1) [Hint 2](#hint:door07_hint2) [Hint 3](#hint:door07_hint3) [Hint 4](#hint:door07_hint4) [Hint 5](#hint:door07_hint5) [Hint 6](#hint:door07_hint6) [Hint 7](#hint:door07_hint7) [Hint 8](#hint:door07_hint8) [Hint 9](#hint:door07_hint9) [Hint 10](#hint:door07_hint10)
+
+  by Krarilotus
+door07_hint1: |
+  Richard and Nizar will hunt you down, they always attack their closest enemy. Get rid of at least one of them as soon as possible.
+door07_hint2: |
+  Frederick and Emir always go for the one with the most gold. Spending gold is easy, gaining gold not so much.
+door07_hint3: |
+  Sheriff and Caliph always go for their weakest enemy. So don't fall to the lowest on the leaderboard!
+door07_hint4: |
+  Mangonels from up hill will give you big advantage against close by opponents. Use them wisely!
+door07_hint5: |
+  Nizar’s castle burns very well, so setting up some fire ballistae will work wonders.
+door07_hint6: |
+  You could kill Richard or Nizar fast, but you should have enough on your little hill on the bottom already. Keeping them alive might give you other benefits as well, as enemies would target them instead of you!
+door07_hint7: |
+  Try to manage to keep one batch of trees alive to not run out of wood that you can't buy! You can also delete Killing pits that you don't need to get some fast wood!
+door07_hint8: |
+  If both teams have members alive, they will most likely harass each other, leaving you free to recruit and expand.
+door07_hint9: |
+  Make sure buildings you set up are kept safe. Don't waste them by putting them into enemy mangonel range and trebuchet fire. Their wood is worth more than the gold you get through tax! Exception is ofc. the Cathedral, but that is worth even more!
+door07_hint10: |
+  A bigger storage makes handling resources way easier. try to stockpile those goods that you can't buy but continuously need. You won't get any more pitch and you always need wheat/hops and wood!

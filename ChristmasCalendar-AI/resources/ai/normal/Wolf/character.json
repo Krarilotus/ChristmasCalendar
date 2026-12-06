@@ -219,6 +219,7 @@
     "AttUnitPatrolMax": 200,
     "AttUnitPatrolGroupsCount": 1,
     "AICTactics_PatrolRadius": 18,
+    "ImprovedSiegeEngines_DefensiveCrews": false,
     "AttUnitBackup": "Crossbowman",
     "AttUnitBackupMax": 0,
     "AttUnitBackupGroupsCount": 0,

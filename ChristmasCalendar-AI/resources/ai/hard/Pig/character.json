@@ -265,6 +265,7 @@
     "AICTactics_LordHuntSiege": "HidingCastle",
     "AICTactics_LordHuntShare": 80,
     "AICTactics_LordHuntSplitShare": 50,
+    "AICTactics_LordHuntBreachBuildings": true,
     "AICTactics_AllyRelief": true,
     "AICTactics_AllyGoods": true,
     "AICTactics_AllyGoldKeep": 5000,
@@ -282,6 +283,8 @@
       "AllyCalm"
     ],
     "AICTactics_AllyReliefTopUp": false,
-    "AICTactics_AllyReliefPauseMonths": 6
+    "AICTactics_AllyReliefPauseMonths": 6,
+    "AICTactics_CrossFords": true,
+    "AICTactics_DefenceDistances": true
   }
 }

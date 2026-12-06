@@ -75,6 +75,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Sonunda Selahaddin öldü. Göz açıp kapayıncaya kadar ihtiyar gitmişti. Ama bu da ne? Kalesinin altında, üzerine sihirli bir isim listesi kazınmış büyük bir kasa. İçten içe biliyorsun: işi berbat ettin. Selahaddin bir gücün etkisi altındaydı... ve sen daha ne olduğunu anlamadan bir büyü seni onun mirasını sürdürmeye zorluyor. Ama nasıl? Kasayı açmayı bile bilmiyorsun! Sadık adamlarınla Selahaddin'in oğullarını aramaya çıkıyorsun; belki bu dev sihirli kutuyu açmayı onlar bilir. Birkaç gün sonra dağların derinliklerinde bir vadiye varıyorsun, oğullar hemen ileride. Hay aksi! Tuzak... Fare yolunu kesiyor. O ve Domuz, Selahaddin'in düşüşünü duyup topraklarını isteyen kudretli Kurt'un emrinde. Belki Faremiz'i bir şekilde atlatıp batıdaki terk edilmiş köyü alabilirsin? Savaş vakti!"
     },
+    "door07": {
+      "mission_name": "Kapı 7",
+      "text_description_line_01": "Bu vahşi diyarda, Arap ve Avrupalı lordlar",
+      "text_description_line_02": "arasındaki savaş yüzünden pazar kapandı. Fırsat bu",
+      "text_description_line_03": "fırsat: üçüncü taraf olarak onları birbirine düşür",
+      "text_description_line_04": "ve zaferi kap.",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Bu vahşi diyarda, Arap ve Avrupalı lordlar arasındaki savaş yüzünden pazar kapandı. Fırsat bu fırsat: üçüncü taraf olarak onları birbirine düşür ve zaferi kap. Onlara karşı entrika çevirirken mümkün olduğunca göze batma. Er ya da geç sana döneceklerdir; bunu ne kadar geciktirebilirsin? Peki mal kıtlığıyla nasıl başa çıkacaksın? Tüketimi üretimle dengele ve tahtı ele geçir. Bol şans, Lordum!"
+    },
     "door05bonus": {
       "mission_name": "Bonus Kapı 5",
       "text_description_line_01": "Fareler tavuk kümesini bastı!",
