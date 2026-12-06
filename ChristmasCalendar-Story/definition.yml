@@ -1,13 +1,13 @@
 name: ChristmasCalendar-Story
 display-name: "A Crusader's Christmas: Story"
 author: Krarilotus
-version: 1.6.1
+version: 1.6.2
 type: plugin
 game: [SHCE==1.41]
 dependencies:
   ChristmasCalendar: ^2.0.0
-  ChristmasCalendar-Settings: ^1.0.13
-  ChristmasCalendar-AI: ^1.0.14
+  ChristmasCalendar-Settings: ^1.0.14
+  ChristmasCalendar-AI: ^1.0.15
   ChristmasCalendar-Balance: ^1.0.0
   ChristmasCalendar-Maps: ^1.0.0
   custom-skirmish-trails: ^1.5.5

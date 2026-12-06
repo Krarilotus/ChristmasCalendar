@@ -1,7 +1,7 @@
 name: ChristmasCalendar-Settings
 display-name: "A Crusader's Christmas: Settings"
 author: Krarilotus, Monsterfish
-version: 1.0.13
+version: 1.0.14
 type: plugin
 game: [SHCE==1.41]
 tags: [scenarios]
@@ -17,17 +17,17 @@ dependencies:
   ConqueringChristmas: =1.0.3
   full-minimap: ^1.0.0
   smarter-walls: =1.0.26
-  improved-siegeengines: =1.0.38
+  improved-siegeengines: =1.0.39
   interface-visual-fixes: =0.2.3
   ai-ox-tethers: =1.0.4
   aiv-troops-behaviour: =0.3.3
   attack-move: =1.0.4
-  improved-tunnelers: =1.7.16
+  improved-tunnelers: =1.7.17
   outpost-control: =1.0.23
   smarter-buildings: =1.0.15
   smarter-gatehouses: =1.0.12
   smarter-pathing: =1.0.7
-  smarter-recruits: =1.0.14
+  smarter-recruits: =1.0.15
   custom-projectiles: =1.8.22
   automarket: =1.1.1
   ally-deliveries: =1.0.1

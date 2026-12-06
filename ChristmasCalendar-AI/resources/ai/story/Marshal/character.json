@@ -196,6 +196,7 @@
     "AttMainGroupsCount": 2,
     "TargetChoice": "Balanced",
     "AICTactics_CrossFords": false,
-    "AICTactics_DefenceDistances": false
+    "AICTactics_DefenceDistances": false,
+    "ImprovedSiegeEngines_AILogic": false
   }
 }

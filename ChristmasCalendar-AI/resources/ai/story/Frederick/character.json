@@ -236,6 +236,7 @@
     "SafeSiegePlacement": true,
     "AttackActivation": "Immediate",
     "AICTactics_CrossFords": false,
-    "AICTactics_DefenceDistances": false
+    "AICTactics_DefenceDistances": false,
+    "ImprovedSiegeEngines_AILogic": false
   }
 }

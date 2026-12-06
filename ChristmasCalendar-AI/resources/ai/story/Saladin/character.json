@@ -240,6 +240,7 @@
     "RaidRiskTolerance": "Medium",
     "RaidFocus": "Any",
     "AICTactics_CrossFords": false,
-    "AICTactics_DefenceDistances": false
+    "AICTactics_DefenceDistances": false,
+    "ImprovedSiegeEngines_AILogic": false
   }
 }

@@ -239,6 +239,7 @@
     "RaidFocus": "Any",
     "RaidEnemyScope": "PrimeTarget",
     "AICTactics_CrossFords": false,
-    "AICTactics_DefenceDistances": false
+    "AICTactics_DefenceDistances": false,
+    "ImprovedSiegeEngines_AILogic": false
   }
 }

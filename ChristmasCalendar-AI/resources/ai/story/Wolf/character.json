@@ -242,6 +242,7 @@
     "BuildingRepairInterval": 20,
     "BuildingRepairMinimumGold": 3000,
     "AICTactics_CrossFords": false,
-    "AICTactics_DefenceDistances": false
+    "AICTactics_DefenceDistances": false,
+    "ImprovedSiegeEngines_AILogic": false
   }
 }
