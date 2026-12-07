@@ -248,3 +248,28 @@ door07_hint9: |
   Asegúrate de que los edificios que levantes estén a salvo. No los desperdicies al alcance de mangoneles y trabuquetes enemigos: ¡su madera vale más que el oro que sacas de los impuestos! La excepción es, claro, la catedral, ¡pero esa vale todavía más!
 door07_hint10: |
   Un almacén más grande facilita muchísimo gestionar los recursos. Procura acumular los bienes que no puedes comprar pero necesitas sin parar: no conseguirás más brea, ¡y siempre necesitarás trigo, lúpulo y madera!
+door08_story: |
+  ## Puerta 8
+
+  ![Vista general del mapa de la puerta 8](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door08/Door08_preview.jpg)
+
+  Otro chirrido estridente resuena al abrir la puerta. Esta vez tienes un aliado. Pero como ves en la vista previa, estáis muy lejos el uno del otro. Entre vosotros hay 6 enemigos aliados. El [**Sultán**](#color:#614706) y el **Sheriff** acechan justo frente a tu castillo. Al otro lado del río, [**Nizar**](#color:#0000ff) y [**Ricardo**](#color:#6d4100) cosen a disparos a tu aliado [**Felipe**](#color:#1c5539). En lo alto de las montañas, a izquierda y derecha, están el [**Abad**](#color:#005555) y la [**Serpiente**](#color:#800080). ¿Podrás salvar a tu aliado de una derrota segura?\
+  Intenta sobrevivir y cumplir el objetivo para salir juntos con vida de estas tierras.\
+  También tengo algunas pistas:
+
+  [Pista 1](#hint:door08_hint1) [Pista 2](#hint:door08_hint2) [Pista 3](#hint:door08_hint3) [Pista 4](#hint:door08_hint4) [Pista 5](#hint:door08_hint5) [Pista 6](#hint:door08_hint6)
+
+  Diviértete y buena suerte.\
+  por Krarilotus
+door08_hint1: |
+  Suena tonto, pero básicamente sobrevive. Los enemigos acabarán perdiendo fuerza cuando agoten su oro inicial.
+door08_hint2: |
+  Si quieres mantener un punto valioso, simplemente fortifícalo con una torre.
+door08_hint3: |
+  Felipe aguantará muchos ataques al principio, pero en cuanto ataque el Abad, caerá. ¡Tienes la oportunidad de quedarte por debajo de él en la clasificación y enviarle bienes para que el Abad te ataque a ti en vez de a él!
+door08_hint4: |
+  Completar tu castillo con foso o muralla te mantendrá a salvo, pero también impedirá que tus trabajadores salgan al exterior cuando tus puertas estén bajo asedio.
+door08_hint5: |
+  No dividas tus tropas en ambos frentes y céntrate en un enemigo a la vez.
+door08_hint6: |
+  Puede parecer hacer trampa, pero puedes acabar fácilmente con el Sultán y el Sheriff disparando sin más a sus fortalezas y desangrándolos uno tras otro a base de torres adelantadas.

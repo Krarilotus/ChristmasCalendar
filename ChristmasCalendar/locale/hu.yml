@@ -248,3 +248,28 @@ door07_hint9: |
   Ügyelj rá, hogy az épületeid biztonságban legyenek. Ne pazarold el őket ellenséges kővetőgépek és hajítógépek lőtávjában: a fájuk többet ér, mint az adóból befolyó arany! Kivétel persze a katedrális, de az még annál is többet ér!
 door07_hint10: |
   Egy nagyobb raktár sokkal egyszerűbbé teszi a nyersanyagok kezelését. Próbáld felhalmozni azokat az árukat, amelyeket nem vehetsz meg, mégis állandóan kellenek: olajat már nem szerzel többet, búzára, komlóra és fára pedig mindig szükséged lesz!
+door08_story: |
+  ## 8. ajtó
+
+  ![A(z) 8. ajtó térképének áttekintése](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door08/Door08_preview.jpg)
+
+  Újabb fülsértő csikorgás hallatszik az ajtó kinyitásakor. Ezúttal van egy szövetségesed. De ahogy az előnézeten láthatod, messze vagytok egymástól. Köztetek 6 szövetséges ellenség tanyázik. [**Szultán**](#color:#614706) és **Seriff** közvetlenül a várad előtt leselkednek. A folyó túlpartján [**Nizar**](#color:#0000ff) és [**Richárd**](#color:#6d4100) lövik folyamatosan szövetségesedet, [**Fülöpöt**](#color:#1c5539). A hegyek tetején balra és jobbra az [**Apát**](#color:#005555) és a [**Kígyó**](#color:#800080) ülnek. Meg tudod menteni szövetségesedet a biztos vereségtől?\
+  Próbálj életben maradni és teljesíteni a célt, hogy együtt, élve hagyhassátok el ezt a vidéket.\
+  Íme néhány tipp is:
+
+  [Tipp 1](#hint:door08_hint1) [Tipp 2](#hint:door08_hint2) [Tipp 3](#hint:door08_hint3) [Tipp 4](#hint:door08_hint4) [Tipp 5](#hint:door08_hint5) [Tipp 6](#hint:door08_hint6)
+
+  Jó szórakozást és sok szerencsét.\
+  készítette: Krarilotus
+door08_hint1: |
+  Bár bugyután hangzik, a lényeg, hogy éld túl. Az ellenségek idővel legyengülnek, miután elköltik a kezdő aranyukat.
+door08_hint2: |
+  Ha meg akarsz tartani egy értékes pontot, egyszerűen erősítsd meg egy toronnyal.
+door08_hint3: |
+  Fülöp eleinte sok támadást kibír, de amint az Apát megindul ellene, el fog bukni. Lehetőséged van a ranglistán mögötte maradni és árukat küldeni neki, hogy az Apát inkább téged támadjon őhelyette!
+door08_hint4: |
+  Ha várárokkal vagy fallal bezárod a váradat, biztonságban leszel, de ostrom alatt a munkásaid sem tudnak kimenni a kapukon.
+door08_hint5: |
+  Ne oszd meg a csapataidat mindkét oldalra — egyszerre csak egy ellenségre összpontosíts.
+door08_hint6: |
+  Csalásnak tűnhet, de Szultánnal és Seriffel könnyedén elbánhatsz úgy, hogy előretolt tornyokból egyszerűen a vártornyukat lövöd, és egymás után kivérezteted őket.

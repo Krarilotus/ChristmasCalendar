@@ -87,6 +87,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Bu vahşi diyarda, Arap ve Avrupalı lordlar arasındaki savaş yüzünden pazar kapandı. Fırsat bu fırsat: üçüncü taraf olarak onları birbirine düşür ve zaferi kap. Onlara karşı entrika çevirirken mümkün olduğunca göze batma. Er ya da geç sana döneceklerdir; bunu ne kadar geciktirebilirsin? Peki mal kıtlığıyla nasıl başa çıkacaksın? Tüketimi üretimle dengele ve tahtı ele geçir. Bol şans, Lordum!"
     },
+    "door08": {
+      "mission_name": "Kapı 8",
+      "text_description_line_01": "Phillip'le güçlü atlarınızla bu topraklara",
+      "text_description_line_02": "geldiniz, ama ne kuşatma aletleri ne de paralı",
+      "text_description_line_03": "asker sözleşmesi getirdiniz. Şimdi aranızda XBox",
+      "text_description_line_04": "Gang'in sarhoş ve öfkeli üyelerinden bir çete var.",
+      "text_description_line_05": "Dostuna biraz malla yardım edip bu sarhoş",
+      "text_description_line_06": "boksörlere kendi başına da dayanabilir misin?",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Phillip'le güçlü atlarınızla bu topraklara geldiniz, ama ne kuşatma aletleri ne de paralı asker sözleşmesi getirdiniz. Ne talihsizlik: yolda ayrı düştünüz ve şimdi aranızda XBox Gang'in sarhoş ve öfkeli üyelerinden bir çete var. Dostuna biraz malla yardım edip bu sarhoş boksörlere kendi başına da dayanabilir misin? Bol şans, ihtiyacın olacak!"
+    },
     "door05bonus": {
       "mission_name": "Bonus Kapı 5",
       "text_description_line_01": "Fareler tavuk kümesini bastı!",

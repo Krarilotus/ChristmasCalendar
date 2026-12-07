@@ -87,6 +87,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Ezen a vad földön bezárt a piac az arab és az európai urak háborúja miatt. Itt a lehetőség: harmadik félként játszd ki őket egymás ellen, és arasd le a győzelmet! Mialatt ellenük szövetkezel, maradj a lehető legkevésbé feltűnő. Előbb-utóbb ellened fordulnak: meddig tudod ezt halogatni? És hogyan birkózol meg az áruhiánnyal? Hozd egyensúlyba a fogyasztást és a termelést, és szerezd meg a trónt. Sok sikert, Uram!"
     },
+    "door08": {
+      "mission_name": "8. ajtó",
+      "text_description_line_01": "Fülöppel hatalmas lovaitokon érkeztetek ide, de",
+      "text_description_line_02": "ostromgépek és zsoldosszerződés nélkül. Most egy",
+      "text_description_line_03": "csapat részeg, dühös XBox Gang-tag választ el",
+      "text_description_line_04": "titeket. Tudsz segíteni a cimborádnak némi áruval,",
+      "text_description_line_05": "miközben magad is helytállsz a részeg bokszolókkal",
+      "text_description_line_06": "szemben?",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Fülöppel hatalmas lovaitokon érkeztetek ide, de ostromgépek és zsoldosszerződés nélkül. Pech: útközben elszakadtatok egymástól, és most egy csapat részeg, dühös XBox Gang-tag választ el titeket. Tudsz segíteni a cimborádnak némi áruval, miközben magad is helytállsz a részeg bokszolókkal szemben? Sok szerencsét, szükséged lesz rá!"
+    },
     "door05bonus": {
       "mission_name": "Bónusz 5. ajtó",
       "text_description_line_01": "Patkányok lepték el a tyúkólat!",

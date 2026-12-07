@@ -87,6 +87,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "In questa terra selvaggia il mercato è chiuso per la guerra tra signori arabi ed europei. È la tua occasione: da terzo incomodo, mettili gli uni contro gli altri e prenditi la vittoria. Per tramare contro di loro, fatti notare il meno possibile. Prima o poi si rivolteranno contro di te: riuscirai a rimandarlo il più a lungo possibile? E come affronterai la scarsità di merci? Bilancia consumi e produzione e conquista il trono. Buona fortuna, mio signore!"
     },
+    "door08": {
+      "mission_name": "Porta 8",
+      "text_description_line_01": "Tu e Filippo siete arrivati sui vostri possenti",
+      "text_description_line_02": "cavalli, ma senza macchine d'assedio né contratto",
+      "text_description_line_03": "per i mercenari. Ora vi divide una banda di membri",
+      "text_description_line_04": "ubriachi e furiosi della XBox Gang. Riesci ad",
+      "text_description_line_05": "aiutare il tuo amico con qualche merce e intanto",
+      "text_description_line_06": "tenere testa da solo a quei pugili ubriachi?",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Tu e Filippo siete arrivati sui vostri possenti cavalli, ma senza macchine d'assedio né contratto per i mercenari. Che sfortuna: lungo la strada vi siete separati, e ora vi divide una banda di membri ubriachi e furiosi della XBox Gang. Riesci ad aiutare il tuo amico con qualche merce e intanto tenere testa da solo a quei pugili ubriachi? Buona fortuna, ti servirà!"
+    },
     "door05bonus": {
       "mission_name": "Porta bonus 5",
       "text_description_line_01": "I ratti hanno infestato il pollaio!",

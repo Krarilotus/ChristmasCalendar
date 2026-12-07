@@ -248,3 +248,28 @@ door07_hint9: |
   Make sure buildings you set up are kept safe. Don't waste them by putting them into enemy mangonel range and trebuchet fire. Their wood is worth more than the gold you get through tax! Exception is ofc. the Cathedral, but that is worth even more!
 door07_hint10: |
   A bigger storage makes handling resources way easier. try to stockpile those goods that you can't buy but continuously need. You won't get any more pitch and you always need wheat/hops and wood!
+door08_story: |
+  ## Door 8
+
+  ![Overview of the map of door 8](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door08/Door08_preview.jpg)
+
+  Another screeching noise erupts from opening the door. This time you have an ally. But as you can see on the preview, you are far apart. Between you are 6 allied enemies. [**Sultan**](#color:#614706) and **Sheriff** are lurking right in front of your castle. On the opposite side of the river are [**Nizar**](#color:#0000ff) and [**Richard**](#color:#6d4100) shooting away at your ally [**Phillip**](#color:#1c5539). On the top of the mountains to the left and to the right are the [**Abbot**](#color:#005555) and the [**Snake**](#color:#800080). Can you save your ally from certain defeat?\
+  Try to survive and complete the objective to to leave this land together alive.\
+  Also I have a few hints:
+
+  [Hint 1](#hint:door08_hint1) [Hint 2](#hint:door08_hint2) [Hint 3](#hint:door08_hint3) [Hint 4](#hint:door08_hint4) [Hint 5](#hint:door08_hint5) [Hint 6](#hint:door08_hint6)
+
+  Have fun and good luck.\
+  by Krarilotus
+door08_hint1: |
+  This sounds silly, but basically survive. Enemies will eventually decrease in strength after depleting their initial gold.
+door08_hint2: |
+  If you want to hold a valuable spot, just fortify it with a tower.
+door08_hint3: |
+  Phillip will withstand a lot of attacks from the start, but as soon as Abbot attacks, he will fall. You have the opportunity to stay lower on the leaderboard than him and send him goods, so abbot attacks you instead of him!
+door08_hint4: |
+  Completing your castle with moat or wall will keep you safe but also block your workers from accessing the outside area when your gates are under siege.
+door08_hint5: |
+  Don't split your troops to both sides and focus on one enemy at a time.
+door08_hint6: |
+  It might feel like cheating, but you can easily deal with Sultan and Sheriff by just shooting at their keeps and bleed them out one after the other with forward towering them down.

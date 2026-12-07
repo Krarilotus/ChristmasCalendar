@@ -10,6 +10,30 @@ config-sparse:
                   name: Rat
                   root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Rat/
                   active: true
+            aiv:
+              contents:
+                suggested-value:
+                  name: Rat
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Rat/
+                  active: true
+            binks:
+              contents:
+                suggested-value:
+                  name: Rat
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Rat/
+                  active: true
+            speech:
+              contents:
+                suggested-value:
+                  name: Rat
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Rat/
+                  active: true
+            lines:
+              contents:
+                suggested-value:
+                  name: Rat
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Rat/
+                  active: true
             lord:
               contents:
                 suggested-value:
@@ -30,6 +54,30 @@ config-sparse:
                   active: true
           snake:
             aic:
+              contents:
+                suggested-value:
+                  name: Snake
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Snake/
+                  active: true
+            aiv:
+              contents:
+                suggested-value:
+                  name: Snake
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Snake/
+                  active: true
+            binks:
+              contents:
+                suggested-value:
+                  name: Snake
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Snake/
+                  active: true
+            speech:
+              contents:
+                suggested-value:
+                  name: Snake
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Snake/
+                  active: true
+            lines:
               contents:
                 suggested-value:
                   name: Snake
@@ -60,6 +108,30 @@ config-sparse:
                   name: Pig
                   root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Pig/
                   active: true
+            aiv:
+              contents:
+                suggested-value:
+                  name: Pig
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Pig/
+                  active: true
+            binks:
+              contents:
+                suggested-value:
+                  name: Pig
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Pig/
+                  active: true
+            speech:
+              contents:
+                suggested-value:
+                  name: Pig
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Pig/
+                  active: true
+            lines:
+              contents:
+                suggested-value:
+                  name: Pig
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Pig/
+                  active: true
             lord:
               contents:
                 suggested-value:
@@ -80,6 +152,30 @@ config-sparse:
                   active: true
           wolf:
             aic:
+              contents:
+                suggested-value:
+                  name: Wolf
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Wolf/
+                  active: true
+            aiv:
+              contents:
+                suggested-value:
+                  name: Wolf
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Wolf/
+                  active: true
+            binks:
+              contents:
+                suggested-value:
+                  name: Wolf
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Wolf/
+                  active: true
+            speech:
+              contents:
+                suggested-value:
+                  name: Wolf
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Wolf/
+                  active: true
+            lines:
               contents:
                 suggested-value:
                   name: Wolf
@@ -110,6 +206,30 @@ config-sparse:
                   name: Saladin
                   root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Saladin/
                   active: true
+            aiv:
+              contents:
+                suggested-value:
+                  name: Saladin
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Saladin/
+                  active: true
+            binks:
+              contents:
+                suggested-value:
+                  name: Saladin
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Saladin/
+                  active: true
+            speech:
+              contents:
+                suggested-value:
+                  name: Saladin
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Saladin/
+                  active: true
+            lines:
+              contents:
+                suggested-value:
+                  name: Saladin
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Saladin/
+                  active: true
             lord:
               contents:
                 suggested-value:
@@ -130,6 +250,30 @@ config-sparse:
                   active: true
           caliph:
             aic:
+              contents:
+                suggested-value:
+                  name: Caliph
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Caliph/
+                  active: true
+            aiv:
+              contents:
+                suggested-value:
+                  name: Caliph
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Caliph/
+                  active: true
+            binks:
+              contents:
+                suggested-value:
+                  name: Caliph
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Caliph/
+                  active: true
+            speech:
+              contents:
+                suggested-value:
+                  name: Caliph
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Caliph/
+                  active: true
+            lines:
               contents:
                 suggested-value:
                   name: Caliph
@@ -160,6 +304,30 @@ config-sparse:
                   name: Sultan
                   root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Sultan/
                   active: true
+            aiv:
+              contents:
+                suggested-value:
+                  name: Sultan
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Sultan/
+                  active: true
+            binks:
+              contents:
+                suggested-value:
+                  name: Sultan
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Sultan/
+                  active: true
+            speech:
+              contents:
+                suggested-value:
+                  name: Sultan
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Sultan/
+                  active: true
+            lines:
+              contents:
+                suggested-value:
+                  name: Sultan
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Sultan/
+                  active: true
             lord:
               contents:
                 suggested-value:
@@ -180,6 +348,30 @@ config-sparse:
                   active: true
           richard:
             aic:
+              contents:
+                suggested-value:
+                  name: Richard
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Richard/
+                  active: true
+            aiv:
+              contents:
+                suggested-value:
+                  name: Richard
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Richard/
+                  active: true
+            binks:
+              contents:
+                suggested-value:
+                  name: Richard
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Richard/
+                  active: true
+            speech:
+              contents:
+                suggested-value:
+                  name: Richard
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Richard/
+                  active: true
+            lines:
               contents:
                 suggested-value:
                   name: Richard
@@ -210,6 +402,30 @@ config-sparse:
                   name: Frederick
                   root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Frederick/
                   active: true
+            aiv:
+              contents:
+                suggested-value:
+                  name: Frederick
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Frederick/
+                  active: true
+            binks:
+              contents:
+                suggested-value:
+                  name: Frederick
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Frederick/
+                  active: true
+            speech:
+              contents:
+                suggested-value:
+                  name: Frederick
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Frederick/
+                  active: true
+            lines:
+              contents:
+                suggested-value:
+                  name: Frederick
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Frederick/
+                  active: true
             lord:
               contents:
                 suggested-value:
@@ -230,6 +446,30 @@ config-sparse:
                   active: true
           phillip:
             aic:
+              contents:
+                suggested-value:
+                  name: Phillip
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Phillip/
+                  active: true
+            aiv:
+              contents:
+                suggested-value:
+                  name: Phillip
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Phillip/
+                  active: true
+            binks:
+              contents:
+                suggested-value:
+                  name: Phillip
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Phillip/
+                  active: true
+            speech:
+              contents:
+                suggested-value:
+                  name: Phillip
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Phillip/
+                  active: true
+            lines:
               contents:
                 suggested-value:
                   name: Phillip
@@ -260,6 +500,30 @@ config-sparse:
                   name: Wazir
                   root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Wazir/
                   active: true
+            aiv:
+              contents:
+                suggested-value:
+                  name: Wazir
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Wazir/
+                  active: true
+            binks:
+              contents:
+                suggested-value:
+                  name: Wazir
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Wazir/
+                  active: true
+            speech:
+              contents:
+                suggested-value:
+                  name: Wazir
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Wazir/
+                  active: true
+            lines:
+              contents:
+                suggested-value:
+                  name: Wazir
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Wazir/
+                  active: true
             lord:
               contents:
                 suggested-value:
@@ -280,6 +544,30 @@ config-sparse:
                   active: true
           emir:
             aic:
+              contents:
+                suggested-value:
+                  name: Emir
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Emir/
+                  active: true
+            aiv:
+              contents:
+                suggested-value:
+                  name: Emir
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Emir/
+                  active: true
+            binks:
+              contents:
+                suggested-value:
+                  name: Emir
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Emir/
+                  active: true
+            speech:
+              contents:
+                suggested-value:
+                  name: Emir
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Emir/
+                  active: true
+            lines:
               contents:
                 suggested-value:
                   name: Emir
@@ -310,6 +598,30 @@ config-sparse:
                   name: Nizar
                   root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Nizar/
                   active: true
+            aiv:
+              contents:
+                suggested-value:
+                  name: Nizar
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Nizar/
+                  active: true
+            binks:
+              contents:
+                suggested-value:
+                  name: Nizar
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Nizar/
+                  active: true
+            speech:
+              contents:
+                suggested-value:
+                  name: Nizar
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Nizar/
+                  active: true
+            lines:
+              contents:
+                suggested-value:
+                  name: Nizar
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Nizar/
+                  active: true
             lord:
               contents:
                 suggested-value:
@@ -330,6 +642,30 @@ config-sparse:
                   active: true
           sheriff:
             aic:
+              contents:
+                suggested-value:
+                  name: Sheriff
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Sheriff/
+                  active: true
+            aiv:
+              contents:
+                suggested-value:
+                  name: Sheriff
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Sheriff/
+                  active: true
+            binks:
+              contents:
+                suggested-value:
+                  name: Sheriff
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Sheriff/
+                  active: true
+            speech:
+              contents:
+                suggested-value:
+                  name: Sheriff
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Sheriff/
+                  active: true
+            lines:
               contents:
                 suggested-value:
                   name: Sheriff
@@ -360,6 +696,30 @@ config-sparse:
                   name: Marshal
                   root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Marshal/
                   active: true
+            aiv:
+              contents:
+                suggested-value:
+                  name: Marshal
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Marshal/
+                  active: true
+            binks:
+              contents:
+                suggested-value:
+                  name: Marshal
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Marshal/
+                  active: true
+            speech:
+              contents:
+                suggested-value:
+                  name: Marshal
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Marshal/
+                  active: true
+            lines:
+              contents:
+                suggested-value:
+                  name: Marshal
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Marshal/
+                  active: true
             lord:
               contents:
                 suggested-value:
@@ -380,6 +740,30 @@ config-sparse:
                   active: true
           abbot:
             aic:
+              contents:
+                suggested-value:
+                  name: Abbot
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Abbot/
+                  active: true
+            aiv:
+              contents:
+                suggested-value:
+                  name: Abbot
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Abbot/
+                  active: true
+            binks:
+              contents:
+                suggested-value:
+                  name: Abbot
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Abbot/
+                  active: true
+            speech:
+              contents:
+                suggested-value:
+                  name: Abbot
+                  root: ucp/plugins/ChristmasCalendar-AI/resources/ai/normal/Abbot/
+                  active: true
+            lines:
               contents:
                 suggested-value:
                   name: Abbot

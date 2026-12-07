@@ -87,6 +87,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "En esta tierra salvaje han cerrado el mercado por la guerra entre los señores árabes y europeos. Es tu oportunidad: como tercero en discordia, enfréntalos entre sí y hazte con la victoria. Para conspirar contra ellos, pasa lo más desapercibido posible. Tarde o temprano se volverán contra ti: ¿podrás retrasarlo al máximo? ¿Y cómo vas a lidiar con la escasez? Equilibra consumo y producción y conquista el trono. ¡Suerte, mi señor!"
     },
+    "door08": {
+      "mission_name": "Puerta 8",
+      "text_description_line_01": "Felipe y tú llegasteis en vuestros poderosos",
+      "text_description_line_02": "caballos, pero sin máquinas de asedio ni contrato",
+      "text_description_line_03": "de mercenarios. Ahora os separa una banda de",
+      "text_description_line_04": "miembros borrachos y furiosos de la XBox Gang.",
+      "text_description_line_05": "¿Puedes ayudar a tu colega con algunos bienes y a",
+      "text_description_line_06": "la vez aguantar tú solo a esos boxeadores",
+      "text_description_line_07": "borrachos?",
+      "text_description_line_08": "",
+      "scenario_briefing": "Felipe y tú llegasteis en vuestros poderosos caballos, pero sin máquinas de asedio ni contrato de mercenarios. Mala suerte: por el camino os separasteis, y ahora os divide una banda de miembros borrachos y furiosos de la XBox Gang. ¿Puedes ayudar a tu colega con algunos bienes y a la vez aguantar tú solo a esos boxeadores borrachos? ¡Suerte, la vas a necesitar!"
+    },
     "door05bonus": {
       "mission_name": "Puerta bonus 5",
       "text_description_line_01": "¡Las ratas han plagado el gallinero!",

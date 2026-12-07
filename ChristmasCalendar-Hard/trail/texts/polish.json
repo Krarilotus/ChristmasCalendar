@@ -87,6 +87,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "W tej dzikiej krainie targ zamknięto z powodu wojny między panami arabskimi i europejskimi. To twoja szansa: jako trzecia strona napuść ich na siebie i sięgnij po zwycięstwo. Spiskując, rzucaj się w oczy jak najmniej. Prędzej czy później zwrócą się przeciw tobie: zdołasz to jak najdłużej opóźnić? I jak poradzisz sobie z niedoborem towarów? Zrównoważ zużycie i produkcję, i zdobądź tron. Powodzenia, panie!"
     },
+    "door08": {
+      "mission_name": "Drzwi 8",
+      "text_description_line_01": "Ty i Filip przybyliście tu na potężnych koniach,",
+      "text_description_line_02": "ale bez machin oblężniczych i bez kontraktu na",
+      "text_description_line_03": "najemników. Teraz dzieli was banda pijanych i",
+      "text_description_line_04": "wściekłych członków XBox Gang. Pomożesz kumplowi",
+      "text_description_line_05": "kilkoma towarami, a sam odeprzesz tych pijanych",
+      "text_description_line_06": "bokserów?",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Ty i Filip przybyliście tu na potężnych koniach, ale bez machin oblężniczych i bez kontraktu na najemników. Pech chciał, że po drodze się rozdzieliliście, a teraz dzieli was banda pijanych i wściekłych członków XBox Gang. Pomożesz kumplowi kilkoma towarami, a sam odeprzesz tych pijanych bokserów? Powodzenia, przyda się!"
+    },
     "door05bonus": {
       "mission_name": "Bonusowe Drzwi 5",
       "text_description_line_01": "Szczury opanowały kurnik!",

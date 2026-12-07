@@ -247,3 +247,28 @@ door07_hint9: |
   Stelle sicher, dass du deine Gebäude nicht in die Mangen oder Tribock Reichweite stellst, da du es dir nicht leisten kannst das Holz für dessen Aufbau zu verlieren. Selbiges gilt natürlich für deine Kathedrale, die du früher oder später bauen solltest.
 door07_hint10: |
   Ein größeres Lager macht das Leben deutlich einfacher in dieser Mission. Versuche die Ressourcen die deine Wirtschaft braucht anzusammeln, damit du eventuelle Engpässe während einer Belagerung gut überstehst. Dazu zählen unter anderem Weizen, Hopfen und Holz.
+door08_story: |
+  ## Türchen 8
+
+  ![Übersicht der Karte von Türchen 8](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door08/Door08_preview.jpg)
+
+  Diese Tür sondert ein weiteres krächzendes Geräusch ab. Dieses mal hast du einen Verbündeten! Aber wie du bereits sehen kannst, seid ihr weit voneinander entfernt. Zwischen euch haben sich sechs Gegner versammelt. [**Sultan**](#color:#614706) und **Sheriff** schleichen um deine Burg herum. Auf der gegenüberliegenden Seite des Flusses tun es [**Richard**](#color:#6d4100) und [**Nizar**](#color:#0000ff) ihnen gleich und bedrängen deinen Verbündeten [**Philipp**](#color:#1c5539). Auf den Bergen thronen links der [**Abt**](#color:#005555) und rechts die [**Schlange**](#color:#800080). Kannst du deinen Freund retten, bevor es zu spät ist?\
+  Versuche zu überleben, sodass ihr dieses Land gemeinsam verlassen könnt!\
+  Hier die üblichen Hinweise:
+
+  [Hinweis 1](#hint:door08_hint1) [Hinweis 2](#hint:door08_hint2) [Hinweis 3](#hint:door08_hint3) [Hinweis 4](#hint:door08_hint4) [Hinweis 5](#hint:door08_hint5) [Hinweis 6](#hint:door08_hint6)
+
+  Viel Glück und viel Spaß.\
+  von Krarilotus
+door08_hint1: |
+  Hört sich doof an aber: Versuche einfach zu überleben! Den Gegnern geht über Zeit das Gold aus und dann sind sie viel leichter zu besiegen.
+door08_hint2: |
+  Solltest du einen wichtigen Punkt halten wollen, baue doch einfach einen Turm hin und besetz ihn mit vielen Fernkämpfern!
+door08_hint3: |
+  Philipp kann einige Schläge einstecken! Aber sobald der Abt angreift, sieht es schlecht für ihn aus... Versuche ihm Güter zukommen zu lassen und selbst unter ihm auf dem 'Größter Lord' Bildschirm zu sein, sodass der Abt dich fokussiert.
+door08_hint4: |
+  Deine Burg mit Mauern und Wassergraben zu vollenden sperrt die Gegner aus, aber auch deine Arbeiter während Belagerungen ein. Versuche Belagerungen schnell zu lösen!
+door08_hint5: |
+  Teile deine Truppen nicht zu sehr auf, fokussiere dich immer auf einen Gegner zur Zeit!
+door08_hint6: |
+  Es mag sich wie ein Trick anfühlen, aber du kannst die Bergfriede des Sultans und des Sheriffs mit einem vorgelagerten Turm leer schießen sobald du eine kritische Masse an Fernkämpfern dort stationiert kriegst. Das sollte ihnen den Rest geben.

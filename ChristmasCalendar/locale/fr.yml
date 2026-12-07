@@ -248,3 +248,28 @@ door07_hint9: |
   Assure-toi que les bâtiments que tu construis sont bien à l'abri. Ne les gaspille pas à portée des mangonneaux et trébuchets ennemis : leur bois vaut plus que l'or que tu tires des impôts ! Seule exception, bien sûr : la cathédrale, qui vaut encore plus cher !
 door07_hint10: |
   Une plus grande réserve facilite grandement la gestion des ressources. Essaie d'accumuler les denrées que tu ne peux pas acheter mais dont tu as constamment besoin : tu n'auras plus de brai, et il te faut toujours du blé, du houblon et du bois !
+door08_story: |
+  ## Porte 8
+
+  ![Vue d'ensemble de la carte de la porte 8](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door08/Door08_preview.jpg)
+
+  Un nouveau grincement strident retentit à l'ouverture de la porte. Cette fois, tu as un allié. Mais comme tu le vois sur l'aperçu, vous êtes très éloignés l'un de l'autre. Entre vous se tiennent 6 ennemis alliés. Le [**Sultan**](#color:#614706) et le **Shérif** rôdent juste devant ton château. De l'autre côté de la rivière, [**Nizar**](#color:#0000ff) et [**Richard**](#color:#6d4100) canardent ton allié [**Philippe**](#color:#1c5539). Au sommet des montagnes, à gauche et à droite, se trouvent l'[**Abbé**](#color:#005555) et le [**Serpent**](#color:#800080). Sauras-tu sauver ton allié d'une défaite certaine ?\
+  Tâche de survivre et d'accomplir l'objectif pour quitter cette contrée vivants ensemble.\
+  J'ai aussi quelques indices :
+
+  [Indice 1](#hint:door08_hint1) [Indice 2](#hint:door08_hint2) [Indice 3](#hint:door08_hint3) [Indice 4](#hint:door08_hint4) [Indice 5](#hint:door08_hint5) [Indice 6](#hint:door08_hint6)
+
+  Amuse-toi bien et bonne chance.\
+  par Krarilotus
+door08_hint1: |
+  Ça paraît bête dit comme ça, mais contente-toi de survivre. Les ennemis finiront par s'affaiblir une fois leur or de départ épuisé.
+door08_hint2: |
+  Si tu veux tenir une position stratégique, fortifie-la simplement avec une tour.
+door08_hint3: |
+  Philippe tiendra bon face à de nombreux assauts au début, mais dès que l'Abbé attaquera, il tombera. Tu as la possibilité de rester sous lui dans le classement et de lui envoyer des ressources, pour que l'Abbé s'en prenne à toi plutôt qu'à lui !
+door08_hint4: |
+  Fermer ton château avec des douves ou un mur te protégera, mais empêchera aussi tes ouvriers de sortir lorsque tes portes seront assiégées.
+door08_hint5: |
+  Ne divise pas tes troupes des deux côtés et concentre-toi sur un ennemi à la fois.
+door08_hint6: |
+  Ça peut donner l'impression de tricher, mais tu peux facilement venir à bout du Sultan et du Shérif en tirant simplement sur leurs donjons et en les saignant l'un après l'autre à l'aide de tours avancées.

@@ -1,7 +1,7 @@
 name: ChristmasCalendar-Maps
 display-name: "A Crusader's Christmas: Maps"
 author: Krarilotus
-version: 1.7.1
+version: 1.8.0
 type: plugin
 game: [SHCE==1.41]
 tags: [maps, scenarios]

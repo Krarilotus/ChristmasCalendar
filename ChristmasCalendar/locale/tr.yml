@@ -248,3 +248,28 @@ door07_hint9: |
   Kurduğun binaların güvende olduğundan emin ol. Onları düşman mangonel ve trebuşe menziline koyup harcama: odunları vergiden gelen altından daha değerlidir! Tabii istisna katedraldir, ama o bundan da değerlidir!
 door07_hint10: |
   Daha büyük bir depo kaynak yönetimini çok kolaylaştırır. Satın alamadığın ama sürekli gereken malları stoklamaya çalış: bir daha zift bulamayacaksın ve her zaman buğday, şerbetçiotu ve oduna ihtiyacın olacak!
+door08_story: |
+  ## Kapı 8
+
+  ![8. kapının haritasına genel bakış](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door08/Door08_preview.jpg)
+
+  Kapı açılırken bir başka tiz gıcırtı kopuyor. Bu sefer bir müttefikin var. Ama önizlemede gördüğün gibi birbirinizden çok uzaksınız. Aranızda müttefik olmuş 6 düşman var. [**Sultan**](#color:#614706) ve **Şerif** tam kalenin önünde pusuya yatmış. Nehrin karşı yakasında [**Nizar**](#color:#0000ff) ve [**Richard**](#color:#6d4100) müttefikin [**Phillip**](#color:#1c5539)'i yaylım ateşine tutuyor. Soldaki ve sağdaki dağların tepesinde [**Başrahip**](#color:#005555) ve [**Yılan**](#color:#800080) bekliyor. Müttefikini kesin bir yenilgiden kurtarabilir misin?\
+  Hayatta kalmaya ve hedefi tamamlamaya çalış ki bu topraklardan birlikte sağ çıkabilesiniz.\
+  Ayrıca birkaç ipucum da var:
+
+  [İpucu 1](#hint:door08_hint1) [İpucu 2](#hint:door08_hint2) [İpucu 3](#hint:door08_hint3) [İpucu 4](#hint:door08_hint4) [İpucu 5](#hint:door08_hint5) [İpucu 6](#hint:door08_hint6)
+
+  İyi eğlenceler ve bol şans.\
+  Krarilotus tarafından
+door08_hint1: |
+  Kulağa saçma geliyor ama temelde sadece hayatta kal. Düşmanlar başlangıç altınlarını tükettikçe güçten düşeceklerdir.
+door08_hint2: |
+  Değerli bir noktayı tutmak istiyorsan, orayı bir kuleyle tahkim etmen yeterli.
+door08_hint3: |
+  Phillip başlangıçta pek çok saldırıya dayanır ama Başrahip saldırdığı anda düşecektir. Liderlik tablosunda onun altında kalıp ona kaynak göndererek Başrahip'in onun yerine sana saldırmasını sağlayabilirsin!
+door08_hint4: |
+  Kaleni hendek ya da surla kapatmak seni güvende tutar ama kapıların kuşatma altındayken işçilerinin dışarı çıkmasını da engeller.
+door08_hint5: |
+  Birliklerini iki tarafa bölme; her seferinde tek bir düşmana odaklan.
+door08_hint6: |
+  Hile gibi hissettirebilir ama ileri kuleler dikip doğrudan iç kalelerine ateş ederek Sultan ve Şerif'i sırayla kan kaybından kolayca bitirebilirsin.

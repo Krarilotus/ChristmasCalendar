@@ -87,6 +87,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "In diesem wilden Land wurden die Märkte wegen des andauernden Konfliktes zwischen den europäischen und den arabischen Fuersten geschlossen. Jetzt ist deine Chance gekommen, sich die Herrschaft unbemerkt unter den Nagel zu reißen! Spiele sie gegeneinander aus ohne dich selbst zu sehr ins Rampenlicht zu begeben. Frueher oder später werden sie sich auch gegen dich wenden, versuche dies moeglichst lange hinauszuzoegern. Wie kannst du mit den beschränkten Ressourcen haushalten? Baue eine ausbalancierte Wirtschaft auf, welche nachhaltig Gueter und Truppen produziert! Viel Glueck mein Lord."
     },
+    "door08": {
+      "mission_name": "Türchen 8",
+      "text_description_line_01": "Du bist mit Phillip auf euren mächtigen",
+      "text_description_line_02": "Streiteseln in diese Lande geritten, allerdings",
+      "text_description_line_03": "habt ihr weder Belagerungsgeräte noch einen",
+      "text_description_line_04": "Vertrag fuer die Soeldneranheuerung mitgenommen.",
+      "text_description_line_05": "Sehr ungluecklich wurdet ihr durch ein Team der",
+      "text_description_line_06": "XBox Gang voneinander getrennt. Kannst du deinem",
+      "text_description_line_07": "Kumpel mit ein paar Guetern helfen?",
+      "text_description_line_08": "",
+      "scenario_briefing": "Du bist mit Phillip auf euren mächtigen Streiteseln in diese Lande geritten, allerdings habt ihr weder Belagerungsgeräte noch einen Vertrag fuer die Soeldneranheuerung mitgenommen. Sehr ungluecklich wurdet ihr durch ein Team der XBox Gang voneinander getrennt. Kannst du deinem Kumpel mit ein paar Guetern helfen und ihn ueber Wasser halten bis ihr die Truppe dort vermoebelt habt?  Jetzt musst du dich aber erstmal selbst darum kuemmern gegen die Betrunkenen Boxer Land zu gewinnen! Viel Glueck, du brauchst es!"
+    },
     "door05bonus": {
       "mission_name": "Bonus-Türchen 5",
       "text_description_line_01": "Ratten haben den Huehnerstall heimgesucht!",

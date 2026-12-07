@@ -87,6 +87,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "在这片蛮荒之地，阿拉伯领主与欧洲领主之间的战争让市场关了门。这是你的机会：作为第三方，挑动他们互相争斗，把胜利收入囊中。暗中谋划时，尽量别引人注目。他们迟早会调转矛头对付你，你能把这一刻拖多久？物资匮乏又该怎么应对？平衡好消耗与生产，夺取王座吧。祝你好运，大人！"
     },
+    "door08": {
+      "mission_name": "第8扇门",
+      "text_description_line_01": "你和菲利普骑着高头大马来到这里，却既没带攻城器械，",
+      "text_description_line_02": "也没带雇佣兵合同。现在一伙醉醺醺、怒气冲冲的XB",
+      "text_description_line_03": "ox帮成员把你们隔开了。你能一边用些物资接济你的",
+      "text_description_line_04": "伙伴，一边独自顶住这些醉酒的拳手吗？",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "你和菲利普骑着高头大马来到这里，却既没带攻城器械，也没带雇佣兵合同。真倒霉，你们在半路走散了，现在一伙醉醺醺、怒气冲冲的XBox帮成员把你们隔开了。你能一边用些物资接济你的伙伴，一边独自顶住这些醉酒的拳手吗？祝你好运，你会需要的！"
+    },
     "door05bonus": {
       "mission_name": "奖励第5扇门",
       "text_description_line_01": "老鼠把鸡窝给祸害了！在这场“小三鸡”支线任务里，",

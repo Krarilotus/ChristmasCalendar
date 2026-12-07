@@ -87,6 +87,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Sur cette terre sauvage, le marché a fermé à cause de la guerre entre seigneurs arabes et européens. C'est votre chance : en tiers, montez-les les uns contre les autres et raflez la victoire. Pour comploter, faites-vous aussi discret que possible. Tôt ou tard, ils se retourneront contre vous : arriverez-vous à retarder ce moment ? Et comment ferez-vous face à la pénurie ? Équilibrez consommation et production, et emparez-vous du trône. Bonne chance, Sire !"
     },
+    "door08": {
+      "mission_name": "Porte 8",
+      "text_description_line_01": "Philippe et vous êtes venus sur vos puissants",
+      "text_description_line_02": "chevaux, mais sans engins de siège ni contrat de",
+      "text_description_line_03": "mercenaires. Une bande de membres ivres et furieux",
+      "text_description_line_04": "du XBox Gang vous sépare. Pouvez-vous aider votre",
+      "text_description_line_05": "camarade avec quelques marchandises tout en tenant",
+      "text_description_line_06": "tête vous-même à ces boxeurs éméchés ?",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Philippe et vous êtes venus sur vos puissants chevaux, mais sans engins de siège ni contrat de mercenaires. Pas de chance : en route, vous avez été séparés, et une bande de membres ivres et furieux du XBox Gang se dresse désormais entre vous. Pouvez-vous aider votre camarade avec quelques marchandises tout en tenant tête vous-même à ces boxeurs éméchés ? Bonne chance, vous en aurez besoin !"
+    },
     "door05bonus": {
       "mission_name": "Porte bonus 5",
       "text_description_line_01": "Les rats ont envahi le poulailler !",
