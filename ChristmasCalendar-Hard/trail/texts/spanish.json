@@ -99,6 +99,21 @@
       "text_description_line_08": "",
       "scenario_briefing": "Felipe y tú llegasteis en vuestros poderosos caballos, pero sin máquinas de asedio ni contrato de mercenarios. Mala suerte: por el camino os separasteis, y ahora os divide una banda de miembros borrachos y furiosos de la XBox Gang. ¿Puedes ayudar a tu colega con algunos bienes y a la vez aguantar tú solo a esos boxeadores borrachos? ¡Suerte, la vas a necesitar!"
     },
+    "door09": {
+      "mission_name": "Puerta 9",
+      "text_description_line_01": "Hoy te enfrentas a Ricardo junto a tu aliado: la",
+      "text_description_line_02": "Rata. Compartimos sus tecnologías, así que tendrás",
+      "text_description_line_03": "que ganar esta batalla solo con lanceros y",
+      "text_description_line_04": "arqueros.",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Un mal viento sopla sobre esta tierra. Antes de un año los huertos se marchitarán, y volverán a hacerlo; los bandidos recorrerán los caminos, un hongo se extenderá por los bosques y la peste vendrá después, hagamos lo que hagamos. Ricardo tampoco está ocioso: dentro de tres años una hueste de sus cruzados llegará desde el este, y volverá. El fuego ama una ciudad abarrotada, los ladrones aman un granero lleno, y solo una armería bien surtida atraerá a la feria ambulante para alegrar a nuestra gente. Hoy te enfrentas a Ricardo junto a tu aliado: la Rata. ¡Para el carro, joven! Nuestro pacto tecnológico con la Rata nos ata las manos. Compartimos sus tecnologías, así que tendrás que ganar esta batalla solo con lanceros y arqueros. Deja que sea la Rata quien marchite a Ricardo, y serás recompensado.",
+      "events": {
+        "fair-paid-in-bows": "La feria ambulante ha venido a alegrar a nuestra gente, a costa de doce arcos de nuestra armería."
+      }
+    },
     "door05bonus": {
       "mission_name": "Puerta bonus 5",
       "text_description_line_01": "¡Las ratas han plagado el gallinero!",

@@ -99,6 +99,21 @@
       "text_description_line_08": "",
       "scenario_briefing": "Fülöppel hatalmas lovaitokon érkeztetek ide, de ostromgépek és zsoldosszerződés nélkül. Pech: útközben elszakadtatok egymástól, és most egy csapat részeg, dühös XBox Gang-tag választ el titeket. Tudsz segíteni a cimborádnak némi áruval, miközben magad is helytállsz a részeg bokszolókkal szemben? Sok szerencsét, szükséged lesz rá!"
     },
+    "door09": {
+      "mission_name": "9. ajtó",
+      "text_description_line_01": "Ma Richárd ellen harcolsz a szövetségeseddel, a",
+      "text_description_line_02": "Patkánnyal. Közös a technológiánk, így ezt a",
+      "text_description_line_03": "csatát csak lándzsásokkal és íjászokkal nyerheted",
+      "text_description_line_04": "meg.",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "A falusiak arról suttognak, ami eljön. A vándorvásár olyan várost keres, amelynek fegyverraktárában három tucat íj van. Az almáskertek másfél évente megbetegszenek, bármit teszünk, de a falak mögött biztonságban álló fellegvár lakodalmas kedvre deríti a népet. Ha a város növekszik, egy udvari bolond jön, hogy kinevessen minket, és a tűz megtalálja a zsúfolt várost. A tolvajok almával teli magtárra fenik a fogukat, az erdő elrohad, ha a farakás túl nagyra nő, és a halottakkal teli mező pestist szül. Ma Richárd ellen harcolsz a szövetségeseddel, a Patkánnyal. Lassan a testtel, ifjonc! A Patkánnyal kötött technológiai paktum megköti a kezünket. Közös a technológiánk, így ezt a csatát csak lándzsásokkal és íjászokkal nyerheted meg. Hagyd, hogy a Patkány sorvassza el Richárdot, és jutalmad nem marad el.",
+      "events": {
+        "fair-paid-in-bows": "Megérkezett a vándorvásár, hogy felvidítsa népünket, tizenkét íj árán a fegyverraktárunkból."
+      }
+    },
     "door05bonus": {
       "mission_name": "Bónusz 5. ajtó",
       "text_description_line_01": "Patkányok lepték el a tyúkólat!",

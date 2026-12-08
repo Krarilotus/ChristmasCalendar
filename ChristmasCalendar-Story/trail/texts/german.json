@@ -99,6 +99,21 @@
       "text_description_line_08": "",
       "scenario_briefing": "Du bist mit Phillip auf euren mächtigen Streiteseln in diese Lande geritten, allerdings habt ihr weder Belagerungsgeräte noch einen Vertrag fuer die Soeldneranheuerung mitgenommen. Sehr ungluecklich wurdet ihr durch ein Team der XBox Gang voneinander getrennt. Kannst du deinem Kumpel mit ein paar Guetern helfen und ihn ueber Wasser halten bis ihr die Truppe dort vermoebelt habt?  Jetzt musst du dich aber erstmal selbst darum kuemmern gegen die Betrunkenen Boxer Land zu gewinnen! Viel Glueck, du brauchst es!"
     },
+    "door09": {
+      "mission_name": "Türchen 9",
+      "text_description_line_01": "Heute stellst du dich Richard zusammen mit deinem",
+      "text_description_line_02": "Verbuendeten - der Ratte! Du bist außerdem durch",
+      "text_description_line_03": "den Technologiepakt mit der Ratte gebunden. Was so",
+      "text_description_line_04": "viel bedeutet wie, dass du irgendwie Richard mit",
+      "text_description_line_05": "Speerträgern und Bogenschuetzen schlagen musst.",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Aus den Dörfern kommt Kunde: Gaukler ziehen zu uns, sobald unsere Waffenkammer drei Dutzend Bögen birgt, und die Ratte hat versprochen, uns noch vor dem Sommer ihre Bogenschützen und Speerträger zu schicken. Eine wachsende Stadt lockt Freier und Narren an, also rechne mit einer Vermählung und einem Barden, und ein Bergfried sicher hinter Mauern lädt zu weiteren Hochzeiten ein. Bewache den Kornspeicher, wenn sich die Äpfel türmen, hüte dich vor Feuer in der gedrängten Stadt, und ein Feld voller Toter brütet die Pest aus. Heute stellst du dich Richard zusammen mit deinem Verbuendeten - der Ratte! Nicht so schnell junger Hengst! Du bist außerdem durch den Technologiepakt mit der Ratte gebunden. Nur Einheiten und Gebäude die auch die Ratte baut, hast du selbst ebenso zur Verfuegung. Was so viel bedeutet wie, dass du irgendwie Richard mit Speerträgern und Bogenschuetzen schlagen musst. Lass Richard durch die Hand der Ratte dahinwelken, und du wirst belohnt werden.",
+      "events": {
+        "fair-paid-in-bows": "Die Gaukler sind gekommen, um unser Volk zu erfreuen, zum Preis von zwölf Bögen aus unserer Waffenkammer."
+      }
+    },
     "door05bonus": {
       "mission_name": "Bonus-Türchen 5",
       "text_description_line_01": "Ratten haben den Huehnerstall heimgesucht!",

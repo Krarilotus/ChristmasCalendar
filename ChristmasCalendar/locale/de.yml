@@ -272,3 +272,28 @@ door08_hint5: |
   Teile deine Truppen nicht zu sehr auf, fokussiere dich immer auf einen Gegner zur Zeit!
 door08_hint6: |
   Es mag sich wie ein Trick anfühlen, aber du kannst die Bergfriede des Sultans und des Sheriffs mit einem vorgelagerten Turm leer schießen sobald du eine kritische Masse an Fernkämpfern dort stationiert kriegst. Das sollte ihnen den Rest geben.
+door09_story: |
+  ## Türchen 9
+
+  ![Übersicht der Karte von Türchen 9](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door09/Door09_preview.jpg)
+
+  Die Karte hinter dem 9. Türchen des Kalenders ist eine etwas kleinere. Es ist ebenso die erste Karte, die ich je für dieses Projekt erstellt habe. In dieser Karte wirst du wirklich vielen Technologien beraubt. Allen zu denen dein Verbündeter, die Ratte, auch keinen Zugriff hat.
+
+  Zusammen steht ihr gegen einen mächtigen Löwen: Richard auf dem Berg im Nordosten. Seine Vorräte gehen so schnell nicht zur Neige, er hat sehr viele Nahrungsmittel hinter seiner Burg, die er Tagein-Tagaus zu sich nimmt. Das meiste Farmland befindet sich aber in den Ländereien von Duc De Puce. Außerdem konntest du zwei Steinbrüche errichten und hast auch Zugang zu ein paar spärlichen Bäumen entlang der Küste für die Holzvorräte um deine Waffenproduktionen zu befeuern.
+
+  Vielleicht wirst du scheitern, scheitern und wieder scheitern. Deshalb habe ich wie immer ein paar kleine Hinweise zusammengetragen:
+
+  [Hinweis 1](#hint:door09_hint1) [Hinweis 2](#hint:door09_hint2) [Hinweis 3](#hint:door09_hint3) [Hinweis 4](#hint:door09_hint4) [Hinweis 5](#hint:door09_hint5)
+
+  Viel Spaß und Glück! Hoffentlich fällt dir die Karte nicht zu leicht, dafür dass es schon das 9. Türchen ist ^^\
+  von Krarilotus
+door09_hint1: |
+  Solange die Ratte am Leben ist, wird Richard sich auf sie fokussieren. Sie mit Steroiden zu füttern wird aber nichts bringen, sie braucht deine echte Unterstützung!
+door09_hint2: |
+  Einiges deines Vermögens direkt in Waffen zu investieren wird dir helfen den ersten Angriff von Richard abzuwehren!
+door09_hint3: |
+  Du wirst deinen Kornspeicher neben die Farmen stellen wollen, damit du diese besser nutzen kannst. Außerdem kannst du die Jahreszeiten der Farmen alternieren, sodass immer Erntezeit ist.
+door09_hint4: |
+  Steuern mit extra oder doppelten Rationen lohnen sich wirklich!
+door09_hint5: |
+  Den Hügel hinauf anzugreifen gibt dir einen großen Nachteil. Stelle sicher dass du genug Bogenschützen hast um Richards Burg komplett zu umzingeln.

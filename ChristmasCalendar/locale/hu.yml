@@ -273,3 +273,27 @@ door08_hint5: |
   Ne oszd meg a csapataidat mindkét oldalra — egyszerre csak egy ellenségre összpontosíts.
 door08_hint6: |
   Csalásnak tűnhet, de Szultánnal és Seriffel könnyedén elbánhatsz úgy, hogy előretolt tornyokból egyszerűen a vártornyukat lövöd, és egymás után kivérezteted őket.
+door09_story: |
+  ## 9. ajtó
+
+  ![A(z) 9. ajtó térképének áttekintése](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door09/Door09_preview.jpg)
+
+  A kilencedik ajtó mögötti pálya kisebb méretű, és egyben ez volt a legelső pálya, amely a naptárhoz készült. Ez az első küldetés, ahol hatalmas technológiai korlátozásokkal kell megbirkóznod. A társadnak, a Patkánynak pontosan ugyanazok a korlátai vannak, mint neked.\
+  Richárddal állsz szemben, akinek hatalmas vára a jobb felső sarokban magasodik a táj fölé. A vára mögötti temérdek nyersanyag-épületből ítélve szinte végtelen bevétele van. A termőföldek többsége a szövetségesed körül található. Emellett szereztél némi követ jobbra lent, hátul pedig szép erdő áll rendelkezésedre, hogy fával lássa el a fegyvergyártásodat.
+
+  Könnyen bajba kerülhetsz valamikor a játék során. Ha nem bírod legyőzni a pályát, és már mindent megpróbáltál, olvasd el ezeket a tippeket:
+
+  [Tipp 1](#hint:door09_hint1) [Tipp 2](#hint:door09_hint2) [Tipp 3](#hint:door09_hint3) [Tipp 4](#hint:door09_hint4) [Tipp 5](#hint:door09_hint5)
+
+  Jó szórakozást és sok szerencsét! Remélem, nem túl könnyű ahhoz képest, hogy már a 9. pálya!\
+  készítette: Krarilotus
+door09_hint1: |
+  Amíg a Patkány életben van, könnyű dolgod lesz, mert Richárd elsősorban rá összpontosít.
+door09_hint2: |
+  Ha a kezdő erőforrásaid egy részét rögtön fegyverekbe fekteted a Patkány védelmére, az rengeteget segíthet.
+door09_hint3: |
+  Érdemes lehet közelebb tenni a magtáradat a farmokhoz, és néhány farm áthelyezésével kihasználni az évszakos aratásukat.
+door09_hint4: |
+  A dupla vagy extra adag melletti adóztatás jó módszer az aranybevételed rendezésére, ha nem akarod eladni a legyártott fegyvereid felét.
+door09_hint5: |
+  Hegynek felfelé támadni komoly hátránnyal jár. Győződj meg róla, hogy elég íjászod van ennek ellensúlyozására — aztán teljesen körbezárhatod a várát!

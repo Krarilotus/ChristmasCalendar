@@ -99,6 +99,21 @@
       "text_description_line_08": "",
       "scenario_briefing": "Ty i Filip przybyliście tu na potężnych koniach, ale bez machin oblężniczych i bez kontraktu na najemników. Pech chciał, że po drodze się rozdzieliliście, a teraz dzieli was banda pijanych i wściekłych członków XBox Gang. Pomożesz kumplowi kilkoma towarami, a sam odeprzesz tych pijanych bokserów? Powodzenia, przyda się!"
     },
+    "door09": {
+      "mission_name": "Drzwi 9",
+      "text_description_line_01": "Dziś stajesz przeciw Ryszardowi razem ze swoim",
+      "text_description_line_02": "sojusznikiem, Szczurem. Dzielimy z nim",
+      "text_description_line_03": "technologie, więc musisz wygrać tę bitwę samymi",
+      "text_description_line_04": "włócznikami i łucznikami.",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Wieśniacy szepczą o tym, co nadejdzie. Wędrowna trupa szuka miasta, którego zbrojownia mieści trzy tuziny łuków. Sady zachorują co półtora roku, cokolwiek zrobimy, lecz warownia bezpieczna za murami nastraja lud do wesela. Gdy miasto urośnie, przybędzie błazen, by się z nas śmiać, a ogień zawsze znajdzie ciasne miasto. Złodzieje łypią na spichlerz pełen jabłek, las gnije, gdy stos drewna za bardzo urośnie, a pole usłane trupami rodzi zarazę. Dziś stajesz przeciw Ryszardowi razem ze swoim sojusznikiem, Szczurem. Nie tak szybko, młokosie! Pakt technologiczny ze Szczurem wiąże nam ręce. Dzielimy z nim technologie, więc musisz wygrać tę bitwę samymi włócznikami i łucznikami. Pozwól, by Ryszard zmarniał z ręki Szczura, a czeka cię nagroda.",
+      "events": {
+        "fair-paid-in-bows": "Wędrowna trupa przybyła, by rozweselić nasz lud, za cenę dwunastu łuków z naszej zbrojowni."
+      }
+    },
     "door05bonus": {
       "mission_name": "Bonusowe Drzwi 5",
       "text_description_line_01": "Szczury opanowały kurnik!",

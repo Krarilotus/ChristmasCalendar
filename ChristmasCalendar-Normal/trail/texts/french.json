@@ -99,6 +99,21 @@
       "text_description_line_08": "",
       "scenario_briefing": "Philippe et vous êtes venus sur vos puissants chevaux, mais sans engins de siège ni contrat de mercenaires. Pas de chance : en route, vous avez été séparés, et une bande de membres ivres et furieux du XBox Gang se dresse désormais entre vous. Pouvez-vous aider votre camarade avec quelques marchandises tout en tenant tête vous-même à ces boxeurs éméchés ? Bonne chance, vous en aurez besoin !"
     },
+    "door09": {
+      "mission_name": "Porte 9",
+      "text_description_line_01": "Aujourd'hui, vous affrontez Richard avec votre",
+      "text_description_line_02": "allié : le Rat. Nous partageons ses technologies,",
+      "text_description_line_03": "alors il vous faudra gagner cette bataille avec",
+      "text_description_line_04": "seulement des lanciers et des archers.",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Les villageois murmurent ce qui nous attend. La foire itinérante cherche une ville dont l'armurerie compte trois douzaines d'arcs. Les vergers dépériront tous les dix-huit mois, quoi que nous fassions, mais un donjon à l'abri de ses murs donne au peuple l'envie de célébrer des noces. Un bouffon viendra rire de nous quand la ville grandira, et le feu trouve toujours une ville trop serrée. Les voleurs lorgnent un grenier lourd de pommes, les bois pourrissent quand le tas de bois grossit, et un champ couvert de morts engendre la peste. Aujourd'hui, vous affrontez Richard avec votre allié : le Rat. Pas si vite, jeune fougueux ! Notre pacte technologique avec le Rat nous lie les mains. Nous partageons ses technologies, alors il vous faudra gagner cette bataille avec seulement des lanciers et des archers. Laissez le Rat faire dépérir Richard, et vous serez récompensé.",
+      "events": {
+        "fair-paid-in-bows": "La foire itinérante est venue égayer notre peuple, au prix de douze arcs de notre armurerie."
+      }
+    },
     "door05bonus": {
       "mission_name": "Porte bonus 5",
       "text_description_line_01": "Les rats ont envahi le poulailler !",

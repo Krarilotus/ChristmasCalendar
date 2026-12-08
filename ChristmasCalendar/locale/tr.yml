@@ -273,3 +273,27 @@ door08_hint5: |
   Birliklerini iki tarafa bölme; her seferinde tek bir düşmana odaklan.
 door08_hint6: |
   Hile gibi hissettirebilir ama ileri kuleler dikip doğrudan iç kalelerine ateş ederek Sultan ve Şerif'i sırayla kan kaybından kolayca bitirebilirsin.
+door09_story: |
+  ## Kapı 9
+
+  ![9. kapının haritasına genel bakış](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door09/Door09_preview.jpg)
+
+  Dokuzuncu kapının ardındaki harita daha küçük ve aynı zamanda tüm takvim haritaları içinde ilk oluşturulan harita. Seni ciddi teknoloji kısıtlamalarıyla yüzleştiren ilk harita bu. Ortağın olan Fare de seninle aynı teknoloji sınırlarına sahip.\
+  Karşında, devasa kalesi sağ üstten manzaraya tepeden bakan Richard var. Kalesinin arkasındaki kaynak binalarının sayısına bakılırsa neredeyse sınırsız geliri var. Tarım arazilerinin çoğu müttefikinin etrafında. Bunun yanında sağ altta biraz taş ele geçirdin ve silah üretimini odunla beslemek için arka tarafta güzel bir ormanın var.
+
+  Bir noktada başın derde girebilir. Haritayı geçemiyor ve her şeyi denediysen bu ipuçlarını okumayı düşünebilirsin:
+
+  [İpucu 1](#hint:door09_hint1) [İpucu 2](#hint:door09_hint2) [İpucu 3](#hint:door09_hint3) [İpucu 4](#hint:door09_hint4) [İpucu 5](#hint:door09_hint5)
+
+  İyi eğlenceler ve bol şans. Umarım 9. harita için fazla basit kaçmaz!\
+  Krarilotus tarafından
+door09_hint1: |
+  Fare hayatta olduğu sürece işin kolay olur, çünkü Richard öncelikle ona odaklanacaktır.
+door09_hint2: |
+  Başlangıç kaynaklarının bir kısmını doğrudan Fare'yi savunacak silahlara yatırmak sana büyük katkı sağlar.
+door09_hint3: |
+  Ambarını tarlalara daha yakın konumlandırmak ve bazılarının yerini değiştirerek mevsimsel hasatlarından yararlanmak işine yarayabilir.
+door09_hint4: |
+  Ürettiğin silahların yarısını satmak istemiyorsan, fazla ya da çifte erzakla vergi toplamak altın gelirini düzeltmenin iyi bir yoludur.
+door09_hint5: |
+  Yokuş yukarı saldırmak seni büyük dezavantaja sokar. Bu dezavantajı telafi edecek kadar okçun olduğundan emin ol; o zaman kalesini tamamen kuşatabilirsin!

@@ -99,6 +99,21 @@
       "text_description_line_08": "",
       "scenario_briefing": "Phillip'le güçlü atlarınızla bu topraklara geldiniz, ama ne kuşatma aletleri ne de paralı asker sözleşmesi getirdiniz. Ne talihsizlik: yolda ayrı düştünüz ve şimdi aranızda XBox Gang'in sarhoş ve öfkeli üyelerinden bir çete var. Dostuna biraz malla yardım edip bu sarhoş boksörlere kendi başına da dayanabilir misin? Bol şans, ihtiyacın olacak!"
     },
+    "door09": {
+      "mission_name": "Kapı 9",
+      "text_description_line_01": "Bugün müttefikin Fare ile birlikte Richard'a karşı",
+      "text_description_line_02": "savaşıyorsun. Teknolojilerimiz ortak, bu yüzden bu",
+      "text_description_line_03": "savaşı sadece mızrakçılar ve okçularla",
+      "text_description_line_04": "kazanmalısın.",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Köylerden haber geldi: cephaneliğimizde üç düzine yay biriktiğinde gezici bir panayır bize uğrayacak, Fare de yazdan önce okçularını ve mızrakçılarını yanımıza göndereceğine söz verdi. Büyüyen bir kasaba talipleri de ahmakları da çeker, yani bir düğün ve bir soytarı bekle; surlarının ardında güvende duran bir iç kale de halkı yeni düğünlere hazırlar. Elmalar yığıldığında tahıl ambarını koru, kasaba kalabalıklaşınca ateşe dikkat et ve unutma: ölülerle dolu bir tarla veba doğurur. Bugün müttefikin Fare ile birlikte Richard'a karşı savaşıyorsun. Yavaş ol, delikanlı! Fare'yle yaptığımız teknoloji anlaşması elimizi kolumuzu bağlıyor. Teknolojilerimiz ortak, bu yüzden bu savaşı sadece mızrakçılar ve okçularla kazanmalısın. Richard'ı eritip bitiren Fare olsun, ödüllendirileceksin.",
+      "events": {
+        "fair-paid-in-bows": "Gezici panayır halkımızı neşelendirmeye geldi, bedeli cephaneliğimizden on iki yay oldu."
+      }
+    },
     "door05bonus": {
       "mission_name": "Bonus Kapı 5",
       "text_description_line_01": "Fareler tavuk kümesini bastı!",

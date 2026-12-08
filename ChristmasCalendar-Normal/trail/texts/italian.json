@@ -99,6 +99,21 @@
       "text_description_line_08": "",
       "scenario_briefing": "Tu e Filippo siete arrivati sui vostri possenti cavalli, ma senza macchine d'assedio né contratto per i mercenari. Che sfortuna: lungo la strada vi siete separati, e ora vi divide una banda di membri ubriachi e furiosi della XBox Gang. Riesci ad aiutare il tuo amico con qualche merce e intanto tenere testa da solo a quei pugili ubriachi? Buona fortuna, ti servirà!"
     },
+    "door09": {
+      "mission_name": "Porta 9",
+      "text_description_line_01": "Oggi affronti Riccardo insieme al tuo alleato: il",
+      "text_description_line_02": "Ratto. Condividiamo le sue tecnologie, quindi",
+      "text_description_line_03": "dovrai vincere questa battaglia solo con lancieri",
+      "text_description_line_04": "e arcieri.",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Gli abitanti dei villaggi sussurrano di ciò che verrà. La fiera itinerante cerca una città la cui armeria custodisca tre dozzine di archi. I meleti si ammaleranno ogni anno e mezzo, qualunque cosa facciamo, ma una fortezza al sicuro dietro le sue mura mette la gente in vena di nozze. Un giullare verrà a ridere di noi quando la città crescerà, e il fuoco trova sempre una città affollata. I ladri adocchiano un granaio carico di mele, i boschi marciscono quando la catasta di legna cresce troppo, e un campo pieno di morti fa nascere la peste. Oggi affronti Riccardo insieme al tuo alleato: il Ratto. Frena, giovanotto! Il patto tecnologico con il Ratto ci lega le mani. Condividiamo le sue tecnologie, quindi dovrai vincere questa battaglia solo con lancieri e arcieri. Lascia che sia il Ratto a far appassire Riccardo, e sarai ricompensato.",
+      "events": {
+        "fair-paid-in-bows": "La fiera itinerante è arrivata per rallegrare la nostra gente, al prezzo di dodici archi della nostra armeria."
+      }
+    },
     "door05bonus": {
       "mission_name": "Porta bonus 5",
       "text_description_line_01": "I ratti hanno infestato il pollaio!",

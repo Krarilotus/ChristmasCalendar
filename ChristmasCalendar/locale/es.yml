@@ -273,3 +273,27 @@ door08_hint5: |
   No dividas tus tropas en ambos frentes y céntrate en un enemigo a la vez.
 door08_hint6: |
   Puede parecer hacer trampa, pero puedes acabar fácilmente con el Sultán y el Sheriff disparando sin más a sus fortalezas y desangrándolos uno tras otro a base de torres adelantadas.
+door09_story: |
+  ## Puerta 9
+
+  ![Vista general del mapa de la puerta 9](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door09/Door09_preview.jpg)
+
+  Aunque el mapa tras la novena puerta es más pequeño, también es el primer mapa que se creó de todo el calendario. Es el primero que te obliga a lidiar con enormes limitaciones tecnológicas. La Rata, tu compañera, sufre los mismos límites tecnológicos que tú.\
+  Te enfrentas a Ricardo, cuyo enorme castillo se alza sobre el paisaje arriba a la derecha. Tiene unos ingresos casi ilimitados, a juzgar por la cantidad de edificios de recursos detrás de su castillo. La mayor parte de las tierras de cultivo está alrededor de tu aliada. Además, has reclamado algo de piedra abajo a la derecha y cuentas con un bonito bosque en la retaguardia para abastecer de madera tu producción de armas.
+
+  Puede que te veas en apuros en algún momento. Si no consigues superar el mapa y ya lo has probado todo, considera leer estas pistas:
+
+  [Pista 1](#hint:door09_hint1) [Pista 2](#hint:door09_hint2) [Pista 3](#hint:door09_hint3) [Pista 4](#hint:door09_hint4) [Pista 5](#hint:door09_hint5)
+
+  Diviértete y buena suerte. ¡Espero que no sea demasiado sencillo para ser ya el mapa número 9!\
+  por Krarilotus
+door09_hint1: |
+  Mientras la Rata siga viva, lo tendrás fácil porque Ricardo se centrará principalmente en ella.
+door09_hint2: |
+  Invertir parte de tus recursos iniciales directamente en armas para defender a la Rata puede ayudarte muchísimo.
+door09_hint3: |
+  Quizá te convenga situar tu granero más cerca de las granjas y aprovechar sus cosechas estacionales reubicando algunas de ellas.
+door09_hint4: |
+  Cobrar impuestos con raciones extra o dobles es una buena forma de arreglar tus ingresos de oro si no quieres vender la mitad de las armas que produces.
+door09_hint5: |
+  Atacar cuesta arriba te pone en gran desventaja. Asegúrate de tener suficientes arqueros para compensarla; ¡luego podrás rodear por completo su castillo!
