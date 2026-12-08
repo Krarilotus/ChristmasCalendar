@@ -110,6 +110,18 @@
       "text_description_line_07": "¡es hora de ser todos unos hombres!",
       "text_description_line_08": "",
       "scenario_briefing": "¡El gallinero ha sido plagado por las ratas! Y como estás en esta misión de «gallinita aparte», puedes rescatar a la única gallina que queda: mata a la Rata. Pero ten cuidado, solo tienes hombres limitados. ¡Y ningún torreón! Así que pon tu mejor perfil, saca la cuchilla y recórtate el vello púbico: ¡es hora de ser todos unos hombres!"
+    },
+    "door08bonus": {
+      "mission_name": "Puerta bonus 8",
+      "text_description_line_01": "¡Felipe está a salvo y la XBox Gang vencida!",
+      "text_description_line_02": "Te envió al sur, a una fiesta, pero la aldea",
+      "text_description_line_03": "está en ruinas: le han robado su última",
+      "text_description_line_04": "gallina, y el Sheriff, el Califa y la Rata",
+      "text_description_line_05": "van a asarla. Otra vez sin reclutas: solo",
+      "text_description_line_06": "los aldeanos y tus hombres pueden recuperar",
+      "text_description_line_07": "la gallina y derrotar a los tres señores.",
+      "text_description_line_08": "Por suerte, están todos juntos en la fiesta...",
+      "scenario_briefing": "Vaya, vaya, vaya: de verdad has salvado a Felipe y vencido a la XBox Gang. Aun así, te envió al sur, donde al parecer se celebra una fiesta. Nada más llegar, encuentras una pequeña aldea en ruinas. Le han robado su última gallina para la fiesta, y el Sheriff, el Califa y la Rata van a asarla si no ayudas. Ahora saben que estás aquí, así que más te vale darte prisa: otra vez no habrá nuevos reclutas. Todo lo que le queda a la aldea y tus hombres están a tu disposición para recuperar la gallina y derrotar a estos tres señores. Por suerte para ti, están todos amontonados en el lugar de la fiesta, así que quizá solo tengas que llegar hasta allí..."
     }
   }
 }

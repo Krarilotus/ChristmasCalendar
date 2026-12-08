@@ -110,6 +110,18 @@
       "text_description_line_07": "ideje férfiaknak lenni!",
       "text_description_line_08": "",
       "scenario_briefing": "A tyúkólat ellepték a patkányok! És mivel ezen a mellékcsirke-küldetésen vagy, megmentheted az egyetlen megmaradt csirkét: öld meg a Patkányt. De vigyázz, korlátozott számú embered van. És nincs vár! Szóval mutasd a legjobb oldalad, kapd elő a borotvát és nyírd meg a fanszőrt: ideje férfiaknak lenni!"
+    },
+    "door08bonus": {
+      "mission_name": "Bónusz 8. ajtó",
+      "text_description_line_01": "Fülöp megmenekült, az XBox Gang legyőzve!",
+      "text_description_line_02": "Délre küldött egy fesztiválra, de a falu",
+      "text_description_line_03": "romokban hever: ellopták az utolsó csirkéjét,",
+      "text_description_line_04": "és a Seriff, a Kalifa meg a Patkány meg akarja",
+      "text_description_line_05": "sütni. Új toborzás megint nincs: csak a",
+      "text_description_line_06": "falusiak és az embereid szerezhetik vissza a",
+      "text_description_line_07": "csirkét, és győzhetik le a három urat.",
+      "text_description_line_08": "Szerencsére mind a fesztiválon tolonganak...",
+      "scenario_briefing": "Nocsak, nocsak: tényleg megmentetted Fülöpöt és legyőzted az XBox Gangot. Ő viszont délre küldött, ahol úgy tűnik, fesztivált tartanak. Alighogy megérkezel, egy romokban heverő kis falut találsz. Az utolsó csirkéjét ellopták a fesztiválra, és a Seriff, a Kalifa meg a Patkány meg akarja sütni, ha nem segítesz. Már tudják, hogy itt vagy, úgyhogy jobb, ha gyorsan belehúzol: új toborzás megint nem lesz. Minden, ami a faluból maradt, és az embereid a rendelkezésedre állnak, hogy visszaszerezd a csirkét és legyőzd ezt a három urat. Szerencsédre mind egy csomóban vannak a fesztivál helyszínén, úgyhogy talán elég csak odaérned..."
     }
   }
 }

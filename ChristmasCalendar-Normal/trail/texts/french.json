@@ -110,6 +110,18 @@
       "text_description_line_07": "il est temps d'être de vrais hommes !",
       "text_description_line_08": "",
       "scenario_briefing": "Le poulailler a été envahi par les rats ! Et comme vous êtes sur cette mission poulette annexe, vous pouvez secourir la seule poule qui reste : tuez le Rat. Mais prenez garde, vous n'avez que des hommes en nombre limité. Et pas de donjon ! Alors montrez votre meilleur profil, sortez le rasoir et taillez ces poils pubiens : il est temps d'être de vrais hommes !"
+    },
+    "door08bonus": {
+      "mission_name": "Porte bonus 8",
+      "text_description_line_01": "Philippe est sauvé, le XBox Gang vaincu !",
+      "text_description_line_02": "Il vous envoie au sud, à une fête, mais le",
+      "text_description_line_03": "village est en ruines : sa dernière poule a",
+      "text_description_line_04": "été volée, et le Shérif, le Calife et le Rat",
+      "text_description_line_05": "vont la rôtir. Pas de nouvelles recrues :",
+      "text_description_line_06": "villageois et soldats doivent reprendre la",
+      "text_description_line_07": "poule et vaincre ces trois seigneurs. Par",
+      "text_description_line_08": "chance, ils sont tous réunis à la fête...",
+      "scenario_briefing": "Tiens, tiens, tiens : vous avez bel et bien sauvé Philippe et vaincu le XBox Gang. Il vous a pourtant envoyé vers le sud, où se tient apparemment une fête. À peine arrivé, vous découvrez un petit village en ruines. Sa dernière poule a été volée pour la fête, et le Shérif, le Calife et le Rat vont la rôtir si vous n'intervenez pas. Ils savent maintenant que vous êtes là, alors ne traînez pas : il n'y aura encore une fois aucune nouvelle recrue. Tout ce qui reste au village et vos hommes sont à votre disposition pour reprendre la poule et vaincre ces trois seigneurs. Heureusement pour vous, ils sont tous regroupés sur le lieu de la fête, il vous suffira peut-être d'y arriver..."
     }
   }
 }

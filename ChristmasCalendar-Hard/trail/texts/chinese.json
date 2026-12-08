@@ -110,6 +110,18 @@
       "text_description_line_07": "",
       "text_description_line_08": "",
       "scenario_briefing": "鸡窝被老鼠给祸害了！正因为你在做这场“小三鸡”支线任务，你才能救下剩下的那只鸡：干掉老鼠。不过小心，你的人手有限，还没有主堡！所以拿出你最体面的一面，掏出剃须刀把阴毛修一修，是时候做群真男人了！"
+    },
+    "door08bonus": {
+      "mission_name": "奖励第8扇门",
+      "text_description_line_01": "菲利普得救了，XBox帮也被打垮了！",
+      "text_description_line_02": "他把你派往南方参加一个节庆，",
+      "text_description_line_03": "可那里的小村庄已是一片狼藉：",
+      "text_description_line_04": "村里最后一只鸡被偷走了，治安官、",
+      "text_description_line_05": "哈里发和老鼠要把它烤了。又没有新兵：",
+      "text_description_line_06": "只有村民和你的人能夺回那只鸡、",
+      "text_description_line_07": "击败这三位领主。幸好他们都挤在",
+      "text_description_line_08": "节庆的场地上……",
+      "scenario_briefing": "好啊好啊：你真的救下了菲利普，还打垮了XBox帮。不过他把你派去了南方，那里似乎正在举办一场节庆。你刚一到，就发现一座小村庄一片狼藉。村里最后一只鸡被偷去节庆了，如果你不出手，治安官、哈里发和老鼠就要把它烤了。他们已经知道你来了，所以你最好赶紧行动：这次又不会有新兵了。村里剩下的一切和你的人马都听你调遣，去夺回那只鸡、击败这三位领主。好在他们全都挤在节庆场地上，也许你只需要赶到那里……"
     }
   }
 }

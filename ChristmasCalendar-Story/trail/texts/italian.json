@@ -110,6 +110,18 @@
       "text_description_line_07": "è ora di fare gli uomini!",
       "text_description_line_08": "",
       "scenario_briefing": "Il pollaio è stato infestato dai ratti! E visto che sei in questa missione «pollastrella extra», puoi salvare l'unica gallina rimasta: uccidi il Ratto. Ma stai attento, hai solo uomini limitati. E niente mastio! Quindi mostra il tuo lato migliore, tira fuori il rasoio e spunta quei peli pubici: è ora di fare gli uomini!"
+    },
+    "door08bonus": {
+      "mission_name": "Porta bonus 8",
+      "text_description_line_01": "Filippo è salvo e la XBox Gang sconfitta!",
+      "text_description_line_02": "Ti ha mandato a sud, a una festa, ma il",
+      "text_description_line_03": "villaggio è in rovina: la sua ultima gallina",
+      "text_description_line_04": "è stata rubata, e lo Sceriffo, il Califfo e",
+      "text_description_line_05": "il Ratto la arrostiranno. Niente reclute:",
+      "text_description_line_06": "solo i paesani e i tuoi uomini possono",
+      "text_description_line_07": "riprendere la gallina e battere i tre signori.",
+      "text_description_line_08": "Per fortuna sono tutti ammassati alla festa...",
+      "scenario_briefing": "Bene, bene, bene: hai davvero salvato Filippo e sconfitto la XBox Gang. Lui però ti ha mandato a sud, dove a quanto pare si tiene una festa. Appena arrivi, trovi un piccolo villaggio in rovina. La sua ultima gallina è stata rubata per la festa, e lo Sceriffo, il Califfo e il Ratto la arrostiranno, se non aiuti. Ora sanno che sei qui, quindi è meglio darsi una mossa: anche stavolta niente nuove reclute. Tutto ciò che resta al villaggio e i tuoi uomini sono a tua disposizione per riprendere la gallina e sconfiggere questi tre signori. Per tua fortuna sono tutti ammassati sul luogo della festa, quindi forse ti basta solo arrivarci..."
     }
   }
 }

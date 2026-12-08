@@ -110,6 +110,18 @@
       "text_description_line_07": "czas być prawdziwymi mężczyznami!",
       "text_description_line_08": "",
       "scenario_briefing": "Kurnik został opanowany przez szczury! A skoro jesteś w tej misji z kurką na boku, możesz uratować jedyną kurę, jaka została: zabij Szczura. Ale uważaj, masz ograniczoną liczbę ludzi. I żadnej twierdzy! Więc pokaż się z najlepszej strony, wyciągnij maszynkę i przytnij włosy łonowe: czas być prawdziwymi mężczyznami!"
+    },
+    "door08bonus": {
+      "mission_name": "Bonusowe Drzwi 8",
+      "text_description_line_01": "Filip uratowany, XBox Gang pokonany!",
+      "text_description_line_02": "Wysłał cię na południe na festyn, ale wioska",
+      "text_description_line_03": "leży w gruzach: ukradziono jej ostatnią kurę,",
+      "text_description_line_04": "a Szeryf, Kalif i Szczur chcą ją upiec.",
+      "text_description_line_05": "Znowu bez rekrutów: tylko wieśniacy i twoi",
+      "text_description_line_06": "ludzie mogą odbić kurę i pokonać tych",
+      "text_description_line_07": "trzech lordów. Na szczęście wszyscy siedzą",
+      "text_description_line_08": "razem na festynie...",
+      "scenario_briefing": "No, no, no: naprawdę uratowałeś Filipa i pokonałeś XBox Gang. On jednak wysłał cię na południe, gdzie podobno odbywa się festyn. Ledwie przybywasz, a zastajesz małą wioskę w gruzach. Jej ostatnią kurę ukradziono na festyn, a Szeryf, Kalif i Szczur zamierzają ją upiec, jeśli nie pomożesz. Wiedzą już, że tu jesteś, więc lepiej szybko bierz się do roboty: znowu nie będzie nowych rekrutów. Wszystko, co zostało wiosce, i twoi ludzie są do twojej dyspozycji, by odbić kurę i pokonać tych trzech lordów. Na szczęście dla ciebie wszyscy stłoczyli się na placu festynu, więc może wystarczy tylko tam dotrzeć..."
     }
   }
 }

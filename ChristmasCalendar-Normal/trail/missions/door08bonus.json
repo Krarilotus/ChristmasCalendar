@@ -1,0 +1,43 @@
+{
+  "$schema": "https://github.com/gynt/ucp-extension-custom-skirmish-trails/resources/mission.schema.json",
+  "format": 2,
+  "map_name": "Door08Bonus",
+  "mission_type": "skirmish_scenario",
+  "difficulty_scaling": "none",
+  "scenario_player_name": "profile",
+  "text_description": [
+    "Phillip is saved and the XBox gang beaten!",
+    "He sent you south to a festival, but the",
+    "village is in shambles: its last chicken was",
+    "stolen, and Sheriff, Caliph and Rat will",
+    "roast it. No new recruits again: only the",
+    "villagers and your men can take the chicken",
+    "back and defeat these three lords. Luckily,",
+    "they are all clumped up at the festival..."
+  ],
+  "map_events": {
+    "fair": {
+      "players": "everyone"
+    }
+  },
+  "mission_name": "Bonus Door 8",
+  "scenario_briefing": "Well, well, well: you have indeed saved Phillip and beaten the XBox gang. He sent you south, though, where a festival is apparently being held. The moment you arrive, you find a small village in shambles. Its last chicken has been stolen for the festival, and the Sheriff, the Caliph and the Rat are going to roast it unless you help. They know you are here now, so you had better get things going fast: there will be no new recruits again. All the village has left and your men are at your disposal to take back the chicken and defeat these three lords. Good thing for you, though: they are all clumped together at the festival grounds, so you might just need to get there...",
+  "scenario_campfire": "signpost",
+  "player_tax": 3,
+  "unit_limit": {
+    "formula": {
+      "base": 2500,
+      "offset": 40
+    }
+  },
+  "players": [
+    {}
+  ],
+  "icon": {
+    "available": 105,
+    "won": 106
+  },
+  "buildable": {
+    "hunters_post": 1
+  }
+}

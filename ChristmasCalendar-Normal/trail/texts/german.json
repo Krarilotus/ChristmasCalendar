@@ -110,6 +110,18 @@
       "text_description_line_07": "Es ist Zeit, deine Männer zu stehen!",
       "text_description_line_08": "",
       "scenario_briefing": "Der Huehnerstall wurde von Ratten heimgesucht! Und weil du auf dieser Neben-Huehnchen-Mission bist, kannst du das eine uebrige Huhn retten: toete die Ratte. Aber Achtung, du hast nur begrenzt Männer. Und keinen Bergfried! Also zeig dich von deiner Schokoladenseite, hol den Rasierer raus und stutz die Schamhaare, es ist Zeit, deine Männer zu stehen!"
+    },
+    "door08bonus": {
+      "mission_name": "Bonus-Türchen 8",
+      "text_description_line_01": "Phillip ist gerettet, die XBox Gang besiegt!",
+      "text_description_line_02": "Er schickt dich in den Süden zu einem Fest,",
+      "text_description_line_03": "doch das Dorf dort liegt in Trümmern: sein",
+      "text_description_line_04": "letztes Huhn wurde gestohlen, und Sheriff,",
+      "text_description_line_05": "Kalif und Ratte wollen es braten. Keine neuen",
+      "text_description_line_06": "Rekruten: nur Dorf und Männer holen das Huhn",
+      "text_description_line_07": "zurück und besiegen die drei. Zum Glück hocken",
+      "text_description_line_08": "sie alle zusammen auf dem Festplatz...",
+      "scenario_briefing": "Sieh an, sieh an: Du hast Phillip tatsächlich gerettet und die XBox Gang besiegt. Er hat dich allerdings in den Süden geschickt, wo offenbar ein Fest gefeiert wird. Kaum angekommen, findest du ein kleines Dorf in Trümmern vor. Sein letztes Huhn wurde für das Fest gestohlen, und Sheriff, Kalif und Ratte wollen es braten, wenn du nicht hilfst. Sie wissen jetzt, dass du hier bist, also bring die Sache schnell ins Rollen: Neue Rekruten gibt es wieder keine. Alles, was das Dorf noch hat, und deine Männer stehen dir zur Verfügung, um das Huhn zurückzuholen und diese drei Lords zu besiegen. Zum Glück hocken sie alle zusammen auf dem Festplatz, du musst also vielleicht nur dorthin kommen..."
     }
   }
 }

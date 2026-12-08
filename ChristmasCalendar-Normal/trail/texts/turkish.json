@@ -110,6 +110,18 @@
       "text_description_line_07": "artık adamlar olma vakti!",
       "text_description_line_08": "",
       "scenario_briefing": "Tavuk kümesini fareler bastı! Ve bu yan piliç görevinde olduğun için geriye kalan o tek tavuğu kurtarabilirsin: Fare'yi öldür. Ama dikkatli ol, elinde yalnızca sınırlı sayıda adam var. Ve kale de yok! O yüzden en iyi yönünü göster, tıraş bıçağını çıkar ve kasık kıllarını düzelt: artık adamlar olma vakti!"
+    },
+    "door08bonus": {
+      "mission_name": "Bonus Kapı 8",
+      "text_description_line_01": "Phillip kurtuldu, XBox Gang yenildi!",
+      "text_description_line_02": "Seni güneye, bir şenliğe yolladı ama köy",
+      "text_description_line_03": "harabe halde: son tavuğu çalınmış ve Şerif,",
+      "text_description_line_04": "Halife ile Fare onu kızartacak. Yine yeni",
+      "text_description_line_05": "asker yok: tavuğu geri almak ve bu üç lordu",
+      "text_description_line_06": "yenmek köylülerle adamlarına kalmış.",
+      "text_description_line_07": "Neyse ki hepsi şenlik alanında üst üste",
+      "text_description_line_08": "yığılmış durumda...",
+      "scenario_briefing": "Vay vay vay: Phillip'i gerçekten kurtardın ve XBox Gang'i yendin. Ama o seni güneye, görünüşe göre bir şenliğin düzenlendiği yere yolladı. Varır varmaz harabeye dönmüş küçük bir köy buluyorsun. Köyün son tavuğu şenlik için çalınmış ve Şerif, Halife ile Fare, sen yardım etmezsen onu kızartacak. Artık burada olduğunu biliyorlar, o yüzden işleri çabuk yoluna koysan iyi olur: yine yeni asker gelmeyecek. Köyde kalan her şey ve adamların, tavuğu geri almak ve bu üç lordu yenmek için emrinde. Neyse ki hepsi şenlik alanında üst üste yığılmış, belki sadece oraya varman yeter..."
     }
   }
 }

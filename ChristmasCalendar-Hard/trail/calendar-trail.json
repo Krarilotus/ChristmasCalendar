@@ -233,6 +233,27 @@
       "reward": {
         "chickens": 1
       }
+    },
+    "door08bonus": {
+      "file": "missions/door08bonus.json",
+      "position": {
+        "x": 571,
+        "y": 447
+      },
+      "click_half": 30,
+      "kind": "side",
+      "unlock": {
+        "won": {
+          "mission": "door08",
+          "lords_alive": [
+            "green"
+          ]
+        }
+      },
+      "label": "8b",
+      "reward": {
+        "chickens": 1
+      }
     }
   }
 }
