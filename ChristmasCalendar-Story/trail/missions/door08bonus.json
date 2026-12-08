@@ -23,7 +23,7 @@
   "mission_name": "Bonus Door 8",
   "scenario_briefing": "Well, well, well: you have indeed saved Phillip and beaten the XBox gang. He sent you south, though, where a festival is apparently being held. The moment you arrive, you find a small village in shambles. Its last chicken has been stolen for the festival, and the Sheriff, the Caliph and the Rat are going to roast it unless you help. They know you are here now, so you had better get things going fast: there will be no new recruits again. All the village has left and your men are at your disposal to take back the chicken and defeat these three lords. Good thing for you, though: they are all clumped together at the festival grounds, so you might just need to get there...",
   "scenario_campfire": "signpost",
-  "player_tax": 3,
+  "player_tax": 4,
   "unit_limit": {
     "formula": {
       "base": 9900,
