@@ -114,6 +114,18 @@
         "fair-paid-in-bows": "La fiera itinerante è arrivata per rallegrare la nostra gente, al prezzo di dodici archi della nostra armeria."
       }
     },
+    "door10": {
+      "mission_name": "Porta 10",
+      "text_description_line_01": "Siamo in grave pericolo, mio signore! Quei figli",
+      "text_description_line_02": "di porci vi hanno circondato e non ci sono uomini",
+      "text_description_line_03": "più veloci dei vostri a proteggervi. Tentate di",
+      "text_description_line_04": "tutto per riprendervi la terra da questi",
+      "text_description_line_05": "succhiasangue!",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Siamo in grave pericolo, mio signore! Quei figli di porci vi hanno circondato e non ci sono uomini più veloci dei vostri a proteggervi. Tentate di tutto per riprendervi la terra da questi succhiasangue! Vi piace il fuoco? Vi ho preparato qualche pozzo di pece."
+    },
     "door05bonus": {
       "mission_name": "Porta bonus 5",
       "text_description_line_01": "I ratti hanno infestato il pollaio!",

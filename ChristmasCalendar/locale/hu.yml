@@ -297,3 +297,35 @@ door09_hint4: |
   A dupla vagy extra adag melletti adóztatás jó módszer az aranybevételed rendezésére, ha nem akarod eladni a legyártott fegyvereid felét.
 door09_hint5: |
   Hegynek felfelé támadni komoly hátránnyal jár. Győződj meg róla, hogy elég íjászod van ennek ellensúlyozására — aztán teljesen körbezárhatod a várát!
+door10_story: |
+  ## 10. ajtó
+
+  ![A(z) 10. ajtó térképének áttekintése](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door10/Door10_preview.jpg)
+
+  Hitetlenek! Mindezek a vadállatok a 10. ajtó mögött azért jöttek, hogy elvegyék a vártornyodat. Mint bizonyára észrevetted, egy kis dombon állsz, kedvező helyzetben, hogy mindannyiuk ellen védekezz, miközben egészséges gazdaságot tartasz fenn.
+
+  Úgy alakult, hogy ebben a küldetésben már kész várad van. A feladatod, hogy megvédd és szükség szerint bővítsd. Hamar rájössz majd, hogy a két Disznó — a bal alsó és a jobb felső sarokban — jelenti a fő fenyegetést. A Kígyó és a Patkány szintén nyomást gyakorolnak a várfalaidra gyengébben páncélozott csapatokkal. A vidék sokat kínál: négy folyó ered a kis hegyedről, termékennyé téve a terület nagy részét.
+
+  Ha azt akarod, hogy a seregeik eltakarodjanak a várfalaid látóköréből, de azonnal... Hát persze, hiszen gyenge hitetlenek! Csapataid végül térdre kényszerítik őket ezekkel a tippekkel:
+
+  [Tipp 1](#hint:door10_hint1) [Tipp 2](#hint:door10_hint2) [Tipp 3](#hint:door10_hint3) [Tipp 4](#hint:door10_hint4) [Tipp 5](#hint:door10_hint5) [Tipp 6](#hint:door10_hint6) [Tipp 7](#hint:door10_hint7) [Tipp 8](#hint:door10_hint8)
+
+  Jó szórakozást és egy kis szerencsét, ha szükséged van rá.\
+  készítette: Krarilotus
+door10_hint1: |
+  Az ostromgépek ellen egy-egy nagy szögletes torony a Kígyó és a két Disznó közötti sarkokon, toronyballisztákkal felszerelve, a legtöbbjükkel elbánik.
+door10_hint2: |
+  Emlékszel a 4. ajtóra? Alapvető fontosságú, hogy összegyűjts egy kritikus tömegű íjász- és számszeríjász-csapatot, mielőtt védekezésre küldöd őket, különben elhullanak.
+door10_hint3: |
+  Összesen 4 vasbánya és 2 kőfejtő fér el a fennsíkodon. A vas továbbfeldolgozása nagyobb profitot hoz.
+door10_hint4: |
+  A fák kivágása után 3 búzafarm is elfér a bal felső termőhelyen.
+door10_hint5: |
+  Határozottan pozitív népszerűséggel kezdesz, amit adóztatás céljából tovább növelhetsz\
+  egy vagy két újabb fogadóval.
+door10_hint6: |
+  Amint elég páncélos egységed van, megrohamozhatod a Patkányt és terjeszkedhetsz felé. Gyakran fel is halmoz némi aranyat, így ha őt ölöd meg először, szép jutalomban részesülsz.
+door10_hint7: |
+  A falak csak akkor jók, ha állni tudod a fenntartási költségeiket.
+door10_hint8: |
+  A közelharci csapatok ellen az arcukba lövöldözésen kívül más védelmi mechanikák is léteznek, mint például a csapdaveremek vagy az olaj.

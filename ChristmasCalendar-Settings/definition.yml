@@ -1,7 +1,7 @@
 name: ChristmasCalendar-Settings
 display-name: "A Crusader's Christmas: Settings"
 author: Krarilotus, Monsterfish
-version: 1.0.18
+version: 1.0.19
 type: plugin
 game: [SHCE==1.41]
 tags: [scenarios]
@@ -11,7 +11,7 @@ dependencies:
   startResources: ^1.0.3
   custom-skirmish-trails: ^1.6.3
   custom-hotkeys: =1.0.0
-  smooth-zoom: =1.0.5
+  smooth-zoom: =1.0.6
   map-render: =1.0.0
   map-weather: =1.0.0
   ConqueringChristmas: =1.0.4

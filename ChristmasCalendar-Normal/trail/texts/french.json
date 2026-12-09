@@ -114,6 +114,18 @@
         "fair-paid-in-bows": "La foire itinérante est venue égayer notre peuple, au prix de douze arcs de notre armurerie."
       }
     },
+    "door10": {
+      "mission_name": "Porte 10",
+      "text_description_line_01": "Nous sommes en grand danger, Sire ! Ces fils de",
+      "text_description_line_02": "porcs vous ont encerclé et personne n'est plus",
+      "text_description_line_03": "rapide que vos hommes pour vous protéger. Tentez",
+      "text_description_line_04": "tout pour reprendre vos terres à ces sangsues !",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Nous sommes en grand danger, Sire ! Ces fils de porcs vous ont encerclé et personne n'est plus rapide que vos hommes pour vous protéger. Tentez tout pour reprendre vos terres à ces sangsues ! Vous aimez le feu ? Je vous ai installé quelques derricks de poix."
+    },
     "door05bonus": {
       "mission_name": "Porte bonus 5",
       "text_description_line_01": "Les rats ont envahi le poulailler !",

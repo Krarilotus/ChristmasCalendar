@@ -114,6 +114,18 @@
         "fair-paid-in-bows": "Megérkezett a vándorvásár, hogy felvidítsa népünket, tizenkét íj árán a fegyverraktárunkból."
       }
     },
+    "door10": {
+      "mission_name": "10. ajtó",
+      "text_description_line_01": "Nagy veszélyben vagyunk, Uram! Ezek a disznók",
+      "text_description_line_02": "fattyai körbekerítettek, és nincsenek gyorsabb",
+      "text_description_line_03": "emberek a tieidnél, hogy megvédjenek. Tégy meg",
+      "text_description_line_04": "mindent, hogy visszaszerezd a földet ezektől a",
+      "text_description_line_05": "vérszívóktól!",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Nagy veszélyben vagyunk, Uram! Ezek a disznók fattyai körbekerítettek, és nincsenek gyorsabb emberek a tieidnél, hogy megvédjenek. Tégy meg mindent, hogy visszaszerezd a földet ezektől a vérszívóktól! Szereted a tüzet? Építettem neked néhány szurokkutat."
+    },
     "door05bonus": {
       "mission_name": "Bónusz 5. ajtó",
       "text_description_line_01": "Patkányok lepték el a tyúkólat!",

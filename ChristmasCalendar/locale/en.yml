@@ -297,3 +297,35 @@ door09_hint4: |
   Taxing with extra or double rations is a good way to fix your gold income, if you don’t want to sell half your weapons that you produce.
 door09_hint5: |
   Attacking up the hill gives you a big disadvantage. Make sure you’ll have enough archers to make up for your disadvantage. You can then fully surround his castle!
+door10_story: |
+  ## Door 10
+
+  ![Overview of the map of door 10](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door10/Door10_preview.jpg)
+
+  Infidels! All these animals behind door 10 came to take your keep from you. As you might have noticed, you are on a little hill, taking the advantageous position to defend against all of them, while maintaining a healthy economy.
+
+  As it turns out, your castle is already set up in this scenario. You will be challenged with the task to defend it and expand it when necessary. You will soon notice, that both Pigs in the bottom left and the upper right corner are your main threats. The Snake and the Rat are also pressing against your castle walls, using less armoured troops. The land has a lot to offer with four rivers fertilizing most of it originating from your little mountain.
+
+  If you want to remove their army from sight of your castle walls, at once.... Of course, they are weak infidels! Your forces will ultimately bring them to their knees, with these hints:
+
+  [Hint 1](#hint:door10_hint1) [Hint 2](#hint:door10_hint2) [Hint 3](#hint:door10_hint3) [Hint 4](#hint:door10_hint4) [Hint 5](#hint:door10_hint5) [Hint 6](#hint:door10_hint6) [Hint 7](#hint:door10_hint7) [Hint 8](#hint:door10_hint8)
+
+  Have fun and some luck, if you need it.\
+  by Krarilotus
+door10_hint1: |
+  To defend against siege engines, a big square tower on each corner between snake and both pigs will be able to deal with most of them, using tower ballistae.
+door10_hint2: |
+  Remember Door4? Getting that critical mass of archers and crossbowmen before sending them out for defense is crucial to keep them alive.
+door10_hint3: |
+  A total of 4 iron mines, 2 stone quarries can fit on your plateau. Processing the iron further will yield higher profits.
+door10_hint4: |
+  You can fit 3 wheat farms on the left top farm spot after cutting down the trees.
+door10_hint5: |
+  You will start with a net positive popularity, which you can increase further for taxation by adding\
+  one or two more inns.
+door10_hint6: |
+  When you have enough armoured units, you can storm the Rat and expand a bit outside in his direction. He also might stack up some gold, so killing him first will provide you with a nice reward.
+door10_hint7: |
+  Walls are only good if you can maintain their upkeep costs.
+door10_hint8: |
+  For melee troops there are other defense mechanics besides shooting them in the face, like killing pits or pitch.

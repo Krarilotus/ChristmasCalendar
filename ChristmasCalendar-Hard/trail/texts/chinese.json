@@ -114,6 +114,18 @@
         "fair-paid-in-bows": "流动集市来为我们的人民带来欢乐，代价是我们军械库里的十二把弓。"
       }
     },
+    "door10": {
+      "mission_name": "第10扇门",
+      "text_description_line_01": "大人，我们危在旦夕！这群猪狗不如的家伙把您包围了，",
+      "text_description_line_02": "没有谁比您的人更快能来保护您。想尽一切办法，从这",
+      "text_description_line_03": "群吸血鬼手里夺回土地！",
+      "text_description_line_04": "",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "大人，我们危在旦夕！这群猪狗不如的家伙把您包围了，没有谁比您的人更快能来保护您。想尽一切办法，从这群吸血鬼手里夺回土地！您喜欢火吗？我给您搭了几座沥青井。"
+    },
     "door05bonus": {
       "mission_name": "奖励第5扇门",
       "text_description_line_01": "老鼠把鸡窝给祸害了！在这场“小三鸡”支线任务里，",

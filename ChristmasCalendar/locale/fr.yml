@@ -297,3 +297,35 @@ door09_hint4: |
   Taxer avec des rations supplémentaires ou doubles est un bon moyen d'équilibrer tes revenus en or, si tu ne veux pas vendre la moitié des armes que tu produis.
 door09_hint5: |
   Attaquer en montée te donne un gros désavantage. Assure-toi d'avoir assez d'archers pour compenser ce handicap : tu pourras alors encercler complètement son château !
+door10_story: |
+  ## Porte 10
+
+  ![Vue d'ensemble de la carte de la porte 10](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door10/Door10_preview.jpg)
+
+  Infidèles ! Toutes ces bêtes derrière la porte 10 sont venues te prendre ton donjon. Comme tu l'as sans doute remarqué, tu es sur une petite colline, dans une position avantageuse pour résister à tous tout en maintenant une économie saine.
+
+  Il se trouve que ton château est déjà bâti dans ce scénario. Ton défi sera de le défendre et de l'agrandir quand c'est nécessaire. Tu remarqueras vite que les deux Porcs, en bas à gauche et en haut à droite, sont tes principales menaces. Le Serpent et le Rat mettent aussi la pression sur tes murs avec des troupes moins blindées. La terre est généreuse, avec quatre rivières qui naissent sur ta petite montagne et fertilisent presque toute la contrée.
+
+  Si tu veux que leurs armées dégagent de la vue de tes remparts, et sur-le-champ... Bien sûr, ce ne sont que de faibles infidèles ! Tes forces finiront par les mettre à genoux, avec ces indices :
+
+  [Indice 1](#hint:door10_hint1) [Indice 2](#hint:door10_hint2) [Indice 3](#hint:door10_hint3) [Indice 4](#hint:door10_hint4) [Indice 5](#hint:door10_hint5) [Indice 6](#hint:door10_hint6) [Indice 7](#hint:door10_hint7) [Indice 8](#hint:door10_hint8)
+
+  Amuse-toi bien, et un peu de chance si tu en as besoin.\
+  par Krarilotus
+door10_hint1: |
+  Pour te défendre contre les engins de siège, une grande tour carrée à chaque angle entre le Serpent et les deux Porcs devrait suffire à en abattre la plupart grâce à des balistes de tour.
+door10_hint2: |
+  Tu te souviens de la porte 4 ? Rassembler une masse critique d'archers et d'arbalétriers avant de les envoyer en défense est essentiel pour les garder en vie.
+door10_hint3: |
+  Un total de 4 mines de fer et 2 carrières de pierre tiennent sur ton plateau. Transformer le fer davantage te rapportera de meilleurs profits.
+door10_hint4: |
+  Tu peux caser 3 fermes de blé sur la zone agricole en haut à gauche après avoir abattu les arbres.
+door10_hint5: |
+  Tu commences avec une popularité nettement positive, que tu peux encore augmenter pour les impôts en ajoutant\
+  une ou deux auberges supplémentaires.
+door10_hint6: |
+  Dès que tu as assez d'unités blindées, tu peux prendre le Rat d'assaut et t'étendre un peu vers son côté. Il accumule parfois de l'or, donc l'éliminer en premier t'offrira une belle récompense.
+door10_hint7: |
+  Les murs ne servent que si tu peux assurer leur coût d'entretien.
+door10_hint8: |
+  Contre les troupes de mêlée, il existe d'autres mécaniques de défense que de leur tirer en pleine figure, comme les fosses mortelles ou le brai.

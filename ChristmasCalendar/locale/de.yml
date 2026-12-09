@@ -297,3 +297,34 @@ door09_hint4: |
   Steuern mit extra oder doppelten Rationen lohnen sich wirklich!
 door09_hint5: |
   Den Hügel hinauf anzugreifen gibt dir einen großen Nachteil. Stelle sicher dass du genug Bogenschützen hast um Richards Burg komplett zu umzingeln.
+door10_story: |
+  ## Türchen 10
+
+  ![Übersicht der Karte von Türchen 10](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door10/Door10_preview.jpg)
+
+  Ungläubige! All diese Tiere hinter dem 10. Türchen sind hier um deinen Bergfried zu erobern. Wie du bestimmt mitbekommen hast, hast du den Vorteil des Hügels für die Defensive auf deiner Seite und eine gesunde Wirtschaft bereits am Laufen!
+
+  Die herausforderung wird sein, deine Wirtschaft auszubauen und trotzdem noch genügend Ressourcen für die VErteidigung übrig zu lassen. Bald werden dich die zwei Schweine belagern, aber zunächst musst du dich um Ratte und Schlange kümmern. Immerhin hat das land einiges zu bieten. Vier Flüsse bieten reiches fruchbares Farmland...
+
+  Falls du ihre Armeen außer Sichtweite deiner Burgwälle verscheuchen willst, bedenke: Sie sind schwache Ungläubige! Deine Truppen werden Sie in die Knie zwingen, wenn nicht allein dann mit diesen Hinweisen:
+
+  [Hinweis 1](#hint:door10_hint1) [Hinweis 2](#hint:door10_hint2) [Hinweis 3](#hint:door10_hint3) [Hinweis 4](#hint:door10_hint4) [Hinweis 5](#hint:door10_hint5) [Hinweis 6](#hint:door10_hint6) [Hinweis 7](#hint:door10_hint7) [Hinweis 8](#hint:door10_hint8)
+
+  Viel Spaß und viel Erfolg!\
+  von Krarilotus
+door10_hint1: |
+  Um dich gegen Belagerungsgeräte behaupten zu können, werden zwei große Quadratische Türme mit Ballisten gut den Job erledigen.
+door10_hint2: |
+  Erinnerst du dich an Türchen 4? Schicke nur eine aureichende Menge von Fernkämpfern auf einmal nach vorn, die sich selbst verteidigen können.
+door10_hint3: |
+  4 Eisenminen und 2 Stienbrüche passen auf dein Plateau. Das Eisen weiterzuverarbeiten wirft höhere Profite ab.
+door10_hint4: |
+  Du kannst 3 Weizenfarmen auf das Farmland links platzieren, nachdem die Bäume gefällt wurden.
+door10_hint5: |
+  Du startest mit positiver Beliebtheit, welche du durch 2 Schenken sehr leicht noch weiter erhöhen kannst.
+door10_hint6: |
+  Tötest du die Ratte früh, mit ein paar gepanzerten Einheiten, hast du sofort Zugriff auf die Ressourcen auf ihrer Seite.
+door10_hint7: |
+  Wälle sind nur von Nutzen, wenn du sie auch repariert bekommst.
+door10_hint8: |
+  Pech und Mörderlöcher sind wirklich unterbewertet! (Und billig...)

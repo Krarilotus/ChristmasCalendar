@@ -114,6 +114,18 @@
         "fair-paid-in-bows": "Die Gaukler sind gekommen, um unser Volk zu erfreuen, zum Preis von zwölf Bögen aus unserer Waffenkammer."
       }
     },
+    "door10": {
+      "mission_name": "Türchen 10",
+      "text_description_line_01": "Wir sind in großer Gefahr mein Lord. Diese",
+      "text_description_line_02": "Schweinesoehne haben uns umzingelt, und es gibt",
+      "text_description_line_03": "keine schnelleren Männer als die deinen um uns",
+      "text_description_line_04": "jetzt noch zu beschuetzen. Versuche alles um das",
+      "text_description_line_05": "Land von diesen Blutsaugern zurueckzuerobern.",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Wir sind in großer Gefahr mein Lord. Diese Schweinesoehne haben uns umzingelt, und es gibt keine schnelleren Männer als die deinen um uns jetzt noch zu beschuetzen. Versuche alles um das Land von diesen Blutsaugern zurueckzuerobern. Magst du Feuer? Ich habe dir ein paar Pechgruben aufgebaut!"
+    },
     "door05bonus": {
       "mission_name": "Bonus-Türchen 5",
       "text_description_line_01": "Ratten haben den Huehnerstall heimgesucht!",

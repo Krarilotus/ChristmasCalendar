@@ -297,3 +297,35 @@ door09_hint4: |
   Cobrar impuestos con raciones extra o dobles es una buena forma de arreglar tus ingresos de oro si no quieres vender la mitad de las armas que produces.
 door09_hint5: |
   Atacar cuesta arriba te pone en gran desventaja. Asegúrate de tener suficientes arqueros para compensarla; ¡luego podrás rodear por completo su castillo!
+door10_story: |
+  ## Puerta 10
+
+  ![Vista general del mapa de la puerta 10](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door10/Door10_preview.jpg)
+
+  ¡Infieles! Todos estos animales tras la puerta 10 han venido a arrebatarte tu fortaleza. Como habrás notado, estás en una pequeña colina, en una posición ventajosa para defenderte de todos ellos mientras mantienes una economía sana.
+
+  Resulta que tu castillo ya está levantado en este escenario. Tu reto será defenderlo y ampliarlo cuando haga falta. Pronto notarás que los dos Cerdos, abajo a la izquierda y arriba a la derecha, son tus mayores amenazas. La Serpiente y la Rata también presionan tus murallas con tropas menos acorazadas. Esta tierra tiene mucho que ofrecer, con cuatro ríos que nacen de tu pequeña montaña y fertilizan casi todo el terreno.
+
+  Si quieres que sus ejércitos se quiten de la vista de tus murallas, y de inmediato... ¡Claro que son débiles infieles! Tus fuerzas acabarán poniéndolos de rodillas con estas pistas:
+
+  [Pista 1](#hint:door10_hint1) [Pista 2](#hint:door10_hint2) [Pista 3](#hint:door10_hint3) [Pista 4](#hint:door10_hint4) [Pista 5](#hint:door10_hint5) [Pista 6](#hint:door10_hint6) [Pista 7](#hint:door10_hint7) [Pista 8](#hint:door10_hint8)
+
+  Diviértete y algo de suerte, si la necesitas.\
+  por Krarilotus
+door10_hint1: |
+  Para defenderte de las máquinas de asedio, una gran torre cuadrada en cada esquina entre la Serpiente y ambos Cerdos podrá encargarse de la mayoría usando balistas de torre.
+door10_hint2: |
+  ¿Recuerdas la puerta 4? Reunir una masa crítica de arqueros y ballesteros antes de sacarlos a defender es vital para mantenerlos con vida.
+door10_hint3: |
+  En tu meseta caben un total de 4 minas de hierro y 2 canteras de piedra. Procesar el hierro más allá te dará mayores beneficios.
+door10_hint4: |
+  Puedes encajar 3 granjas de trigo en el terreno agrícola superior izquierdo tras talar los árboles.
+door10_hint5: |
+  Empiezas con una popularidad claramente positiva, que puedes aumentar aún más para cobrar impuestos añadiendo\
+  una o dos posadas más.
+door10_hint6: |
+  Cuando tengas suficientes unidades acorazadas, puedes asaltar a la Rata y expandirte un poco en su dirección. También suele acumular algo de oro, así que matarla primero te dará una buena recompensa.
+door10_hint7: |
+  Las murallas solo sirven si puedes costear su mantenimiento.
+door10_hint8: |
+  Para las tropas cuerpo a cuerpo existen otras mecánicas defensivas aparte de dispararles a la cara, como los fosos mortales o la brea.

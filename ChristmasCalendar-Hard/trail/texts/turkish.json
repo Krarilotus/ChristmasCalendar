@@ -114,6 +114,18 @@
         "fair-paid-in-bows": "Gezici panayır halkımızı neşelendirmeye geldi, bedeli cephaneliğimizden on iki yay oldu."
       }
     },
+    "door10": {
+      "mission_name": "Kapı 10",
+      "text_description_line_01": "Büyük tehlikedeyiz, Lordum! Bu domuz soyları seni",
+      "text_description_line_02": "kuşattı ve seni korumak için senin adamlarından",
+      "text_description_line_03": "daha hızlısı yok. Toprağı bu asalaklardan geri",
+      "text_description_line_04": "almak için her şeyi dene!",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Büyük tehlikedeyiz, Lordum! Bu domuz soyları seni kuşattı ve seni korumak için senin adamlarından daha hızlısı yok. Toprağı bu asalaklardan geri almak için her şeyi dene! Ateşi sever misin? Sana birkaç zift kuyusu kurdum."
+    },
     "door05bonus": {
       "mission_name": "Bonus Kapı 5",
       "text_description_line_01": "Fareler tavuk kümesini bastı!",

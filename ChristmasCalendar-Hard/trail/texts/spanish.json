@@ -114,6 +114,18 @@
         "fair-paid-in-bows": "La feria ambulante ha venido a alegrar a nuestra gente, a costa de doce arcos de nuestra armería."
       }
     },
+    "door10": {
+      "mission_name": "Puerta 10",
+      "text_description_line_01": "¡Estamos en grave peligro, mi señor! Esos hijos de",
+      "text_description_line_02": "cerdo os tienen rodeado y no hay hombres más",
+      "text_description_line_03": "rápidos que los vuestros para protegeros.",
+      "text_description_line_04": "¡Intentadlo todo para recuperar la tierra de esos",
+      "text_description_line_05": "chupópteros!",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "¡Estamos en grave peligro, mi señor! Esos hijos de cerdo os tienen rodeado y no hay hombres más rápidos que los vuestros para protegeros. ¡Intentadlo todo para recuperar la tierra de esos chupópteros! ¿Os gusta el fuego? Os he montado unos cuantos pozos de brea."
+    },
     "door05bonus": {
       "mission_name": "Puerta bonus 5",
       "text_description_line_01": "¡Las ratas han plagado el gallinero!",

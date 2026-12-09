@@ -114,6 +114,18 @@
         "fair-paid-in-bows": "Wędrowna trupa przybyła, by rozweselić nasz lud, za cenę dwunastu łuków z naszej zbrojowni."
       }
     },
+    "door10": {
+      "mission_name": "Drzwi 10",
+      "text_description_line_01": "Jesteśmy w wielkim niebezpieczeństwie, panie! Te",
+      "text_description_line_02": "świńskie syny otoczyły cię, a nikt nie jest",
+      "text_description_line_03": "szybszy od twoich ludzi, by cię ochronić. Zrób",
+      "text_description_line_04": "wszystko, by odebrać ziemię tym pijawkom!",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Jesteśmy w wielkim niebezpieczeństwie, panie! Te świńskie syny otoczyły cię, a nikt nie jest szybszy od twoich ludzi, by cię ochronić. Zrób wszystko, by odebrać ziemię tym pijawkom! Lubisz ogień? Postawiłem ci kilka szybów smoły."
+    },
     "door05bonus": {
       "mission_name": "Bonusowe Drzwi 5",
       "text_description_line_01": "Szczury opanowały kurnik!",

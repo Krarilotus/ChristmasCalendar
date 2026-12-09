@@ -297,3 +297,35 @@ door09_hint4: |
   Ürettiğin silahların yarısını satmak istemiyorsan, fazla ya da çifte erzakla vergi toplamak altın gelirini düzeltmenin iyi bir yoludur.
 door09_hint5: |
   Yokuş yukarı saldırmak seni büyük dezavantaja sokar. Bu dezavantajı telafi edecek kadar okçun olduğundan emin ol; o zaman kalesini tamamen kuşatabilirsin!
+door10_story: |
+  ## Kapı 10
+
+  ![10. kapının haritasına genel bakış](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door10/Door10_preview.jpg)
+
+  Kâfirler! 10. kapının ardındaki tüm bu hayvanlar iç kaleni elinden almaya geldi. Fark etmiş olabileceğin gibi küçük bir tepedesin; sağlıklı bir ekonomi sürdürürken hepsine karşı savunma yapmak için avantajlı bir konumdasın.
+
+  Bu senaryoda kalen zaten kurulu. Görevin onu savunmak ve gerektiğinde genişletmek. Kısa sürede sol alt ve sağ üst köşedeki iki Domuz'un asıl tehdidin olduğunu fark edeceksin. Yılan ve Fare de daha hafif zırhlı birliklerle kale surlarına baskı yapıyor. Küçük dağından doğup neredeyse tüm toprağı verimli kılan dört nehirle bu arazi çok şey sunuyor.
+
+  Ordularının kale surlarının görüş alanından derhal çekilmesini istiyorsan... Elbette, onlar zayıf kâfirler! Kuvvetlerin bu ipuçlarıyla onları eninde sonunda diz çöktürecektir:
+
+  [İpucu 1](#hint:door10_hint1) [İpucu 2](#hint:door10_hint2) [İpucu 3](#hint:door10_hint3) [İpucu 4](#hint:door10_hint4) [İpucu 5](#hint:door10_hint5) [İpucu 6](#hint:door10_hint6) [İpucu 7](#hint:door10_hint7) [İpucu 8](#hint:door10_hint8)
+
+  İyi eğlenceler ve gerekirse biraz da şans.\
+  Krarilotus tarafından
+door10_hint1: |
+  Kuşatma araçlarına karşı savunma yapmak için Yılan ile iki Domuz arasındaki her köşeye kule balistalı birer büyük kare kule dikmek çoğunun icabına bakar.
+door10_hint2: |
+  4\. kapıyı hatırlıyor musun? Okçularını ve arbaletçilerini savunmaya göndermeden önce kritik bir sayıya ulaştırmak, hayatta kalmaları için çok önemlidir.
+door10_hint3: |
+  Platona toplam 4 demir madeni ve 2 taş ocağı sığar. Demiri işleyip ürüne dönüştürmek çok daha yüksek kâr getirir.
+door10_hint4: |
+  Ağaçları kestikten sonra sol üstteki tarım alanına 3 buğday tarlası sığdırabilirsin.
+door10_hint5: |
+  Net olarak pozitif popülerlikle başlıyorsun; vergi için bunu\
+  bir veya iki han daha ekleyerek daha da yükseltebilirsin.
+door10_hint6: |
+  Yeterli zırhlı birliğin olduğunda Fare'ye saldırıp onun yönüne doğru biraz genişleyebilirsin. Ayrıca altın biriktirebiliyor, yani onu ilk öldürmek güzel bir ödül getirir.
+door10_hint7: |
+  Surlar ancak bakım maliyetlerini karşılayabildiğin sürece işe yarar.
+door10_hint8: |
+  Yakın dövüş birlikleri için suratlarına ok atmaktan başka savunma mekanikleri de var; ölüm çukurları veya zift gibi.
