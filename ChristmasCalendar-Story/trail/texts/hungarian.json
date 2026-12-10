@@ -138,6 +138,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Két kígyó fészkelte be magát a házba, és most mindkettő ezt a földet akarja. Micsoda pimaszság! Ez a sziget a tiéd, Uram, de ne feledd: Kígyó-földön csak a Kígyók technológiái állnak rendelkezésedre. Szóval játssz okosan, és marj a megfelelő pillanatban."
     },
+    "door12": {
+      "mission_name": "12. ajtó",
+      "text_description_line_01": "Az északnyugat háborúban áll a délkelettel. Senki",
+      "text_description_line_02": "sem hívott, de már ide tetted a lábad. Mi lenne,",
+      "text_description_line_03": "ha a viszályukat kihasználva mindannyiuk fölött",
+      "text_description_line_04": "uralkodnál? A két Patkány már reggelinek néz!",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Az északnyugat háborúban áll a délkelettel. Senki sem hívott, de már ide tetted a lábad. Mi lenne, ha a viszályukat kihasználva mindannyiuk fölött uralkodnál? Nem lesz könnyű: nyersanyag-bevételnek nyoma sincs... és jaj, a két Patkány már reggelinek néz! Elzárják a piacunk útját a földekhez. Ha termést akarunk, magunknak kell learatnunk. Lisztet legalább vehetünk. Az alapgazdaságod áll, így már csak idő kérdése, hogy elsöpörd őket és meghódítsd ezt a földet, igaz, hűbéruram? Kegyetlen kezed győzelemre és dicsőségre visz!"
+    },
     "door05bonus": {
       "mission_name": "Bónusz 5. ajtó",
       "text_description_line_01": "Patkányok lepték el a tyúkólat!",

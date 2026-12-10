@@ -352,3 +352,35 @@ door11_hint4: |
   Nachdem du die Wirtschaft beider Schlangen geschwächt hast, brauchst du genug Waffenproduktion, um mit ihren Bogenschützen mitzuhalten.
 door11_hint5: |
   Mit 5-10 Katapulten kannst du eine der Schlangen stark dezimieren und auf einer Seite die Oberhand gewinnen. Dadurch werden die Ressourcen dort deutlich einfacher nutzbar.
+door12_story: |
+  ## Türchen 12
+
+  ![Übersicht der Karte von Türchen 12](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door12/Door12_preview.jpg)
+
+  Falls dir Türchen 7 bekannt vorkommt: ja, hier prügeln sich wieder zwei Parteien. Diesmal stehst du nur noch ungünstiger da. Natürlich.
+
+  Direkt neben dir sitzen zwei **Ratten**, die dich bereits als Snack eingeplant haben. Weiter rechts unten lauert die [**Schlange**](#color:#005555). **Sheriff** und das [**Schwein**](#color:#800080) bilden zusammen mit der Schlange und der [**Ratte**](#color:#6d4100) eine Partei. Abgesehen von dieser Ratte gehören alle Lords auf deiner Flussseite zur Gegenseite. [**Philipp**](#color:#0000ff) oben links nimmt gleich die ganze Ecke für sich, bescheiden wie immer.
+
+  Das gute Farmland liegt in der Mitte, also genau da, wo man es nicht einfach in Ruhe benutzen kann. Immerhin hast du einen Markt, und den wirst du melken müssen. Schau dir Vorschau und Startgebäude gut an, bevor die Ratten anklopfen.
+
+  [Hinweis 1](#hint:door12_hint1) [Hinweis 2](#hint:door12_hint2) [Hinweis 3](#hint:door12_hint3) [Hinweis 4](#hint:door12_hint4) [Hinweis 5](#hint:door12_hint5) [Hinweis 6](#hint:door12_hint6) [Hinweis 7](#hint:door12_hint7) [Hinweis 8](#hint:door12_hint8) [Hinweis 9](#hint:door12_hint9)
+
+  von Krarilotus
+door12_hint1: |
+  Leg dich nicht mit den Schießscharten der Ratten an. Falls du es noch nicht bemerkt hast: Die schummeln eindeutig. Am besten meidest du diese Frechheit einfach.
+door12_hint2: |
+  Wer ist der größte Lord? Wenn du die Ratten in dieser Liste überholst, bekommst du von Schlange und Philipp deutlich weniger Druck.
+door12_hint3: |
+  Deinen Startstein investierst du am besten in eine geschlossene Burg und einen großen Turm mit Turmballiste gegen Belagerungsgeräte.
+door12_hint4: |
+  Wenn du regelmäßig Holz, Eisen, Mehl und Bier kaufst, bleibt deine Wirtschaft am Laufen. Falls du mehr brauchst, baue mehr Produktionsgebäude.
+door12_hint5: |
+  Mit -5 Angstfaktor wird die Weiterverarbeitung von Mehl und Eisen sicher profitabel.
+door12_hint6: |
+  Da deine Bevölkerung in der kleinen Burg konzentriert ist, bringt eine weitere Kapelle bereits +2 Religion. Vielleicht arbeiten die gequälten Priester einfach schneller.
+door12_hint7: |
+  Du kannst Stein sparen, indem du nur die komplett zerstörte Mauer reparierst und dafür niedrige Mauern nutzt.
+door12_hint8: |
+  Torhaus und Türme lassen sich für Stein recyceln. Vielleicht gibt es noch mehr Gebäude, die abgerissen nützlicher sind als in Betrieb.
+door12_hint9: |
+  Wenn du dir eine Kathedrale leisten kannst, helfen Mönche gegen Bodentruppen, während du Schwerter und Rüstungen mit Gewinn verkaufst.

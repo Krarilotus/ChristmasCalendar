@@ -353,3 +353,35 @@ door11_hint4: |
   Tras mermar las economías de ambas Serpientes, asegúrate de tener suficiente producción de armas para mantener el ritmo de su reclutamiento de arqueros.
 door11_hint5: |
   Puedes usar entre 5 y 10 catapultas para diezmar a una Serpiente y ganar ventaja en un flanco. Eso hace mucho más fácil apoderarte de los recursos cercanos.
+door12_story: |
+  ## Puerta 12
+
+  ![Vista general del mapa de la puerta 12](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door12/Door12_preview.jpg)
+
+  Lo primero que notas al mirar el mapa de hoy es su parecido con la puerta 7. Dos bandos se enfrentan entre sí y te atrapan en su fuego cruzado.
+
+  Justo a tu lado hay dos **Ratas** que sin duda te consideran una víctima fácil. Más lejos, abajo a la derecha, está la [**Serpiente**](#color:#005555). El **Sheriff** y el [**Cerdo**](#color:#800080) forman bando junto con la Serpiente y la [**Rata**](#color:#6d4100). Aparte de esa Rata, todos los demás señores de tu lado del río forman el bando contrario. [**Felipe**](#color:#0000ff), arriba a la izquierda, reclama toda la esquina como suya.
+
+  Casi toda la tierra de cultivo está en el centro del mapa, dejándote sin apenas acceso natural a recursos. Eso sí, tienes un mercado y, vaya si lo vas a aprovechar. Empiezas ya defendiendo ataques de ambas Ratas, así que mira bien la vista previa y los edificios que ya tienes levantados.
+
+  [Pista 1](#hint:door12_hint1) [Pista 2](#hint:door12_hint2) [Pista 3](#hint:door12_hint3) [Pista 4](#hint:door12_hint4) [Pista 5](#hint:door12_hint5) [Pista 6](#hint:door12_hint6) [Pista 7](#hint:door12_hint7) [Pista 8](#hint:door12_hint8) [Pista 9](#hint:door12_hint9)
+
+  por Krarilotus
+door12_hint1: |
+  No te metas con las aspilleras de las Ratas: hacen trampas seguro. La mejor forma de lidiar con sus tácticas descaradas es evitarlas.
+door12_hint2: |
+  ¿Quién es el mayor Señor? Si superas a las Ratas en esa lista, la Serpiente y Felipe te presionarán mucho menos.
+door12_hint3: |
+  Tu piedra inicial se invierte mejor cerrando el castillo y levantando una gran torre con balista contra las máquinas de asedio.
+door12_hint4: |
+  Comprar madera, hierro, harina y cerveza constantemente mantendrá tu economía en marcha. Si necesitas más ingresos, levanta más edificios de producción.
+door12_hint5: |
+  Un factor de miedo de -5 te garantizará beneficios al procesar harina y hierro.
+door12_hint6: |
+  Como tu población está reunida dentro de tu pequeño castillo, una capilla más ya te da +2 de religión. Quizá los sacerdotes torturados simplemente trabajan más rápido.
+door12_hint7: |
+  Puedes ahorrar piedra reparando solo la muralla que ya está completamente derribada, y usando muro bajo para ello.
+door12_hint8: |
+  Puedes reciclar la casa de la puerta y las torres para obtener más piedra. Puede que otros edificios también sean más útiles demolidos que en funcionamiento.
+door12_hint9: |
+  Si puedes permitirte una catedral, los monjes pueden contener a las tropas terrestres mientras vendes espadas y armaduras con beneficio.

@@ -138,6 +138,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Zwei Schlangen haben sich im Haus eingenistet und tun jetzt so, als gehöre ihnen die ganze Insel. Frechheit, mein Lord! Das hier ist Euer Land. Leider gelten im Gebiet der Schlangen nur die Technologien, die diese Kriechtiere selbst beherrschen. Also: schlau spielen, zubeißen, zurückholen."
     },
+    "door12": {
+      "mission_name": "Türchen 12",
+      "text_description_line_01": "Nordwesten und Südosten prügeln sich bereits, und",
+      "text_description_line_02": "niemand hat Euch eingeladen. Perfekt. Mischt Euch",
+      "text_description_line_03": "ein, nutzt das Chaos und nehmt Euch am Ende alles.",
+      "text_description_line_04": "Die zwei Ratten nebenan halten Euch schon für",
+      "text_description_line_05": "Frühstück.",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Der Nordwesten liegt mit dem Südosten im Krieg. Niemand hat nach Euch gefragt, doch nun habt Ihr dieses Land ebenfalls betreten. Vielleicht lässt sich ihr Konflikt nutzen, um sie alle zu beherrschen? Einfach wird das nicht, denn offensichtliche Ressourceneinnahmen habt Ihr kaum... und oh nein, beide Ratten haben Euch bereits als leichtes Opfer für ihre Angriffe ausgewählt! Sie blockieren unserem Markt den Weg zu den Feldern. Wollen wir Ernte, müssen wir sie selbst einfahren. Immerhin können wir Mehl kaufen. Ihr habt eine gute Grundwirtschaft errichtet, also ist es nur eine Frage der Zeit, bis Ihr sie überwältigt und dieses Land erobert, nicht wahr, mein Lehnsherr? Eure grausame Hand führt zu Sieg und Ruhm!"
+    },
     "door05bonus": {
       "mission_name": "Bonus-Türchen 5",
       "text_description_line_01": "Ratten haben den Huehnerstall heimgesucht!",

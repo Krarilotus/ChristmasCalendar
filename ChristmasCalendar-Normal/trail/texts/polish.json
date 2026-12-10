@@ -138,6 +138,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Dwa węże zagnieździły się w domu i oba chcą tej ziemi dla siebie. Co za tupet! Ta wyspa jest twoja, panie, ale pamiętaj: na terytorium Węża masz tylko technologie Węży. Graj więc sprytnie i ukąś we właściwej chwili."
     },
+    "door12": {
+      "mission_name": "Drzwi 12",
+      "text_description_line_01": "Północny zachód walczy z południowym wschodem.",
+      "text_description_line_02": "Nikt cię nie zapraszał, ale postawiłeś stopę na",
+      "text_description_line_03": "tej ziemi. Może wykorzystasz ich konflikt, by",
+      "text_description_line_04": "rządzić wszystkimi? Oba Szczury już widzą w tobie",
+      "text_description_line_05": "śniadanie!",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Północny zachód walczy z południowym wschodem. Nikt cię nie zapraszał, ale postawiłeś stopę na tej ziemi. Może wykorzystasz ich konflikt, by rządzić wszystkimi? Łatwo nie będzie: nie widać żadnego źródła surowców... a, niech to, oba Szczury już widzą w tobie śniadanie! Blokują drogę z naszego targu na pola. Jeśli chcemy plonów, sami musimy je zebrać. Przynajmniej mąkę można kupić. Podstawy gospodarki już masz, więc to tylko kwestia czasu, aż ich zmiażdżysz i podbijesz tę ziemię, prawda, mój suwerenie? Twa okrutna ręka poprowadzi cię do zwycięstwa i chwały!"
+    },
     "door05bonus": {
       "mission_name": "Bonusowe Drzwi 5",
       "text_description_line_01": "Szczury opanowały kurnik!",

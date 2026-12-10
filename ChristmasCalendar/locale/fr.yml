@@ -353,3 +353,35 @@ door11_hint4: |
   Après avoir affaibli l'économie des deux Serpents, assure-toi d'avoir une production d'armes suffisante pour suivre leur rythme de recrutement d'archers.
 door11_hint5: |
   Tu peux utiliser 5 à 10 catapultes pour décimer l'un des Serpents et prendre l'avantage d'un côté. Cela rend les ressources voisines bien plus faciles à capturer.
+door12_story: |
+  ## Porte 12
+
+  ![Vue d'ensemble de la carte de la porte 12](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door12/Door12_preview.jpg)
+
+  La première chose que tu remarques en observant la carte du jour, c'est sa ressemblance avec la porte 7. Deux camps s'affrontent et tu es pris dans leurs tirs croisés.
+
+  Juste à côté de toi se trouvent deux **Rats**, qui te prennent clairement pour une proie facile. Plus loin en bas à droite se cache un [**Serpent**](#color:#005555). Le **Shérif** et le [**Porc**](#color:#800080) font équipe avec le Serpent et le [**Rat**](#color:#6d4100). À part ce Rat, tous les autres seigneurs de ton côté de la rivière forment le camp adverse. [**Philippe**](#color:#0000ff), en haut à gauche, s'accapare tout le coin pour lui seul.
+
+  L'essentiel des terres arables se trouve au centre de la carte, ne te laissant presque aucun accès naturel aux ressources. Tu as quand même un marché, et bon sang, tu vas en profiter. Tu démarres déjà en train de repousser les attaques des deux Rats, alors regarde bien l'aperçu et les bâtiments déjà mis en place pour toi.
+
+  [Indice 1](#hint:door12_hint1) [Indice 2](#hint:door12_hint2) [Indice 3](#hint:door12_hint3) [Indice 4](#hint:door12_hint4) [Indice 5](#hint:door12_hint5) [Indice 6](#hint:door12_hint6) [Indice 7](#hint:door12_hint7) [Indice 8](#hint:door12_hint8) [Indice 9](#hint:door12_hint9)
+
+  par Krarilotus
+door12_hint1: |
+  Ne joue pas avec les meurtrières des Rats : ils trichent clairement. Le meilleur moyen de gérer leur tactique effrontée, c'est encore de les éviter.
+door12_hint2: |
+  Qui est le plus grand Seigneur ? Si tu dépasses les Rats dans ce classement, le Serpent et Philippe te mettront beaucoup moins de pression.
+door12_hint3: |
+  Ta pierre de départ sera mieux investie pour fermer ton château et bâtir une grande tour équipée d'une baliste contre les engins de siège.
+door12_hint4: |
+  Acheter régulièrement du bois, du fer, de la farine et de la bière maintiendra ton économie à flot. Si tu as besoin de plus de revenus, construis davantage de bâtiments de production.
+door12_hint5: |
+  Un facteur de peur de -5 te garantira de dégager du profit en transformant la farine et le fer.
+door12_hint6: |
+  Comme ta population est regroupée à l'intérieur de ton petit château, une chapelle supplémentaire rapporte déjà +2 en religion. Peut-être que des prêtres torturés travaillent tout simplement plus vite.
+door12_hint7: |
+  Tu peux économiser de la pierre en ne réparant que le mur déjà complètement détruit, et en utilisant des murets bas pour cela.
+door12_hint8: |
+  Tu peux recycler la porte et les tours pour récupérer plus de pierre. Certains autres bâtiments sont peut-être aussi plus utiles démolis qu'en activité.
+door12_hint9: |
+  Si tu peux t'offrir une cathédrale, les moines peuvent repousser les troupes terrestres pendant que tu vends des épées et des armures à profit.

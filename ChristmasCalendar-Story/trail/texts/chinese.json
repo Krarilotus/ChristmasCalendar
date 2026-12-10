@@ -138,6 +138,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "两条蛇钻进了家里，现在都想把这片土地据为己有。好大的胆子！大人，这座岛是您的，但请记住：在蛇的地盘上，您只能使用蛇掌握的科技。所以要聪明地玩，看准时机狠狠咬一口。"
     },
+    "door12": {
+      "mission_name": "第12扇门",
+      "text_description_line_01": "西北与东南正在交战。没人请你来，可你也踏上了这片",
+      "text_description_line_02": "土地。何不利用他们的冲突，把他们统统收入麾下？两",
+      "text_description_line_03": "只老鼠早就把你当成了早餐！",
+      "text_description_line_04": "",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "西北与东南正在交战。没人请你来，可你也踏上了这片土地。何不利用他们的冲突，把他们统统收入麾下？这可不容易：你看不到任何资源收入……哎呀，两只老鼠早就把你当成了早餐！他们切断了我们市场通往农田的路。想要收成，就得自己去收割。至少面粉还能买到。你已经打好了经济基础，打垮他们、征服这片土地只是时间问题，对吧，我的主公？您那残酷的手将带您走向胜利与荣耀！"
+    },
     "door05bonus": {
       "mission_name": "奖励第5扇门",
       "text_description_line_01": "老鼠把鸡窝给祸害了！在这场“小三鸡”支线任务里，",

@@ -353,3 +353,35 @@ door11_hint4: |
   Miután meggyengítetted mindkét Kígyó gazdaságát, gondoskodj elegendő fegyvergyártásról, hogy tartani tudd a lépést az íjásztoborzásukkal.
 door11_hint5: |
   5–10 katapulttal alaposan megtizedelheted az egyik Kígyót, és fölénybe kerülhetsz az egyik oldalon. Így a közeli nyersanyagokat sokkal könnyebb lesz elvenni.
+door12_story: |
+  ## 12. ajtó
+
+  ![A(z) 12. ajtó térképének áttekintése](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door12/Door12_preview.jpg)
+
+  Az első dolog, ami feltűnik a mai pályán, a hasonlósága a 7. ajtóhoz. Két fél csatázik egymással, te pedig a kereszttüzükbe kerültél.
+
+  Közvetlenül melletted két **Patkány** ül, akik egyértelműen könnyű prédának néznek. Távolabb, jobbra lent lapul egy [**Kígyó**](#color:#005555). **Seriff** és a [**Disznó**](#color:#800080) egy csapatot alkot a Kígyóval és a [**Patkánnyal**](#color:#6d4100). Ezt a Patkányt leszámítva a folyó te oldaladon lévő többi lord az ellenfél táborához tartozik. [**Fülöp**](#color:#0000ff) a bal felső sarokban az egész sarkot magának követeli.
+
+  A legtöbb termőföld a pálya közepén fekszik, így alig van természetes hozzáférésed nyersanyagokhoz. Viszont van piacod — és még szép, hogy ki fogod használni! Már a kezdéskor mindkét Patkány támadását vered vissza, úgyhogy alaposan nézd meg az előnézetet és a már felállított épületeidet.
+
+  [Tipp 1](#hint:door12_hint1) [Tipp 2](#hint:door12_hint2) [Tipp 3](#hint:door12_hint3) [Tipp 4](#hint:door12_hint4) [Tipp 5](#hint:door12_hint5) [Tipp 6](#hint:door12_hint6) [Tipp 7](#hint:door12_hint7) [Tipp 8](#hint:door12_hint8) [Tipp 9](#hint:door12_hint9)
+
+  készítette: Krarilotus
+door12_hint1: |
+  Ne kezdj ki a Patkányok lőréseivel — egyértelműen csalnak. A pimasz taktikájuk ellen a legjobb, ha egyszerűen elkerülöd őket.
+door12_hint2: |
+  Ki a legnagyobb lord? Ha megelőzöd a Patkányokat ezen a listán, a Kígyó és Fülöp sokkal kevésbé fog szorongatni.
+door12_hint3: |
+  A kezdő kövedet legjobban a várad bezárásába és egy nagy, toronyballisztás toronyba fektetheted az ostromgépek ellen.
+door12_hint4: |
+  A fa, vas, liszt és sör folyamatos vásárlása mozgásban tartja a gazdaságodat. Ha több bevételre van szükséged, építs több termelőépületet.
+door12_hint5: |
+  A -5 félelemfaktor garantálja a profitot a liszt és a vas feldolgozásánál.
+door12_hint6: |
+  Mivel a népességed a kis váradon belül összpontosul, egyetlen további kápolna máris +2 vallást ad. Talán a megkínzott papok egyszerűen gyorsabban dolgoznak.
+door12_hint7: |
+  Spórolhatsz a kővel, ha csak a már teljesen lerombolt falat javítod ki, és alacsony falat használsz hozzá.
+door12_hint8: |
+  A kapuházat és a tornyokat lebonthatod további kőért. Más épületek is hasznosabbak lehetnek lebontva, mint működés közben.
+door12_hint9: |
+  Ha megengedhetsz magadnak egy katedrálist, a szerzetesek fel tudják tartóztatni a földi csapatokat, miközben kardokat és páncélokat adsz el nyereséggel.

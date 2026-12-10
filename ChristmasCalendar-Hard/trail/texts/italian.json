@@ -138,6 +138,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Due serpi si sono infilate in casa e ora vogliono entrambe questa terra. Che faccia tosta! Quest'isola è vostra, mio signore, ma ricordate: nel territorio del Serpente avete solo le tecnologie dei Serpenti. Quindi giocate d'astuzia e mordete al momento giusto."
     },
+    "door12": {
+      "mission_name": "Porta 12",
+      "text_description_line_01": "Il nord-ovest è in guerra con il sud-est. Nessuno",
+      "text_description_line_02": "ti ha invitato, ma ormai hai messo piede qui. E se",
+      "text_description_line_03": "sfruttassi il loro conflitto per dominarli tutti?",
+      "text_description_line_04": "I due Ratti ti vedono già come la loro colazione!",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Il nord-ovest è in guerra con il sud-est. Nessuno ti ha invitato, ma ormai hai messo piede qui. E se sfruttassi il loro conflitto per dominarli tutti? Non sarà facile: non hai entrate di risorse in vista... e, oh no, i due Ratti ti vedono già come la loro colazione! Bloccano la strada del nostro mercato verso i campi. Se vogliamo un raccolto, dovremo mieterlo da soli. Almeno la farina si può comprare. La tua economia di base regge: ormai è solo questione di tempo prima di travolgerli e conquistare questa terra, vero, mio signore? La tua mano crudele ti porterà alla vittoria e alla gloria!"
+    },
     "door05bonus": {
       "mission_name": "Porta bonus 5",
       "text_description_line_01": "I ratti hanno infestato il pollaio!",

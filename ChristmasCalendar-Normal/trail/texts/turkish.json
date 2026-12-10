@@ -138,6 +138,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "İki yılan eve yerleşti ve şimdi ikisi de bu toprağı istiyor. Ne cüret! Bu ada senin, Lordum, ama unutma: Yılan topraklarında yalnızca Yılanların teknolojileri elinde. O yüzden akıllıca oyna ve doğru anda sok."
     },
+    "door12": {
+      "mission_name": "Kapı 12",
+      "text_description_line_01": "Kuzeybatı, güneydoğu ile savaşta. Kimse seni",
+      "text_description_line_02": "çağırmadı, ama sen de bu topraklara ayak bastın.",
+      "text_description_line_03": "Çatışmalarını kendi yararına kullanıp hepsine",
+      "text_description_line_04": "hükmetsene? İki Fare de seni çoktan kahvaltılık",
+      "text_description_line_05": "sandı!",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Kuzeybatı, güneydoğu ile savaşta. Kimse seni çağırmadı, ama sen de bu topraklara ayak bastın. Çatışmalarını kendi yararına kullanıp hepsine hükmetsene? Kolay olmayacak: görünürde hiçbir kaynak gelirin yok... ve eyvah, iki Fare de seni çoktan kahvaltılık sandı! Pazarımızın tarlalara giden yolunu kesiyorlar. Ürün istiyorsak kendimiz hasat etmeliyiz. En azından un satın alabiliriz. Temel ekonomin kurulu, yani onları ezip bu toprakları fethetmen artık an meselesi, değil mi efendim? Zalim elin seni zafere ve şana götürecek!"
+    },
     "door05bonus": {
       "mission_name": "Bonus Kapı 5",
       "text_description_line_01": "Fareler tavuk kümesini bastı!",

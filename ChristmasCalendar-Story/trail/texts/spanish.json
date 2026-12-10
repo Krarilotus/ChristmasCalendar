@@ -138,6 +138,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Dos serpientes se han metido en casa y ahora las dos quieren esta tierra. ¡Qué descaro! Esta isla es vuestra, mi señor, pero no olvidéis que en territorio de la Serpiente solo tenéis las tecnologías de las Serpientes. Así que jugad con astucia y morded en el momento justo."
     },
+    "door12": {
+      "mission_name": "Puerta 12",
+      "text_description_line_01": "El noroeste está en guerra con el sureste. Nadie",
+      "text_description_line_02": "te ha llamado, pero ya has pisado esta tierra. ¿Y",
+      "text_description_line_03": "si aprovechas su conflicto para gobernarlos a",
+      "text_description_line_04": "todos? ¡Las dos Ratas ya te ven como su desayuno!",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "El noroeste está en guerra con el sureste. Nadie te ha llamado, pero ya has pisado esta tierra. ¿Y si aprovechas su conflicto para gobernarlos a todos? No será fácil: no tienes ninguna fuente de recursos a la vista... y, oh no, ¡las dos Ratas ya te ven como su desayuno! Cortan el camino de nuestro mercado a los campos. Si queremos cosechas, tendremos que recogerlas nosotros. Al menos podemos comprar harina. Ya tienes una buena economía básica, así que solo es cuestión de tiempo que los arrolles y conquistes esta tierra, ¿verdad, mi señor? ¡Tu mano cruel te llevará a la victoria y a la gloria!"
+    },
     "door05bonus": {
       "mission_name": "Puerta bonus 5",
       "text_description_line_01": "¡Las ratas han plagado el gallinero!",

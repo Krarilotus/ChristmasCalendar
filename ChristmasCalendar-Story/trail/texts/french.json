@@ -138,6 +138,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Deux serpents se sont installés dans la maison, et chacun veut cette terre pour lui. Quel culot ! Cette île est à vous, Sire, mais n'oubliez pas : en territoire Serpent, vous n'avez droit qu'aux technologies des Serpents. Alors jouez finement, et mordez au bon moment."
     },
+    "door12": {
+      "mission_name": "Porte 12",
+      "text_description_line_01": "Le Nord-Ouest est en guerre contre le Sud-Est.",
+      "text_description_line_02": "Personne ne vous a invité, mais vous voilà sur ces",
+      "text_description_line_03": "terres. Et si vous profitiez de leur conflit pour",
+      "text_description_line_04": "régner sur tous ? Les deux Rats vous prennent déjà",
+      "text_description_line_05": "pour leur petit-déjeuner !",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Le Nord-Ouest est en guerre contre le Sud-Est. Personne ne vous a invité, mais vous voilà sur ces terres. Et si vous profitiez de leur conflit pour régner sur tous ? Pas simple : vous n'avez aucun revenu de ressources en vue... et, oh non, les deux Rats vous prennent déjà pour leur petit-déjeuner ! Ils coupent la route de notre marché vers les champs. Si nous voulons des récoltes, il faudra les faire nous-mêmes. On peut au moins acheter de la farine. Votre économie de base tient debout : ce n'est plus qu'une question de temps avant de les submerger et de conquérir ces terres, n'est-ce pas, mon suzerain ? Votre main cruelle vous mènera à la victoire et à la gloire !"
+    },
     "door05bonus": {
       "mission_name": "Porte bonus 5",
       "text_description_line_01": "Les rats ont envahi le poulailler !",
