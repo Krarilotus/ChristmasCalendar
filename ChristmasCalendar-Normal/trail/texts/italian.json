@@ -126,6 +126,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Siamo in grave pericolo, mio signore! Quei figli di porci vi hanno circondato e non ci sono uomini più veloci dei vostri a proteggervi. Tentate di tutto per riprendervi la terra da questi succhiasangue! Vi piace il fuoco? Vi ho preparato qualche pozzo di pece."
     },
+    "door11": {
+      "mission_name": "Porta 11",
+      "text_description_line_01": "Due serpi si sono infilate in casa e ora vogliono",
+      "text_description_line_02": "entrambe questa terra. Che faccia tosta!",
+      "text_description_line_03": "Quest'isola è vostra, mio signore, ma nel",
+      "text_description_line_04": "territorio del Serpente avete solo le tecnologie",
+      "text_description_line_05": "dei Serpenti.",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Due serpi si sono infilate in casa e ora vogliono entrambe questa terra. Che faccia tosta! Quest'isola è vostra, mio signore, ma ricordate: nel territorio del Serpente avete solo le tecnologie dei Serpenti. Quindi giocate d'astuzia e mordete al momento giusto."
+    },
     "door05bonus": {
       "mission_name": "Porta bonus 5",
       "text_description_line_01": "I ratti hanno infestato il pollaio!",

@@ -126,6 +126,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Jesteśmy w wielkim niebezpieczeństwie, panie! Te świńskie syny otoczyły cię, a nikt nie jest szybszy od twoich ludzi, by cię ochronić. Zrób wszystko, by odebrać ziemię tym pijawkom! Lubisz ogień? Postawiłem ci kilka szybów smoły."
     },
+    "door11": {
+      "mission_name": "Drzwi 11",
+      "text_description_line_01": "Dwa węże zagnieździły się w domu i oba chcą tej",
+      "text_description_line_02": "ziemi dla siebie. Co za tupet! Ta wyspa jest",
+      "text_description_line_03": "twoja, panie, ale na terytorium Węża masz tylko",
+      "text_description_line_04": "technologie Węży.",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Dwa węże zagnieździły się w domu i oba chcą tej ziemi dla siebie. Co za tupet! Ta wyspa jest twoja, panie, ale pamiętaj: na terytorium Węża masz tylko technologie Węży. Graj więc sprytnie i ukąś we właściwej chwili."
+    },
     "door05bonus": {
       "mission_name": "Bonusowe Drzwi 5",
       "text_description_line_01": "Szczury opanowały kurnik!",

@@ -126,6 +126,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Nagy veszélyben vagyunk, Uram! Ezek a disznók fattyai körbekerítettek, és nincsenek gyorsabb emberek a tieidnél, hogy megvédjenek. Tégy meg mindent, hogy visszaszerezd a földet ezektől a vérszívóktól! Szereted a tüzet? Építettem neked néhány szurokkutat."
     },
+    "door11": {
+      "mission_name": "11. ajtó",
+      "text_description_line_01": "Két kígyó fészkelte be magát a házba, és most",
+      "text_description_line_02": "mindkettő ezt a földet akarja. Micsoda pimaszság!",
+      "text_description_line_03": "Ez a sziget a tiéd, Uram, de Kígyó-földön csak a",
+      "text_description_line_04": "Kígyók technológiái állnak rendelkezésedre.",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Két kígyó fészkelte be magát a házba, és most mindkettő ezt a földet akarja. Micsoda pimaszság! Ez a sziget a tiéd, Uram, de ne feledd: Kígyó-földön csak a Kígyók technológiái állnak rendelkezésedre. Szóval játssz okosan, és marj a megfelelő pillanatban."
+    },
     "door05bonus": {
       "mission_name": "Bónusz 5. ajtó",
       "text_description_line_01": "Patkányok lepték el a tyúkólat!",

@@ -126,6 +126,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Nous sommes en grand danger, Sire ! Ces fils de porcs vous ont encerclé et personne n'est plus rapide que vos hommes pour vous protéger. Tentez tout pour reprendre vos terres à ces sangsues ! Vous aimez le feu ? Je vous ai installé quelques derricks de poix."
     },
+    "door11": {
+      "mission_name": "Porte 11",
+      "text_description_line_01": "Deux serpents se sont installés dans la maison, et",
+      "text_description_line_02": "chacun veut cette terre pour lui. Quel culot !",
+      "text_description_line_03": "Cette île est à vous, Sire, mais en territoire",
+      "text_description_line_04": "Serpent, vous n'avez droit qu'aux technologies des",
+      "text_description_line_05": "Serpents.",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Deux serpents se sont installés dans la maison, et chacun veut cette terre pour lui. Quel culot ! Cette île est à vous, Sire, mais n'oubliez pas : en territoire Serpent, vous n'avez droit qu'aux technologies des Serpents. Alors jouez finement, et mordez au bon moment."
+    },
     "door05bonus": {
       "mission_name": "Porte bonus 5",
       "text_description_line_01": "Les rats ont envahi le poulailler !",

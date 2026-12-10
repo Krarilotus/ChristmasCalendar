@@ -1,7 +1,7 @@
 name: ChristmasCalendar-Settings
 display-name: "A Crusader's Christmas: Settings"
 author: Krarilotus, Monsterfish
-version: 1.0.19
+version: 1.0.20
 type: plugin
 game: [SHCE==1.41]
 tags: [scenarios]
@@ -9,13 +9,13 @@ dependencies:
   ucp2-legacy: ^2.15.5
   graphicsApiReplacer: ^1.3.0
   startResources: ^1.0.3
-  custom-skirmish-trails: ^1.6.3
+  custom-skirmish-trails: ^1.6.4
   custom-hotkeys: =1.0.0
   smooth-zoom: =1.0.6
   map-render: =1.0.0
   map-weather: =1.0.0
-  ConqueringChristmas: =1.0.4
-  full-minimap: ^1.0.0
+  ConqueringChristmas: =1.0.5
+  full-minimap: ^1.0.2
   smarter-walls: =1.0.26
   improved-siegeengines: =1.0.40
   interface-visual-fixes: =1.0.1
@@ -26,7 +26,7 @@ dependencies:
   outpost-control: =1.0.23
   smarter-buildings: =1.0.15
   smarter-gatehouses: =1.0.12
-  smarter-pathing: =1.0.7
+  smarter-pathing: =1.0.8
   smarter-recruits: =1.0.15
   custom-projectiles: =1.8.22
   automarket: =1.1.1

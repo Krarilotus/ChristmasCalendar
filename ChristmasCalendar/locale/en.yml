@@ -329,3 +329,27 @@ door10_hint7: |
   Walls are only good if you can maintain their upkeep costs.
 door10_hint8: |
   For melee troops there are other defense mechanics besides shooting them in the face, like killing pits or pitch.
+door11_story: |
+  ## Door 11
+
+  ![Overview of the map of door 11](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door11/Door11_preview.jpg)
+
+  Once upon a time... wait, what? We are here for door 11 of the calendar.
+
+  Here you go, playing like a snake. In this scenario you will face two other Snakes. The hill to your left is claimed by [**Snake**](#color:#6d4100), with a typical S-shaped castle. To your right is another hill, claimed by [**Snake**](#color:#614706). His castle is formed by two separate snake-shaped walls, protected by archers on walls and towers.
+
+  If you do not act smart, you will soon struggle to keep up with their archer production. Here are some clues to withstand the pressure:
+
+  [Hint 1](#hint:door11_hint1) [Hint 2](#hint:door11_hint2) [Hint 3](#hint:door11_hint3) [Hint 4](#hint:door11_hint4) [Hint 5](#hint:door11_hint5)
+
+  by Krarilotus
+door11_hint1: |
+  You will lose if you fight on all fronts at once. Find the magical spot where you can protect yourself without taking too many losses.
+door11_hint2: |
+  You might not have noticed it, but you have some slaves up your sleeve. They are currently running towards the [**Snake**](#color:#6d4100)’s quarries.
+door11_hint3: |
+  You have an assassin, which you can use to kill crucial parts of the [**Snake**](#color:#6d4100)’s economy.
+door11_hint4: |
+  After reducing both Snakes’ economies, make sure you have enough weapon production to keep up with their archer production.
+door11_hint5: |
+  You can use 5-10 catapults to decimate one Snake and gain the upper hand on one side. That makes nearby resources much easier to take.

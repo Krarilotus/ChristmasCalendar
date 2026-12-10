@@ -126,6 +126,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Wir sind in großer Gefahr mein Lord. Diese Schweinesoehne haben uns umzingelt, und es gibt keine schnelleren Männer als die deinen um uns jetzt noch zu beschuetzen. Versuche alles um das Land von diesen Blutsaugern zurueckzuerobern. Magst du Feuer? Ich habe dir ein paar Pechgruben aufgebaut!"
     },
+    "door11": {
+      "mission_name": "Türchen 11",
+      "text_description_line_01": "Zwei Schlangen haben sich im Haus eingenistet und",
+      "text_description_line_02": "tun jetzt so, als gehöre ihnen die ganze Insel.",
+      "text_description_line_03": "Frechheit, mein Lord! Das hier ist Euer Land.",
+      "text_description_line_04": "Leider gelten im Gebiet der Schlangen nur die",
+      "text_description_line_05": "Technologien, die diese Kriechtiere selbst",
+      "text_description_line_06": "beherrschen.",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Zwei Schlangen haben sich im Haus eingenistet und tun jetzt so, als gehöre ihnen die ganze Insel. Frechheit, mein Lord! Das hier ist Euer Land. Leider gelten im Gebiet der Schlangen nur die Technologien, die diese Kriechtiere selbst beherrschen. Also: schlau spielen, zubeißen, zurückholen."
+    },
     "door05bonus": {
       "mission_name": "Bonus-Türchen 5",
       "text_description_line_01": "Ratten haben den Huehnerstall heimgesucht!",

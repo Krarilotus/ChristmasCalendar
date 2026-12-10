@@ -329,3 +329,27 @@ door10_hint7: |
   A falak csak akkor jók, ha állni tudod a fenntartási költségeiket.
 door10_hint8: |
   A közelharci csapatok ellen az arcukba lövöldözésen kívül más védelmi mechanikák is léteznek, mint például a csapdaveremek vagy az olaj.
+door11_story: |
+  ## 11. ajtó
+
+  ![A(z) 11. ajtó térképének áttekintése](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door11/Door11_preview.jpg)
+
+  Egyszer volt, hol nem volt... várjunk csak, mi? A naptár 11. ajtajánál járunk.
+
+  Tessék, most te játszol kígyóként. Ebben a küldetésben két másik Kígyóval kerülsz szembe. A bal oldali dombot a [**Kígyó**](#color:#6d4100) foglalta el tipikus S alakú várával. Jobbra egy másik domb emelkedik, amelyet a [**Kígyó**](#color:#614706) ural. Az ő várát két különálló, kígyó alakú fal alkotja, amelyeket falakon és tornyokon álló íjászok védenek.
+
+  Ha nem játszol okosan, hamarosan nem tudsz majd lépést tartani az íjásztermelésükkel. Íme néhány támpont, hogy bírd a nyomást:
+
+  [Tipp 1](#hint:door11_hint1) [Tipp 2](#hint:door11_hint2) [Tipp 3](#hint:door11_hint3) [Tipp 4](#hint:door11_hint4) [Tipp 5](#hint:door11_hint5)
+
+  készítette: Krarilotus
+door11_hint1: |
+  Vesztesz, ha minden fronton egyszerre harcolsz. Találd meg azt a mágikus pontot, ahol túl nagy veszteségek nélkül meg tudod védeni magad.
+door11_hint2: |
+  Talán észre sem vetted, de van pár rabszolga a tarsolyodban. Épp a [**Kígyó**](#color:#6d4100) kőfejtői felé futnak.
+door11_hint3: |
+  Van egy orgyilkosod, akivel elpusztíthatod a [**Kígyó**](#color:#6d4100) gazdaságának kulcsfontosságú részeit.
+door11_hint4: |
+  Miután meggyengítetted mindkét Kígyó gazdaságát, gondoskodj elegendő fegyvergyártásról, hogy tartani tudd a lépést az íjásztoborzásukkal.
+door11_hint5: |
+  5–10 katapulttal alaposan megtizedelheted az egyik Kígyót, és fölénybe kerülhetsz az egyik oldalon. Így a közeli nyersanyagokat sokkal könnyebb lesz elvenni.

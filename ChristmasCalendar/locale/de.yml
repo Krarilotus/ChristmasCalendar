@@ -328,3 +328,27 @@ door10_hint7: |
   Wälle sind nur von Nutzen, wenn du sie auch repariert bekommst.
 door10_hint8: |
   Pech und Mörderlöcher sind wirklich unterbewertet! (Und billig...)
+door11_story: |
+  ## Türchen 11
+
+  ![Übersicht der Karte von Türchen 11](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door11/Door11_preview.jpg)
+
+  Es war einmal... Moment, falsches Märchen. Hinter Türchen 11 zischt es.
+
+  Diesmal musst du selbst ein bisschen Schlange spielen: lauern, zubeißen, wieder verschwinden. Leider hatten zwei echte Exemplare dieselbe Idee. Links gehört der Hügel der [**Schlange**](#color:#6d4100), samt klassischer S-Burg. Rechts hat sich die [**Schlange**](#color:#614706) breitgemacht und ihre Mauern mit Bogenschützen vollgestopft.
+
+  Wenn du einfach frontal draufrennst, wirst du zur Zielscheibe mit Lordtitel. Spiel es clever, sonst produzieren die Schlangen dich in Grund und Boden:
+
+  [Hinweis 1](#hint:door11_hint1) [Hinweis 2](#hint:door11_hint2) [Hinweis 3](#hint:door11_hint3) [Hinweis 4](#hint:door11_hint4) [Hinweis 5](#hint:door11_hint5)
+
+  von Krarilotus
+door11_hint1: |
+  Du verlierst, wenn du an allen Fronten gleichzeitig Held spielst. Such dir lieber den einen schönen Dreckspunkt, an dem du viel aushältst und wenig bezahlst.
+door11_hint2: |
+  Vielleicht hast du es übersehen: Du hast ein paar Sklaven im Ärmel. Die laufen bereits zu den Steinbrüchen der [**Schlange**](#color:#6d4100). Nett von ihnen.
+door11_hint3: |
+  Du besitzt einen Assassinen, mit dem du wichtige Teile der Wirtschaft der [**Schlange**](#color:#6d4100) ausschalten kannst.
+door11_hint4: |
+  Nachdem du die Wirtschaft beider Schlangen geschwächt hast, brauchst du genug Waffenproduktion, um mit ihren Bogenschützen mitzuhalten.
+door11_hint5: |
+  Mit 5-10 Katapulten kannst du eine der Schlangen stark dezimieren und auf einer Seite die Oberhand gewinnen. Dadurch werden die Ressourcen dort deutlich einfacher nutzbar.

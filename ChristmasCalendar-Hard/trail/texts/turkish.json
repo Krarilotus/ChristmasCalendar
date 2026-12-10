@@ -126,6 +126,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Büyük tehlikedeyiz, Lordum! Bu domuz soyları seni kuşattı ve seni korumak için senin adamlarından daha hızlısı yok. Toprağı bu asalaklardan geri almak için her şeyi dene! Ateşi sever misin? Sana birkaç zift kuyusu kurdum."
     },
+    "door11": {
+      "mission_name": "Kapı 11",
+      "text_description_line_01": "İki yılan eve yerleşti ve şimdi ikisi de bu",
+      "text_description_line_02": "toprağı istiyor. Ne cüret! Bu ada senin, Lordum,",
+      "text_description_line_03": "ama Yılan topraklarında yalnızca Yılanların",
+      "text_description_line_04": "teknolojileri elinde.",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "İki yılan eve yerleşti ve şimdi ikisi de bu toprağı istiyor. Ne cüret! Bu ada senin, Lordum, ama unutma: Yılan topraklarında yalnızca Yılanların teknolojileri elinde. O yüzden akıllıca oyna ve doğru anda sok."
+    },
     "door05bonus": {
       "mission_name": "Bonus Kapı 5",
       "text_description_line_01": "Fareler tavuk kümesini bastı!",
