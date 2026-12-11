@@ -1,0 +1,178 @@
+{
+  "trail_title": "Il Natale del crociato",
+  "trail_summary": "Una porta al giorno, dal 1º dicembre",
+  "mission_locked_text": "Questa porta si apre il {date}.",
+  "missions": {
+    "door01": {
+      "mission_name": "Porta 1",
+      "text_description_line_01": "Saladino e l'Emiro sono in guerra da secoli.",
+      "text_description_line_02": "Saladino ha preso il sopravvento: ha convinto",
+      "text_description_line_03": "quasi tutti i signori della Terra dei Fiumi a",
+      "text_description_line_04": "combattere per lui. È ora di chiudere questa",
+      "text_description_line_05": "guerra, riprendere il tuo mastio e far fuori quel",
+      "text_description_line_06": "vecchio ricco e crudele una volta per tutte!",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Saladino e l'Emiro sono in guerra da secoli. Saladino ha preso il sopravvento, perché ha convinto quasi tutti i signori della Terra dei Fiumi a combattere per lui. Lo scorso Natale, mentre eri in visita dall'Emiro, il conte Doubletongue, detto «il Serpente», ti ha tradito e ha raso al suolo il tuo castello. Sei l'ultimo amico rimasto all'Emiro, ma le sue scorte si esauriscono... non potrà ospitarti per sempre. Ha radunato qualche truppa e te ne ha affidato il comando. Combatti e riconquista delle terre nell'estremo est. Se accetti, forse avrai l'occasione di far fuori quel Serpente dalla lingua biforcuta. Dev'essere stato l'oro scintillante di Saladino a metterlo contro di te... È ora di chiudere questa guerra, riprendere il tuo mastio e far fuori quel vecchio ricco e crudele una volta per tutte!"
+    },
+    "door02": {
+      "mission_name": "Porta 2",
+      "text_description_line_01": "Lo Sceriffo ti ha invitato a una partita. Due",
+      "text_description_line_02": "Sultani ti sovrastano dalle alture, uno per lato,",
+      "text_description_line_03": "e un unico corridoio tra le montagne porta al suo",
+      "text_description_line_04": "castello, l'unica via da cui i nemici possono",
+      "text_description_line_05": "raggiungerti. Sei arrivato a piedi nudi e con",
+      "text_description_line_06": "un'economia nuda e cruda. Svelto, esci dalla",
+      "text_description_line_07": "sabbia prima che i serpenti mordano, e verso",
+      "text_description_line_08": "l'oasi!",
+      "scenario_briefing": "Lo Sceriffo ti ha invitato a una partita. Vista dall'alto, questa piccola terra sembra semplice. Due Sultani ti sovrastano dalle alture, uno per lato, e un unico corridoio tra le montagne porta al castello dello Sceriffo. È anche l'unica via da cui i nemici possono raggiungerti, e sembrano pronti a colpire da un momento all'altro. Sei arrivato a piedi nudi e con un'economia nuda e cruda. Svelto, esci dalla sabbia prima che i serpenti mordano, e datti una mossa verso l'oasi!"
+    },
+    "door03": {
+      "mission_name": "Porta 3",
+      "text_description_line_01": "Queste bestie (e Federico) si sono prese il",
+      "text_description_line_02": "territorio e hanno rapito i nostri migliori",
+      "text_description_line_03": "artigiani. Ci servono tutti prima di affrontare il",
+      "text_description_line_04": "Lupo. Eliminali per riavere i tuoi operai. Non",
+      "text_description_line_05": "puoi più costruire mura né torri.",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Queste bestie (e Federico) si sono prese il territorio e hanno rapito i nostri migliori artigiani: il Serpente ha i nostri conciatori, il Ratto ha imprigionato i nostri tornitori di picche, il Maiale tortura i nostri fabbri e Federico si è preso i nostri armaioli. Ci servono tutti prima di affrontare il Lupo. Quindi alza le chiappe ed eliminali per riavere i tuoi operai! Ma attento: non puoi più costruire mura né torri e gli ingegneri si contano sulle dita di una mano. Non puoi nemmeno comprare o vendere armi. Arrangiati con quello che hai!"
+    },
+    "door04": {
+      "mission_name": "Porta 4",
+      "text_description_line_01": "Sudici assassini si nascondono dietro la quarta",
+      "text_description_line_02": "porta. Arrivano da ogni lato. Stai all'erta prima",
+      "text_description_line_03": "che vengano a prendere il tuo signore... Tienilo",
+      "text_description_line_04": "d'occhio e riportalo sano e salvo nel suo mastio,",
+      "text_description_line_05": "dove deve stare!",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Sudici assassini si nascondono dietro la quarta porta. Arrivano da ogni lato. Stai all'erta prima che vengano a prendere il tuo signore... e a proposito, il tuo signore è appena tornato dal suo viaggio nel continente occidentale. È rimasto colpito da quanto sia facile trovare mercenari. Ora vuole comprare gente e farne schiavi lui stesso. Tienilo d'occhio e riportalo sano e salvo nel suo mastio, dove deve stare! Ah, e un'altra cosa: siamo quasi senza pietra..."
+    },
+    "door05": {
+      "mission_name": "Porta 5",
+      "text_description_line_01": "Sei in una situazione esplosiva. Federico ha",
+      "text_description_line_02": "devastato i tuoi luoghi di reclutamento e quasi",
+      "text_description_line_03": "tutti si nascondono sotto il letto: solo poche",
+      "text_description_line_04": "anime coraggiose firmano ancora con te. Gestisci",
+      "text_description_line_05": "quei maiali perché difendano, razzino e",
+      "text_description_line_06": "attacchino al posto tuo.",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Sei in una situazione esplosiva. Federico ha devastato i tuoi luoghi di reclutamento e quasi tutti si nascondono sotto il letto: solo poche anime coraggiose firmano ancora con te. Con solo un piccolo esercito tuo, devi gestire quei maiali perché difendano, razzino e attacchino al posto tuo, fornendo loro i rifornimenti necessari. Abbi cura delle tue truppe e gioca d'astuzia!"
+    },
+    "door06": {
+      "mission_name": "Porta 6",
+      "text_description_line_01": "Finalmente Saladino è morto. Sotto il suo mastio",
+      "text_description_line_02": "trovi un grande forziere con incisa una lista",
+      "text_description_line_03": "magica di nomi. Qualche giorno dopo raggiungi una",
+      "text_description_line_04": "valle tra i monti. Accidenti! Una trappola... Il",
+      "text_description_line_05": "Ratto ti sbarra la strada. Riuscirai a superare il",
+      "text_description_line_06": "Rattino e prendere il villaggio abbandonato a",
+      "text_description_line_07": "ovest?",
+      "text_description_line_08": "",
+      "scenario_briefing": "Finalmente Saladino è morto. Un battito di ciglia e il vecchio non c'era più. Ma che cos'è questo? Sotto il suo mastio, un grande forziere con incisa una lista magica di nomi. In fondo lo sai: hai combinato un guaio. Saladino era sotto il controllo di qualche forza... e prima che tu te ne accorga, un incantesimo ti costringe a portarne avanti l'eredità. Ma come? Non sai nemmeno aprire il forziere! Con i tuoi fedeli parti alla ricerca dei figli di Saladino: forse loro sanno aprire questa scatola magica. Qualche giorno dopo raggiungi una valle tra i monti, con i figli poco più avanti. Accidenti! Una trappola... Il Ratto ti sbarra la strada. Lui e il Maiale obbediscono al potente Lupo, che avrà saputo della caduta di Saladino e vuole le sue terre. Riuscirai a superare il Rattino e prendere il villaggio abbandonato a ovest? Alle armi!"
+    },
+    "door07": {
+      "mission_name": "Porta 7",
+      "text_description_line_01": "In questa terra selvaggia il mercato è chiuso per",
+      "text_description_line_02": "la guerra tra signori arabi ed europei. È la tua",
+      "text_description_line_03": "occasione: da terzo incomodo, mettili gli uni",
+      "text_description_line_04": "contro gli altri e prenditi la vittoria.",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "In questa terra selvaggia il mercato è chiuso per la guerra tra signori arabi ed europei. È la tua occasione: da terzo incomodo, mettili gli uni contro gli altri e prenditi la vittoria. Per tramare contro di loro, fatti notare il meno possibile. Prima o poi si rivolteranno contro di te: riuscirai a rimandarlo il più a lungo possibile? E come affronterai la scarsità di merci? Bilancia consumi e produzione e conquista il trono. Buona fortuna, mio signore!"
+    },
+    "door08": {
+      "mission_name": "Porta 8",
+      "text_description_line_01": "Tu e Filippo siete arrivati sui vostri possenti",
+      "text_description_line_02": "cavalli, ma senza macchine d'assedio né contratto",
+      "text_description_line_03": "per i mercenari. Ora vi divide una banda di membri",
+      "text_description_line_04": "ubriachi e furiosi della XBox Gang. Riesci ad",
+      "text_description_line_05": "aiutare il tuo amico con qualche merce e intanto",
+      "text_description_line_06": "tenere testa da solo a quei pugili ubriachi?",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Tu e Filippo siete arrivati sui vostri possenti cavalli, ma senza macchine d'assedio né contratto per i mercenari. Che sfortuna: lungo la strada vi siete separati, e ora vi divide una banda di membri ubriachi e furiosi della XBox Gang. Riesci ad aiutare il tuo amico con qualche merce e intanto tenere testa da solo a quei pugili ubriachi? Buona fortuna, ti servirà!"
+    },
+    "door09": {
+      "mission_name": "Porta 9",
+      "text_description_line_01": "Oggi affronti Riccardo insieme al tuo alleato: il",
+      "text_description_line_02": "Ratto. Condividiamo le sue tecnologie, quindi",
+      "text_description_line_03": "dovrai vincere questa battaglia solo con lancieri",
+      "text_description_line_04": "e arcieri.",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Dai villaggi giungono voci: una fiera itinerante ci farà visita non appena la nostra armeria custodirà tre dozzine di archi, e il Ratto ha promesso di mandarci i suoi arcieri e lancieri prima dell'estate. Una città che cresce attira pretendenti e sciocchi, quindi aspettati un matrimonio e un giullare, e una fortezza al sicuro dietro le sue mura mette la gente in vena di altre nozze. Sorveglia il granaio quando le mele si accumulano, attento al fuoco quando la città si affolla, e ricorda che un campo pieno di morti fa nascere la peste. Oggi affronti Riccardo insieme al tuo alleato: il Ratto. Frena, giovanotto! Il patto tecnologico con il Ratto ci lega le mani. Condividiamo le sue tecnologie, quindi dovrai vincere questa battaglia solo con lancieri e arcieri. Lascia che sia il Ratto a far appassire Riccardo, e sarai ricompensato.",
+      "events": {
+        "fair-paid-in-bows": "La fiera itinerante è arrivata per rallegrare la nostra gente, al prezzo di dodici archi della nostra armeria."
+      }
+    },
+    "door10": {
+      "mission_name": "Porta 10",
+      "text_description_line_01": "Siamo in grave pericolo, mio signore! Quei figli",
+      "text_description_line_02": "di porci vi hanno circondato e non ci sono uomini",
+      "text_description_line_03": "più veloci dei vostri a proteggervi. Tentate di",
+      "text_description_line_04": "tutto per riprendervi la terra da questi",
+      "text_description_line_05": "succhiasangue!",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Siamo in grave pericolo, mio signore! Quei figli di porci vi hanno circondato e non ci sono uomini più veloci dei vostri a proteggervi. Tentate di tutto per riprendervi la terra da questi succhiasangue! Vi piace il fuoco? Vi ho preparato qualche pozzo di pece."
+    },
+    "door11": {
+      "mission_name": "Porta 11",
+      "text_description_line_01": "Due serpi si sono infilate in casa e ora vogliono",
+      "text_description_line_02": "entrambe questa terra. Che faccia tosta!",
+      "text_description_line_03": "Quest'isola è vostra, mio signore, ma nel",
+      "text_description_line_04": "territorio del Serpente avete solo le tecnologie",
+      "text_description_line_05": "dei Serpenti.",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Due serpi si sono infilate in casa e ora vogliono entrambe questa terra. Che faccia tosta! Quest'isola è vostra, mio signore, ma ricordate: nel territorio del Serpente avete solo le tecnologie dei Serpenti. Quindi giocate d'astuzia e mordete al momento giusto."
+    },
+    "door12": {
+      "mission_name": "Porta 12",
+      "text_description_line_01": "Il nord-ovest è in guerra con il sud-est. Nessuno",
+      "text_description_line_02": "ti ha invitato, ma ormai hai messo piede qui. E se",
+      "text_description_line_03": "sfruttassi il loro conflitto per dominarli tutti?",
+      "text_description_line_04": "I due Ratti ti vedono già come la loro colazione!",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Il nord-ovest è in guerra con il sud-est. Nessuno ti ha invitato, ma ormai hai messo piede qui. E se sfruttassi il loro conflitto per dominarli tutti? Non sarà facile: non hai entrate di risorse in vista... e, oh no, i due Ratti ti vedono già come la loro colazione! Bloccano la strada del nostro mercato verso i campi. Se vogliamo un raccolto, dovremo mieterlo da soli. Almeno la farina si può comprare. La tua economia di base regge: ormai è solo questione di tempo prima di travolgerli e conquistare questa terra, vero, mio signore? La tua mano crudele ti porterà alla vittoria e alla gloria!"
+    },
+    "door05bonus": {
+      "mission_name": "Porta bonus 5",
+      "text_description_line_01": "I ratti hanno infestato il pollaio!",
+      "text_description_line_02": "In questa missione «pollastrella extra» puoi",
+      "text_description_line_03": "salvare l'ultima gallina: uccidi il Ratto.",
+      "text_description_line_04": "Occhio, i tuoi uomini sono contati e non c'è",
+      "text_description_line_05": "mastio! Mostra il lato migliore, tira fuori",
+      "text_description_line_06": "il rasoio e spunta quei peli pubici:",
+      "text_description_line_07": "è ora di fare gli uomini!",
+      "text_description_line_08": "",
+      "scenario_briefing": "Il pollaio è stato infestato dai ratti! E visto che sei in questa missione «pollastrella extra», puoi salvare l'unica gallina rimasta: uccidi il Ratto. Ma stai attento, hai solo uomini limitati. E niente mastio! Quindi mostra il tuo lato migliore, tira fuori il rasoio e spunta quei peli pubici: è ora di fare gli uomini!"
+    },
+    "door08bonus": {
+      "mission_name": "Porta bonus 8",
+      "text_description_line_01": "Filippo è salvo e la XBox Gang sconfitta!",
+      "text_description_line_02": "Ti ha mandato a sud, a una festa, ma il",
+      "text_description_line_03": "villaggio è in rovina: la sua ultima gallina",
+      "text_description_line_04": "è stata rubata, e lo Sceriffo, il Califfo e",
+      "text_description_line_05": "il Ratto la arrostiranno. Niente reclute:",
+      "text_description_line_06": "solo i paesani e i tuoi uomini possono",
+      "text_description_line_07": "riprendere la gallina e battere i tre signori.",
+      "text_description_line_08": "Per fortuna sono tutti ammassati alla festa...",
+      "scenario_briefing": "Bene, bene, bene: hai davvero salvato Filippo e sconfitto la XBox Gang. Lui però ti ha mandato a sud, dove a quanto pare si tiene una festa. Appena arrivi, trovi un piccolo villaggio in rovina. La sua ultima gallina è stata rubata per la festa, e lo Sceriffo, il Califfo e il Ratto la arrostiranno, se non aiuti. Ora sanno che sei qui, quindi è meglio darsi una mossa: anche stavolta niente nuove reclute. Tutto ciò che resta al villaggio e i tuoi uomini sono a tua disposizione per riprendere la gallina e sconfiggere questi tre signori. Per tua fortuna sono tutti ammassati sul luogo della festa, quindi forse ti basta solo arrivarci..."
+    }
+  }
+}

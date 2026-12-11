@@ -1,0 +1,36 @@
+{
+  "$schema": "https://github.com/gynt/ucp-extension-custom-skirmish-trails/resources/mission.schema.json",
+  "format": 1,
+  "map_name": "Door02",
+  "mission_name": "Door 2",
+  "mission_type": "skirmish_scenario",
+  "difficulty_scaling": "none",
+  "scenario_player_name": "profile",
+  "text_description": [
+    "The Sheriff has invited you to a match. Two",
+    "Sultans tower over you on either side, and one",
+    "corridor through the mountains leads to his",
+    "castle, the only way your enemies can reach you.",
+    "You came with bare feet and a bare economy. Hurry,",
+    "get out of the sands before the serpents bite, and",
+    "get rolling to the oasis!",
+    ""
+  ],
+  "scenario_briefing": "The Sheriff has invited you to a match. From above, this tiny land looks simple. Two Sultans tower over you on either side, and a single corridor through the mountains leads to the Sheriff's castle. It is also the only way your enemies can reach you, and they look ready to strike at any moment. You came with bare feet and the bare minimum of an economy. Hurry, get out of the sands before the serpents bite, and get rolling to the oasis!",
+  "unit_limit": {
+    "formula": {
+      "base": 9900,
+      "offset": 40
+    }
+  },
+  "players": [
+    {}
+  ],
+  "icon": {
+    "available": 5,
+    "won": 6
+  },
+  "buildable": {
+    "hunters_post": 1
+  }
+}

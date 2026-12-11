@@ -1,0 +1,178 @@
+{
+  "trail_title": "A keresztes karácsonya",
+  "trail_summary": "Naponta egy ajtó, december 1-jétől",
+  "mission_locked_text": "Ez az ajtó ekkor nyílik: {date}.",
+  "missions": {
+    "door01": {
+      "mission_name": "1. ajtó",
+      "text_description_line_01": "Szaladin és az Emír ősidők óta háborúzik. Szaladin",
+      "text_description_line_02": "került fölénybe: a Folyóvidék urainak többségét",
+      "text_description_line_03": "maga mellé állította. Ideje véget vetni a",
+      "text_description_line_04": "háborúnak, visszaszerezni a váradat, és egyszer s",
+      "text_description_line_05": "mindenkorra leszámolni ezzel a kegyetlen gazdag",
+      "text_description_line_06": "vénnel!",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Szaladin és az Emír ősidők óta háborúzik. Szaladin került fölénybe, mert a Folyóvidék urainak többségét maga mellé állította. Tavaly karácsonykor, amikor az Emírnél vendégeskedtél, Doubletongue gróf, a „Kígyó” elárult, és a földdel tette egyenlővé a váradat. Te vagy az Emír utolsó barátja, de fogynak a készletei... nem adhat neked örökké menedéket. Összegyűjtött néhány csapatot, és rád bízta a parancsnokságot. Harcolj, és szerezz magadnak földet a távoli keleten. Ha vállalod, talán alkalmad nyílik végezni ezzel a kétszínű Kígyóval. Biztosan Szaladin csillogó aranya fordította ellened... Ideje véget vetni a háborúnak, visszaszerezni a váradat, és egyszer s mindenkorra leszámolni ezzel a kegyetlen gazdag vénnel!"
+    },
+    "door02": {
+      "mission_name": "2. ajtó",
+      "text_description_line_01": "A Seriff meghívott egy meccsre. Jobbról és balról",
+      "text_description_line_02": "egy-egy Szultán magasodik föléd, a hegyeken át",
+      "text_description_line_03": "pedig egyetlen szoros vezet a várához, az egyetlen",
+      "text_description_line_04": "út, amelyen az ellenségeid elérhetnek. Mezítláb",
+      "text_description_line_05": "érkeztél, a gazdaságod is csupasz. Siess, tűnj el",
+      "text_description_line_06": "a homokból, mielőtt megmarnak a kígyók, és irány",
+      "text_description_line_07": "az oázis!",
+      "text_description_line_08": "",
+      "scenario_briefing": "A Seriff meghívott egy meccsre. Felülről nézve ez a kis föld egyszerűnek tűnik. Jobbról és balról egy-egy Szultán magasodik föléd, a hegyeken át pedig egyetlen szoros vezet a Seriff várához. Ez az egyetlen út, amelyen az ellenségeid elérhetnek, és úgy tűnik, bármelyik pillanatban lecsaphatnak. Mezítláb érkeztél, a gazdaságod pedig a puszta minimum. Siess, tűnj el a homokból, mielőtt megmarnak a kígyók, és húzz bele, irány az oázis!"
+    },
+    "door03": {
+      "mission_name": "3. ajtó",
+      "text_description_line_01": "Ezek az állatok (meg Frigyes) elfoglalták a",
+      "text_description_line_02": "területet, és elrabolták legjobb mestereinket.",
+      "text_description_line_03": "Mindegyikükre szükségünk van, mielőtt a Farkas elé",
+      "text_description_line_04": "állunk. Végezz velük, hogy visszakapd a",
+      "text_description_line_05": "munkásaidat! Új falat és tornyot sem építhetsz.",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Ezek az állatok (meg Frigyes) elfoglalták a területet, és elrabolták legjobb mestereinket: a Kígyónál vannak a tímárok, a Patkány bezárta a csukaesztergályosokat, a Disznó a kovácsokat kínozza, Frigyes pedig elhurcolta a páncélkovácsokat. Mindegyikükre szükségünk van, mielőtt a Farkas elé állunk. Szóval mozgasd már a hátsód, és végezz velük, hogy visszakapd a munkásaidat! De vigyázz: új falat és tornyot nem építhetsz, mérnököd pedig alig van. Fegyvert sem vehetsz és nem is adhatsz el. Hozd ki a legtöbbet abból, amid van!"
+    },
+    "door04": {
+      "mission_name": "4. ajtó",
+      "text_description_line_01": "Mocskos orgyilkosok lapulnak a negyedik ajtó",
+      "text_description_line_02": "mögött. Minden irányból jönnek. Légy résen,",
+      "text_description_line_03": "mielőtt az urad nyomába erednek... Tartsd szemmel,",
+      "text_description_line_04": "és kísérd épségben vissza a várába, ahová",
+      "text_description_line_05": "tartozik!",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Mocskos orgyilkosok lapulnak a negyedik ajtó mögött. Minden irányból jönnek. Légy résen, mielőtt az urad nyomába erednek... apropó, az urad épp most tért vissza a nyugati kontinensen tett útjáról. Megdöbbentette, milyen könnyű ott zsoldost szerezni. Most ő maga akar embereket venni és rabszolgasorba hajtani. Tartsd szemmel, és kísérd épségben vissza a várába, ahová tartozik! Ja, és még valami: fogytán a kövünk..."
+    },
+    "door05": {
+      "mission_name": "5. ajtó",
+      "text_description_line_01": "Robbanékony helyzetbe kerültél. Frigyes lerombolta",
+      "text_description_line_02": "a toborzóhelyeidet, és most senki sem akar hozzád",
+      "text_description_line_03": "szegődni, na jó, csak pár lándzsával vagy íjjal",
+      "text_description_line_04": "fürge bandita! Neked kell irányítanod a disznókat,",
+      "text_description_line_05": "hogy helyetted védekezzenek, portyázzanak és",
+      "text_description_line_06": "támadjanak.",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Robbanékony helyzetbe kerültél. Frigyes lerombolta a toborzóhelyeidet, és most senki sem akar hozzád szegődni, na jó, senki, csak néhány lándzsával vagy íjjal fürge bandita! Mivel saját sereget alig toborozhatsz, neked kell irányítanod a disznókat, hogy helyetted védekezzenek, portyázzanak és támadjanak, és el kell látnod őket mindennel, ami kell. Vigyázz az utolsó csapataidra és játssz okosan, mert ez nem lesz sétagalopp!"
+    },
+    "door06": {
+      "mission_name": "6. ajtó",
+      "text_description_line_01": "Szaladin végre halott. A vára alatt egy nagy",
+      "text_description_line_02": "széfet találsz, rajta egy varázslatos névsorral.",
+      "text_description_line_03": "Néhány nappal később egy völgybe érsz a hegyek",
+      "text_description_line_04": "mélyén. A mindenit! Csapda... A Patkány elállja az",
+      "text_description_line_05": "utad. Talán valahogy kicselezheted a Patkánykát,",
+      "text_description_line_06": "és elfoglalhatod a nyugati elhagyott falut?",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Szaladin végre halott. Egy pislantás, és az öreg már nem is volt. De mi ez? A vára alatt egy nagy széf, rajta varázslatos névsor. Legbelül tudod: ezt elszúrtad. Szaladin valamilyen erő hatalmában volt... és mire észbe kapsz, egy varázslat kényszerít, hogy folytasd az örökségét. De hogyan? Még a széfet sem tudod kinyitni! Hűséges embereiddel elindulsz Szaladin fiai után: talán ők tudják, hogyan nyílik ez a varázsláda. Néhány nappal később egy völgybe érsz a hegyek mélyén, a fiúk nyomában. A mindenit! Csapda... A Patkány elállja az utad. Ő és a Disznó a hatalmas Farkasnak engedelmeskednek, aki bizonyára hallott Szaladin bukásáról, és a földjeire pályázik. Talán valahogy kicselezheted a Patkánykát, és elfoglalhatod a nyugati elhagyott falut? Harcra!"
+    },
+    "door07": {
+      "mission_name": "7. ajtó",
+      "text_description_line_01": "Ezen a vad földön bezárt a piac az arab és az",
+      "text_description_line_02": "európai urak háborúja miatt. Itt a lehetőség:",
+      "text_description_line_03": "harmadik félként játszd ki őket egymás ellen, és",
+      "text_description_line_04": "arasd le a győzelmet!",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Ezen a vad földön bezárt a piac az arab és az európai urak háborúja miatt. Itt a lehetőség: harmadik félként játszd ki őket egymás ellen, és arasd le a győzelmet! Mialatt ellenük szövetkezel, maradj a lehető legkevésbé feltűnő. Előbb-utóbb ellened fordulnak: meddig tudod ezt halogatni? És hogyan birkózol meg az áruhiánnyal? Hozd egyensúlyba a fogyasztást és a termelést, és szerezd meg a trónt. Sok sikert, Uram!"
+    },
+    "door08": {
+      "mission_name": "8. ajtó",
+      "text_description_line_01": "Fülöppel hatalmas lovaitokon érkeztetek ide, de",
+      "text_description_line_02": "ostromgépek és zsoldosszerződés nélkül. Most egy",
+      "text_description_line_03": "csapat részeg, dühös XBox Gang-tag választ el",
+      "text_description_line_04": "titeket. Tudsz segíteni a cimborádnak némi áruval,",
+      "text_description_line_05": "miközben magad is helytállsz a részeg bokszolókkal",
+      "text_description_line_06": "szemben?",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Fülöppel hatalmas lovaitokon érkeztetek ide, de ostromgépek és zsoldosszerződés nélkül. Pech: útközben elszakadtatok egymástól, és most egy csapat részeg, dühös XBox Gang-tag választ el titeket. Tudsz segíteni a cimborádnak némi áruval, miközben magad is helytállsz a részeg bokszolókkal szemben? Sok szerencsét, szükséged lesz rá!"
+    },
+    "door09": {
+      "mission_name": "9. ajtó",
+      "text_description_line_01": "Ma Richárd ellen harcolsz a szövetségeseddel, a",
+      "text_description_line_02": "Patkánnyal. Közös a technológiánk, így ezt a",
+      "text_description_line_03": "csatát csak lándzsásokkal és íjászokkal nyerheted",
+      "text_description_line_04": "meg.",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "A falusiak arról suttognak, ami eljön. A vándorvásár olyan várost keres, amelynek fegyverraktárában három tucat íj van. Az almáskertek másfél évente megbetegszenek, bármit teszünk, de a falak mögött biztonságban álló fellegvár lakodalmas kedvre deríti a népet. Ha a város növekszik, egy udvari bolond jön, hogy kinevessen minket, és a tűz megtalálja a zsúfolt várost. A tolvajok almával teli magtárra fenik a fogukat, az erdő elrohad, ha a farakás túl nagyra nő, és a halottakkal teli mező pestist szül. Ma Richárd ellen harcolsz a szövetségeseddel, a Patkánnyal. Lassan a testtel, ifjonc! A Patkánnyal kötött technológiai paktum megköti a kezünket. Közös a technológiánk, így ezt a csatát csak lándzsásokkal és íjászokkal nyerheted meg. Hagyd, hogy a Patkány sorvassza el Richárdot, és jutalmad nem marad el.",
+      "events": {
+        "fair-paid-in-bows": "Megérkezett a vándorvásár, hogy felvidítsa népünket, tizenkét íj árán a fegyverraktárunkból."
+      }
+    },
+    "door10": {
+      "mission_name": "10. ajtó",
+      "text_description_line_01": "Nagy veszélyben vagyunk, Uram! Ezek a disznók",
+      "text_description_line_02": "fattyai körbekerítettek, és nincsenek gyorsabb",
+      "text_description_line_03": "emberek a tieidnél, hogy megvédjenek. Tégy meg",
+      "text_description_line_04": "mindent, hogy visszaszerezd a földet ezektől a",
+      "text_description_line_05": "vérszívóktól!",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Nagy veszélyben vagyunk, Uram! Ezek a disznók fattyai körbekerítettek, és nincsenek gyorsabb emberek a tieidnél, hogy megvédjenek. Tégy meg mindent, hogy visszaszerezd a földet ezektől a vérszívóktól! Szereted a tüzet? Építettem neked néhány szurokkutat."
+    },
+    "door11": {
+      "mission_name": "11. ajtó",
+      "text_description_line_01": "Két kígyó fészkelte be magát a házba, és most",
+      "text_description_line_02": "mindkettő ezt a földet akarja. Micsoda pimaszság!",
+      "text_description_line_03": "Ez a sziget a tiéd, Uram, de Kígyó-földön csak a",
+      "text_description_line_04": "Kígyók technológiái állnak rendelkezésedre.",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Két kígyó fészkelte be magát a házba, és most mindkettő ezt a földet akarja. Micsoda pimaszság! Ez a sziget a tiéd, Uram, de ne feledd: Kígyó-földön csak a Kígyók technológiái állnak rendelkezésedre. Szóval játssz okosan, és marj a megfelelő pillanatban."
+    },
+    "door12": {
+      "mission_name": "12. ajtó",
+      "text_description_line_01": "Az északnyugat háborúban áll a délkelettel. Senki",
+      "text_description_line_02": "sem hívott, de már ide tetted a lábad. Mi lenne,",
+      "text_description_line_03": "ha a viszályukat kihasználva mindannyiuk fölött",
+      "text_description_line_04": "uralkodnál? A két Patkány már reggelinek néz!",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Az északnyugat háborúban áll a délkelettel. Senki sem hívott, de már ide tetted a lábad. Mi lenne, ha a viszályukat kihasználva mindannyiuk fölött uralkodnál? Nem lesz könnyű: nyersanyag-bevételnek nyoma sincs... és jaj, a két Patkány már reggelinek néz! Elzárják a piacunk útját a földekhez. Ha termést akarunk, magunknak kell learatnunk. Lisztet legalább vehetünk. Az alapgazdaságod áll, így már csak idő kérdése, hogy elsöpörd őket és meghódítsd ezt a földet, igaz, hűbéruram? Kegyetlen kezed győzelemre és dicsőségre visz!"
+    },
+    "door05bonus": {
+      "mission_name": "Bónusz 5. ajtó",
+      "text_description_line_01": "Patkányok lepték el a tyúkólat!",
+      "text_description_line_02": "Ebben a mellékcsirke-küldetésben megmentheted",
+      "text_description_line_03": "az utolsó csirkét: öld meg a Patkányt. De",
+      "text_description_line_04": "vigyázz, kevés az embered - és nincs várad!",
+      "text_description_line_05": "Mutasd a legjobb oldalad, kapd elő a borotvát",
+      "text_description_line_06": "és nyírd meg a fanszőrt:",
+      "text_description_line_07": "ideje férfiaknak lenni!",
+      "text_description_line_08": "",
+      "scenario_briefing": "A tyúkólat ellepték a patkányok! És mivel ezen a mellékcsirke-küldetésen vagy, megmentheted az egyetlen megmaradt csirkét: öld meg a Patkányt. De vigyázz, korlátozott számú embered van. És nincs vár! Szóval mutasd a legjobb oldalad, kapd elő a borotvát és nyírd meg a fanszőrt: ideje férfiaknak lenni!"
+    },
+    "door08bonus": {
+      "mission_name": "Bónusz 8. ajtó",
+      "text_description_line_01": "Fülöp megmenekült, az XBox Gang legyőzve!",
+      "text_description_line_02": "Délre küldött egy fesztiválra, de a falu",
+      "text_description_line_03": "romokban hever: ellopták az utolsó csirkéjét,",
+      "text_description_line_04": "és a Seriff, a Kalifa meg a Patkány meg akarja",
+      "text_description_line_05": "sütni. Új toborzás megint nincs: csak a",
+      "text_description_line_06": "falusiak és az embereid szerezhetik vissza a",
+      "text_description_line_07": "csirkét, és győzhetik le a három urat.",
+      "text_description_line_08": "Szerencsére mind a fesztiválon tolonganak...",
+      "scenario_briefing": "Nocsak, nocsak: tényleg megmentetted Fülöpöt és legyőzted az XBox Gangot. Ő viszont délre küldött, ahol úgy tűnik, fesztivált tartanak. Alighogy megérkezel, egy romokban heverő kis falut találsz. Az utolsó csirkéjét ellopták a fesztiválra, és a Seriff, a Kalifa meg a Patkány meg akarja sütni, ha nem segítesz. Már tudják, hogy itt vagy, úgyhogy jobb, ha gyorsan belehúzol: új toborzás megint nem lesz. Minden, ami a faluból maradt, és az embereid a rendelkezésedre állnak, hogy visszaszerezd a csirkét és legyőzd ezt a három urat. Szerencsédre mind egy csomóban vannak a fesztivál helyszínén, úgyhogy talán elég csak odaérned..."
+    }
+  }
+}

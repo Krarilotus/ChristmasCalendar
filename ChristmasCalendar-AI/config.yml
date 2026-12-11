@@ -1,0 +1,172 @@
+config-sparse:
+  modules:
+    aic-tactics:
+      config:
+        lordHuntBreachBuildings:
+          contents:
+            suggested-value: true
+        correctEngineerRoleCounting:
+          contents:
+            suggested-value: false
+        siegeTowerCrew:
+          contents:
+            suggested-value: true
+        safeSiegePlacement:
+          contents:
+            suggested-value: true
+        raidRetarget:
+          contents:
+            suggested-value: true
+        actualSiegeResourcePayment:
+          contents:
+            suggested-value: true
+        coordinatedSiegeHarassment:
+          contents:
+            suggested-value: true
+        siegeHarassMinEngines:
+          contents:
+            suggested-value: 3
+        largerSiegeForces:
+          contents:
+            suggested-value: true
+        crossFords:
+          contents:
+            suggested-value: true
+        defenceDistances:
+          contents:
+            suggested-value: true
+        patrolMode:
+          contents:
+            suggested-value: Routes
+        patrolExtraGroups:
+          contents:
+            suggested-value: 0
+        patrolMinSize:
+          contents:
+            suggested-value: 4
+        patrolRadius:
+          contents:
+            suggested-value: 12
+        siegeScreen:
+          contents:
+            suggested-value: EngineApproach
+        siegeScreenForward:
+          contents:
+            suggested-value: 4
+        siegeScreenExtraGroups:
+          contents:
+            suggested-value: 0
+        lordHuntRetarget:
+          contents:
+            suggested-value: true
+        lordHuntSiege:
+          contents:
+            suggested-value: HidingCastle
+        lordHuntSplitShare:
+          contents:
+            suggested-value: 10
+        lordHuntShare:
+          contents:
+            suggested-value: 50
+        attackWave:
+          contents:
+            suggested-value:
+              enabled: true
+              sliderValue: 1
+        allyRelief:
+          contents:
+            suggested-value: true
+        allyArmySharePercent:
+          contents:
+            suggested-value: 75
+        allyReliefMinMonths:
+          contents:
+            suggested-value: 0
+        allyReliefGates:
+          contents:
+            suggested-value: false
+        allyReliefKeep:
+          contents:
+            suggested-value: false
+        allyGoods:
+          contents:
+            suggested-value: true
+        allyGoldKeep:
+          contents:
+            suggested-value: 1000
+        allyRecruitGoldBuffer:
+          contents:
+            suggested-value: 300
+        allyGoldSharePercent:
+          contents:
+            suggested-value: 25
+        allyMonthlyGivePercent:
+          contents:
+            suggested-value: 30
+    ucp2-legacy:
+      config:
+        ai_access:
+          enabled:
+            contents:
+              suggested-value: true
+        ai_defense:
+          enabled:
+            contents:
+              suggested-value: true
+        ai_towerengines:
+          enabled:
+            contents:
+              suggested-value: true
+        ai_assaultswitch:
+          enabled:
+            contents:
+              suggested-value: true
+        ai_rebuild:
+          enabled:
+            contents:
+              suggested-value: true
+        ai_fix_laddermen_with_enclosed_keep:
+          enabled:
+            contents:
+              suggested-value: true
+        ai_fix_crusader_archers_pitch:
+          enabled:
+            contents:
+              suggested-value: true
+        ai_housing:
+          build_housing:
+            contents:
+              suggested-value:
+                enabled: true
+                sliderValue: 5
+          campfire_housing:
+            contents:
+              suggested-value:
+                enabled: true
+                sliderValue: 7
+          delete_housing:
+            enabled:
+              contents:
+                suggested-value: true
+        ai_attacklimit:
+          contents:
+            suggested-value:
+              enabled: true
+              sliderValue: 3000
+        ai_attacktarget:
+          contents:
+            required-value:
+              enabled: false
+              choice: ''
+        ai_demolish:
+          ai_demolish_walls:
+            enabled:
+              contents:
+                suggested-value: true
+        ai_recruitinterval:
+          enabled:
+            contents:
+              suggested-value: false
+  plugins: {}
+meta:
+  version: 1.0.0

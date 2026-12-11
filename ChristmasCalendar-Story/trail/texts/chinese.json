@@ -1,0 +1,178 @@
+{
+  "trail_title": "十字军的圣诞节",
+  "trail_summary": "自12月1日起，每天开启一扇门",
+  "mission_locked_text": "此门将于{date}开启。",
+  "missions": {
+    "door01": {
+      "mission_name": "第1扇门",
+      "text_description_line_01": "萨拉丁与埃米尔已交战多年。萨拉丁占了上风：他说服",
+      "text_description_line_02": "了河地的大多数领主为他而战。是时候结束这场战争，",
+      "text_description_line_03": "夺回你的主堡，彻底除掉这个残忍的老财主了！",
+      "text_description_line_04": "",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "萨拉丁与埃米尔已交战多年。萨拉丁占了上风，因为他说服了河地的大多数领主为他而战。去年圣诞节你拜访埃米尔时，人称“蛇”的双舌伯爵背叛了你，把你的城堡夷为平地。你是埃米尔仅剩的朋友，可他的存粮快见底了……他不能永远收留你。他集结了一些部队，交给你指挥。去战斗吧，在遥远的东方为自己夺回一片土地。若你接下此任，或许就有机会干掉那条两面三刀的蛇。一定是萨拉丁闪闪发光的金子让他倒戈的……是时候结束这场战争，夺回你的主堡，彻底除掉这个残忍的老财主了！"
+    },
+    "door02": {
+      "mission_name": "第2扇门",
+      "text_description_line_01": "治安官邀你来切磋一局。左右两侧各有一位苏丹居高临下",
+      "text_description_line_02": "地俯视着你，一条穿山狭道直通治安官的城堡，这也是敌",
+      "text_description_line_03": "人攻向你的唯一通路。你赤脚而来，家底也近乎赤贫。快",
+      "text_description_line_04": "走出这片沙地，别等毒蛇咬上一口，赶紧奔向绿洲吧！",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "治安官邀你来切磋一局。从高处看，这片小小的土地似乎很简单。左右两侧的高地上各盘踞着一位苏丹，居高临下地俯视着你；一条穿山而过的狭道直通治安官的城堡。这也是敌人攻向你的唯一通路，而他们看起来随时都会出手。你赤脚而来，家底也近乎赤贫。快走出这片沙地，别等毒蛇咬上一口，赶紧把经济转起来，奔向绿洲吧！"
+    },
+    "door03": {
+      "mission_name": "第3扇门",
+      "text_description_line_01": "这群畜生（还有腓特烈）占了这片领地，绑走了我们最",
+      "text_description_line_02": "好的工匠。对付狼之前，我们一个都不能少。消灭他们，",
+      "text_description_line_03": "救回你的工人。你也不能再建造城墙和塔楼。",
+      "text_description_line_04": "",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "这群畜生（还有腓特烈）占了这片领地，绑走了我们最好的工匠：蛇扣着我们的皮匠，老鼠关押了长矛匠，猪在折磨铁匠，腓特烈抢走了盔甲匠。对付狼之前，我们一个都不能少。所以赶紧挪挪屁股，消灭他们，救回你的工人！不过小心：你不能再建造城墙和塔楼，工程师也屈指可数。武器也不能买卖。手里有什么就用什么吧！"
+    },
+    "door04": {
+      "mission_name": "第4扇门",
+      "text_description_line_01": "肮脏的刺客潜伏在第四扇门后。他们从四面八方而来。",
+      "text_description_line_02": "提高警惕，别让他们碰到你的领主……看好他，把他平",
+      "text_description_line_03": "安送回属于他的主堡！",
+      "text_description_line_04": "",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "肮脏的刺客潜伏在第四扇门后。他们从四面八方而来。提高警惕，别让他们碰到你的领主……顺便一提，你的领主刚从西方大陆旅行回来。那里雇佣兵随手可得，让他大吃一惊。现在他也想亲自买人、把他们变成奴隶。看好他，把他平安送回属于他的主堡！哦，还有一件事：我们的石头快用光了……"
+    },
+    "door05": {
+      "mission_name": "第5扇门",
+      "text_description_line_01": "你陷入了一触即发的局面。腓特烈砸烂了你的招募设",
+      "text_description_line_02": "施，大伙儿都躲在床底下——只有几个胆大的还肯跟",
+      "text_description_line_03": "你签约。指挥那几头猪替你防守、袭扰和进攻吧。",
+      "text_description_line_04": "",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "你陷入了一触即发的局面。腓特烈砸烂了你的招募设施，大伙儿都躲在床底下——只有几个胆大的还肯跟你签约。手头只有自己那一小撮人马，你得指挥那几头猪替你防守、袭扰和进攻，同时给他们送去必需的物资。照顾好你的部队，聪明地玩！"
+    },
+    "door06": {
+      "mission_name": "第6扇门",
+      "text_description_line_01": "萨拉丁终于死了。你在他的主堡下发现一个大保险箱，",
+      "text_description_line_02": "上面刻着一份魔法名单。几天后，你来到群山深处的一",
+      "text_description_line_03": "座山谷。糟了！是陷阱……老鼠挡住了你的去路。也许",
+      "text_description_line_04": "你能设法绕过小老鼠，占领西边那座废弃的村庄？",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "萨拉丁终于死了。眨眼之间，老头子就没了。咦，这是什么？他的主堡下有个大保险箱，上面刻着一份魔法名单。你心里明白：你闯祸了。萨拉丁一定是被某种力量控制了……还没等你反应过来，一道咒语就逼着你继承萨拉丁的遗志。可怎么继承？你连保险箱都打不开！你带着忠诚的部下去寻找萨拉丁的儿子们，也许他们知道怎么打开这个魔法大箱子。几天后，你来到群山深处的一座山谷，萨拉丁的儿子们就在前方。糟了！是陷阱……老鼠挡住了你的去路。他和猪都听命于强大的狼，狼一定听说了萨拉丁的覆灭，想把这片土地据为己有。也许你能设法绕过小老鼠，占领西边那座废弃的村庄？开战吧！"
+    },
+    "door07": {
+      "mission_name": "第7扇门",
+      "text_description_line_01": "在这片蛮荒之地，阿拉伯领主与欧洲领主之间的战争让",
+      "text_description_line_02": "市场关了门。这是你的机会：作为第三方，挑动他们互",
+      "text_description_line_03": "相争斗，把胜利收入囊中。",
+      "text_description_line_04": "",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "在这片蛮荒之地，阿拉伯领主与欧洲领主之间的战争让市场关了门。这是你的机会：作为第三方，挑动他们互相争斗，把胜利收入囊中。暗中谋划时，尽量别引人注目。他们迟早会调转矛头对付你，你能把这一刻拖多久？物资匮乏又该怎么应对？平衡好消耗与生产，夺取王座吧。祝你好运，大人！"
+    },
+    "door08": {
+      "mission_name": "第8扇门",
+      "text_description_line_01": "你和菲利普骑着高头大马来到这里，却既没带攻城器械，",
+      "text_description_line_02": "也没带雇佣兵合同。现在一伙醉醺醺、怒气冲冲的XB",
+      "text_description_line_03": "ox帮成员把你们隔开了。你能一边用些物资接济你的",
+      "text_description_line_04": "伙伴，一边独自顶住这些醉酒的拳手吗？",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "你和菲利普骑着高头大马来到这里，却既没带攻城器械，也没带雇佣兵合同。真倒霉，你们在半路走散了，现在一伙醉醺醺、怒气冲冲的XBox帮成员把你们隔开了。你能一边用些物资接济你的伙伴，一边独自顶住这些醉酒的拳手吗？祝你好运，你会需要的！"
+    },
+    "door09": {
+      "mission_name": "第9扇门",
+      "text_description_line_01": "今天你将和盟友老鼠一起对抗理查。我们共享他的科技，",
+      "text_description_line_02": "所以你只能靠长矛兵和弓箭手赢下这场战斗。",
+      "text_description_line_03": "",
+      "text_description_line_04": "",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "村里传来消息：一旦我们的军械库存下三打弓，流动集市就会来访；老鼠也承诺在夏天之前派他的弓箭手和长矛兵来助阵。城镇日渐兴旺，求婚者和傻瓜都会被吸引而来，所以准备好迎接一场婚礼和一个小丑吧；城墙护卫下的主堡还会让百姓喜气洋洋，再办几场婚礼。苹果堆积如山时要守好粮仓，城镇拥挤时要提防火灾，也要记住：尸横遍野的战场会滋生瘟疫。今天你将和盟友老鼠一起对抗理查。别急，年轻人！与老鼠的科技盟约束缚着我们的手脚。我们共享他的科技，所以你只能靠长矛兵和弓箭手赢下这场战斗。让老鼠亲手令理查凋零，你自会得到回报。",
+      "events": {
+        "fair-paid-in-bows": "流动集市来为我们的人民带来欢乐，代价是我们军械库里的十二把弓。"
+      }
+    },
+    "door10": {
+      "mission_name": "第10扇门",
+      "text_description_line_01": "大人，我们危在旦夕！这群猪狗不如的家伙把您包围了，",
+      "text_description_line_02": "没有谁比您的人更快能来保护您。想尽一切办法，从这",
+      "text_description_line_03": "群吸血鬼手里夺回土地！",
+      "text_description_line_04": "",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "大人，我们危在旦夕！这群猪狗不如的家伙把您包围了，没有谁比您的人更快能来保护您。想尽一切办法，从这群吸血鬼手里夺回土地！您喜欢火吗？我给您搭了几座沥青井。"
+    },
+    "door11": {
+      "mission_name": "第11扇门",
+      "text_description_line_01": "两条蛇钻进了家里，现在都想把这片土地据为己有。好",
+      "text_description_line_02": "大的胆子！大人，这座岛是您的，但在蛇的地盘上，您",
+      "text_description_line_03": "只能使用蛇掌握的科技。",
+      "text_description_line_04": "",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "两条蛇钻进了家里，现在都想把这片土地据为己有。好大的胆子！大人，这座岛是您的，但请记住：在蛇的地盘上，您只能使用蛇掌握的科技。所以要聪明地玩，看准时机狠狠咬一口。"
+    },
+    "door12": {
+      "mission_name": "第12扇门",
+      "text_description_line_01": "西北与东南正在交战。没人请你来，可你也踏上了这片",
+      "text_description_line_02": "土地。何不利用他们的冲突，把他们统统收入麾下？两",
+      "text_description_line_03": "只老鼠早就把你当成了早餐！",
+      "text_description_line_04": "",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "西北与东南正在交战。没人请你来，可你也踏上了这片土地。何不利用他们的冲突，把他们统统收入麾下？这可不容易：你看不到任何资源收入……哎呀，两只老鼠早就把你当成了早餐！他们切断了我们市场通往农田的路。想要收成，就得自己去收割。至少面粉还能买到。你已经打好了经济基础，打垮他们、征服这片土地只是时间问题，对吧，我的主公？您那残酷的手将带您走向胜利与荣耀！"
+    },
+    "door05bonus": {
+      "mission_name": "奖励第5扇门",
+      "text_description_line_01": "老鼠把鸡窝给祸害了！在这场“小三鸡”支线任务里，",
+      "text_description_line_02": "你能救下最后那只鸡：干掉老鼠。不过小心，",
+      "text_description_line_03": "你的人手有限——而且没有主堡！",
+      "text_description_line_04": "所以拿出你最体面的一面，掏出剃须刀，",
+      "text_description_line_05": "把阴毛修一修：是时候做群真男人了！",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "鸡窝被老鼠给祸害了！正因为你在做这场“小三鸡”支线任务，你才能救下剩下的那只鸡：干掉老鼠。不过小心，你的人手有限，还没有主堡！所以拿出你最体面的一面，掏出剃须刀把阴毛修一修，是时候做群真男人了！"
+    },
+    "door08bonus": {
+      "mission_name": "奖励第8扇门",
+      "text_description_line_01": "菲利普得救了，XBox帮也被打垮了！",
+      "text_description_line_02": "他把你派往南方参加一个节庆，",
+      "text_description_line_03": "可那里的小村庄已是一片狼藉：",
+      "text_description_line_04": "村里最后一只鸡被偷走了，治安官、",
+      "text_description_line_05": "哈里发和老鼠要把它烤了。又没有新兵：",
+      "text_description_line_06": "只有村民和你的人能夺回那只鸡、",
+      "text_description_line_07": "击败这三位领主。幸好他们都挤在",
+      "text_description_line_08": "节庆的场地上……",
+      "scenario_briefing": "好啊好啊：你真的救下了菲利普，还打垮了XBox帮。不过他把你派去了南方，那里似乎正在举办一场节庆。你刚一到，就发现一座小村庄一片狼藉。村里最后一只鸡被偷去节庆了，如果你不出手，治安官、哈里发和老鼠就要把它烤了。他们已经知道你来了，所以你最好赶紧行动：这次又不会有新兵了。村里剩下的一切和你的人马都听你调遣，去夺回那只鸡、击败这三位领主。好在他们全都挤在节庆场地上，也许你只需要赶到那里……"
+    }
+  }
+}
