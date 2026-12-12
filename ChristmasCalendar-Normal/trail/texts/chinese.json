@@ -165,6 +165,18 @@
         "rat-remembers": "老鼠记得是谁把理查让给了他。今天，他的旗帜在我们身旁飘扬。"
       }
     },
+    "door14": {
+      "mission_name": "第14扇门",
+      "text_description_line_01": "大人，大人！哈里发在向我们的人开火。他要把我们烧",
+      "text_description_line_02": "了，大人！“安静，侍从！我亲自来解决。之后还有三",
+      "text_description_line_03": "个乡巴佬要收拾。然后我们加固城堡，发展经济。”",
+      "text_description_line_04": "",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "大人，大人！哈里发在向我们的人开火。他要把我们烧了，大人！您在哪儿？“安静，侍从！我亲自来解决。我的勇士们会帮我结束这场战斗！喂，你，剑士，帮我把这扇门砸开。别再浪费时间了，之后还有三个乡巴佬要收拾。动作快点，然后我们加固城堡，发展经济。出发！”"
+    },
     "door05bonus": {
       "mission_name": "奖励第5扇门",
       "text_description_line_01": "老鼠把鸡窝给祸害了！在这场“小三鸡”支线任务里，",

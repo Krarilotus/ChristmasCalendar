@@ -165,6 +165,18 @@
         "rat-remembers": "Le Rat n'a pas oublié qui lui a laissé Richard. Aujourd'hui, ses bannières flottent à nos côtés."
       }
     },
+    "door14": {
+      "mission_name": "Porte 14",
+      "text_description_line_01": "Sire, Sire ! Le Calife tire sur nos hommes. Il va",
+      "text_description_line_02": "nous faire griller, Sire ! « Silence, écuyer ! Je",
+      "text_description_line_03": "m'en occupe moi-même. Il reste trois autres",
+      "text_description_line_04": "manants à mater après lui. Ensuite, nous",
+      "text_description_line_05": "fortifierons le château et lancerons l'économie. »",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Sire, Sire ! Le Calife tire sur nos hommes. Il va nous faire griller, Sire ! Où êtes-vous ? « Silence, écuyer ! Je m'en occupe moi-même. Mes braves vont m'aider à finir ce combat ! Toi, l'épéiste, aide-moi à enfoncer cette porte. Pas de temps à perdre, il reste trois autres manants à mater après lui. Alors vite, puis nous fortifierons le château et lancerons l'économie. En avant ! »"
+    },
     "door05bonus": {
       "mission_name": "Porte bonus 5",
       "text_description_line_01": "Les rats ont envahi le poulailler !",

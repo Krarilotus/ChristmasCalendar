@@ -455,3 +455,33 @@ door13_hint23: |
   Éliminer le Calife libérera de la place dans la limite d'unités pour assiéger les châteaux des Vizirs. Dépêche-toi d'abattre tes ennemis, sinon la limite de troupes de la carte sera atteinte.
 door13_hint24: |
   Les deux Vizirs possèdent d'immenses châteaux. Tu peux tenter de les réduire en cendres dès qu'ils n'ont plus assez d'or pour entretenir leurs pompiers en continu. Trouve lequel des deux Vizirs est le plus facile à affamer et frappe-le en premier !
+door14_story: |
+  ## Porte 14
+
+  ![Vue d'ensemble de la carte de la porte 14](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door14/Door14_preview.jpg)
+
+  Ouvrir la porte 14 est facile, mais faire face à l'héroïsme de ces ennemis...
+
+  Monseigneur, vous voulez vous occuper personnellement du Calife ? Prenez des vêtements ignifugés, je vous en prie. Sans blague, ce type est un pyromancien de première classe.
+
+  Cette carte est coupée par une chaîne de montagnes allant du milieu gauche jusqu'au seuil de ta porte. Sur cette montagne, juste à côté de toi, siège le [**Calife**](#color:#800080). C'est une vraie plaie dont il faut se débarrasser immédiatement. Il est épaulé par son petit frère, le [**Sultan Abdul**](#color:#614706), dont l'étrange château en forme de tomate recrache des épéistes arabes comme s'il n'y avait pas de lendemain.
+
+  Pour couronner le tout, [**Philippe**](#color:#0000ff) te bombarde aux mangonneaux et **Émir**, en haut à gauche, commence à ériger un grand château.
+
+  [Indice 1](#hint:door14_hint1) [Indice 2](#hint:door14_hint2) [Indice 3](#hint:door14_hint3) [Indice 4](#hint:door14_hint4) [Indice 5](#hint:door14_hint5) [Indice 6](#hint:door14_hint6) [Indice 7](#hint:door14_hint7)
+
+  par Krarilotus
+door14_hint1: |
+  Ton roi est presque ignifugé comparé à tes autres unités. Il peut déclencher la plupart des pièges de feu du Calife en ne subissant que peu de dégâts.
+door14_hint2: |
+  Détruire le camp de mercenaires du Calife l'empêchera de recruter de nouvelles unités dans l'immédiat.
+door14_hint3: |
+  Après avoir éliminé le Calife, tu gagnes accès au fer et aux terres arables. Ne prends que ce que tu peux défendre : parfois, l'autosuffisance via le marché coûte moins cher que de protéger des revenus extérieurs.
+door14_hint4: |
+  Le meilleur moyen de gérer les mangonneaux, c'est de ne pas les gérer du tout : reste hors de leur portée.
+door14_hint5: |
+  Si tu n'arrives pas à abattre tous ces chevaliers et épéistes à distance, garde une armée de mêlée au sol capable de se superposer et de résister à leurs assauts.
+door14_hint6: |
+  T'occuper du Sultan en premier te donne une bonne position dominante sur l'Émir et débloque bien plus de ressources.
+door14_hint7: |
+  Une équipe de pompiers contre les balistes incendiaires et les esclaves qui mettent le feu à tes bâtiments est une excellente idée.

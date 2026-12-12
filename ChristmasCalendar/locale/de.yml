@@ -454,3 +454,33 @@ door13_hint23: |
   Beeile dich damit deine Gegner zu töten und zu expandieren, da sonst schnell das Truppenlimit der Karte erreicht wird. Es ist besser zuerst den Kalifen auszuschalten, so dass du mehr Truppen für die Belagerung der Wazire ansparen kannst.
 door13_hint24: |
   Beide Wazire haben riesige Burgen. Sollte es dir gelingen ihr Gold zu erschöpfen, können sie ihre Feuerwehr nicht mehr bezahlen. Dies macht sie zu einem einzigen Flammenspektakel. Finde heraus welcher Wazir einfacher wirtschaftlich ins Straucheln gerät, der Gute oder der Böse?
+door14_story: |
+  ## Türchen 14
+
+  ![Übersicht der Karte von Türchen 14](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door14/Door14_preview.jpg)
+
+  Türchen 14 geht leicht auf. Das Problem ist eher, was dahinter sofort Feuer fängt.
+
+  Mein Lord, Ihr wollt Euch persönlich um den Kalifen kümmern? Dann zieht bitte etwas an, das nicht sofort brennt. Dieser Kerl ist kein Hobby-Pyromane, der hat studiert.
+
+  Ein Gebirge schneidet die Karte von links bis fast vor deine Haustür. Auf diesem Berg sitzt direkt neben dir der [**Kalif**](#color:#800080) und macht Kalif-Dinge: nerven, zündeln, Zeit stehlen. Sein kleiner Bruder [**Sultan Abdul**](#color:#614706) hilft aus einer seltsamen Tomatenburg heraus und spuckt arabische Schwertkämpfer aus, als gäbe es Rabatt.
+
+  Als Bonus beschießt dich [**Philipp**](#color:#0000ff) mit Mangonellen, während **Emir** oben links an einer großen Burg bastelt. Also: erst das Feuer, dann der Rest.
+
+  [Hinweis 1](#hint:door14_hint1) [Hinweis 2](#hint:door14_hint2) [Hinweis 3](#hint:door14_hint3) [Hinweis 4](#hint:door14_hint4) [Hinweis 5](#hint:door14_hint5) [Hinweis 6](#hint:door14_hint6) [Hinweis 7](#hint:door14_hint7)
+
+  von Krarilotus
+door14_hint1: |
+  Dein König ist im Vergleich zu deinen anderen Einheiten fast feuerfest. Er kann die meisten Feuerfallen des Kalifen mit wenig Schaden auslösen.
+door14_hint2: |
+  Wenn du den Söldnerposten des Kalifen zerstörst, kann er vorerst keine neuen Einheiten mehr rekrutieren.
+door14_hint3: |
+  Nach dem Tod des Kalifen bekommst du Zugriff auf Eisen und Farmland. Nimm nur, was du auch schützen kannst. Manchmal ist Selbstversorgung über den Markt billiger als Einkommen draußen zu verteidigen.
+door14_hint4: |
+  Mit Mangonellen geht man am besten um, indem man sich nicht von ihnen treffen lässt. Bahnbrechend, ich weiß: bleib außer Reichweite.
+door14_hint5: |
+  Wenn du all die Ritter und Schwertkämpfer nicht einfach erschießen kannst, halte eine Nahkampfarmee bereit, die gestapelt ihre Angriffe abfängt.
+door14_hint6: |
+  Wenn du zuerst den Sultan erledigst, bekommst du eine gute Position gegen Emir und deutlich mehr Ressourcen.
+door14_hint7: |
+  Eine Feuerwehr gegen Feuerballisten und Sklaven, die deine Gebäude anzünden, ist eine gute Idee.

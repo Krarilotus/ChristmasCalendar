@@ -455,3 +455,33 @@ door13_hint23: |
   Killing Caliph will free up more unit space to besiege the Wazirs castles. Try to move quick to kill enemies as otherwise the troop limit of the map is reached.
 door13_hint24: |
   Both Wazirs have huge castles. You could try to burn them down, once they run out of gold to feed their fire department constantly. Figure out which Wazir i easier to starve and strike him first!
+door14_story: |
+  ## Door 14
+
+  ![Overview of the map of door 14](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door14/Door14_preview.jpg)
+
+  Opening door 14 is easy, but dealing with the heroism of these enemies...
+
+  My lord, you want to deal with the Caliph yourself? Please take fireproof clothing. This guy is, no joke, a first-class pyromancer.
+
+  This map is split by a mountain range from the left middle part right to your doorstep. On that mountain, next to you, sits [**Caliph**](#color:#800080). He is a nuisance that has to be dealt with right away. He is supported by his little brother, [**Sultan Abdul**](#color:#614706), whose weird tomato-shaped castle spits out Arabian swordsmen as if there were no tomorrow.
+
+  To top it all off, [**Phillip**](#color:#0000ff) shoots at you with mangonels and **Emir** in the top left is starting to build a large castle.
+
+  [Hint 1](#hint:door14_hint1) [Hint 2](#hint:door14_hint2) [Hint 3](#hint:door14_hint3) [Hint 4](#hint:door14_hint4) [Hint 5](#hint:door14_hint5) [Hint 6](#hint:door14_hint6) [Hint 7](#hint:door14_hint7)
+
+  by Krarilotus
+door14_hint1: |
+  Your king is almost fireproof compared to your other units. He can trigger most of the Caliph’s fire traps with little harm.
+door14_hint2: |
+  Destroying the Caliph’s mercenary post will stop him from recruiting more units in the near future.
+door14_hint3: |
+  After killing the Caliph you gain access to iron and farmland. Only take what you can protect. Sometimes market self-sufficiency is cheaper than maintaining outside income.
+door14_hint4: |
+  The best way to deal with mangonels is not to deal with them at all: stay out of their range.
+door14_hint5: |
+  If you cannot gun down all those knights and swordsmen, maintain a melee ground army that can stack up and withstand their attacks.
+door14_hint6: |
+  Dealing with the Sultan first gives you a nice vantage point over Emir and unlocks many more resources.
+door14_hint7: |
+  A fire department against fire ballistae and slaves setting your buildings on fire is a good idea.

@@ -7,58 +7,17 @@
   },
   "startTroops": {
     "normal": {
-      "ArabArcher": 0,
-      "Slave": 0,
-      "Slinger": 0,
-      "Assassin": 0,
-      "HorseArcher": 0,
-      "ArabSwordsman": 0,
-      "FireThrower": 0,
       "EuropArcher": 8,
-      "Spearman": 0,
-      "Maceman": 0,
-      "Crossbowman": 0,
-      "Pikeman": 0,
-      "Swordsman": 0,
-      "Knight": 4,
-      "Monk": 0,
-      "Engineer": 0
+      "Knight": 4
     },
     "crusader": {
-      "ArabArcher": 0,
-      "Slave": 0,
-      "Slinger": 0,
-      "Assassin": 0,
-      "HorseArcher": 0,
-      "ArabSwordsman": 0,
-      "FireThrower": 0,
       "EuropArcher": 34,
       "Spearman": 6,
-      "Maceman": 0,
-      "Crossbowman": 0,
-      "Pikeman": 0,
-      "Swordsman": 0,
-      "Knight": 20,
-      "Monk": 0,
-      "Engineer": 0
+      "Knight": 20
     },
     "deathmatch": {
-      "ArabArcher": 0,
-      "Slave": 0,
-      "Slinger": 0,
-      "Assassin": 0,
-      "HorseArcher": 0,
-      "ArabSwordsman": 0,
-      "FireThrower": 0,
       "EuropArcher": 8,
-      "Spearman": 0,
-      "Maceman": 0,
-      "Crossbowman": 0,
-      "Pikeman": 0,
-      "Swordsman": 0,
-      "Knight": 4,
-      "Monk": 0,
-      "Engineer": 0
+      "Knight": 4
     }
   },
   "aic": {

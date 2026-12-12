@@ -455,3 +455,33 @@ door13_hint23: |
   Matar al Califa liberará espacio de unidades para asediar los castillos de los Visires. Muévete rápido para eliminar enemigos, o se alcanzará el límite de tropas del mapa.
 door13_hint24: |
   Ambos Visires tienen castillos inmensos. Puedes intentar incendiarlos en cuanto se queden sin oro para mantener a sus bomberos constantemente. ¡Averigua a qué Visir es más fácil asfixiar y golpéalo primero!
+door14_story: |
+  ## Puerta 14
+
+  ![Vista general del mapa de la puerta 14](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door14/Door14_preview.jpg)
+
+  Abrir la puerta 14 es fácil, pero lidiar con el heroísmo de estos enemigos...
+
+  Mi señor, ¿queréis ocuparos personalmente del Califa? Por favor, llevad ropa ignífuga. Sin bromas, este tipo es un piromante de primera categoría.
+
+  Este mapa está partido por una cordillera desde la mitad izquierda hasta la misma puerta de tu casa. En esa montaña, justo a tu lado, se sienta el [**Califa**](#color:#800080). Es un incordio del que hay que ocuparse de inmediato. Lo apoya su hermano pequeño, el [**Sultán Abdul**](#color:#614706), cuyo extraño castillo con forma de tomate escupe espadachines árabes como si no hubiera un mañana.
+
+  Por si fuera poco, [**Felipe**](#color:#0000ff) te dispara con mangoneles y el **Emir**, arriba a la izquierda, está empezando a construir un gran castillo.
+
+  [Pista 1](#hint:door14_hint1) [Pista 2](#hint:door14_hint2) [Pista 3](#hint:door14_hint3) [Pista 4](#hint:door14_hint4) [Pista 5](#hint:door14_hint5) [Pista 6](#hint:door14_hint6) [Pista 7](#hint:door14_hint7)
+
+  por Krarilotus
+door14_hint1: |
+  Tu rey es casi ignífugo comparado con tus demás unidades. Puede activar la mayoría de las trampas de fuego del Califa sufriendo poco daño.
+door14_hint2: |
+  Destruir el campamento de mercenarios del Califa le impedirá reclutar más unidades a corto plazo.
+door14_hint3: |
+  Tras matar al Califa consigues acceso a hierro y tierra de cultivo. Toma solo lo que puedas proteger: a veces la autosuficiencia mediante el mercado sale más barata que mantener ingresos en el exterior.
+door14_hint4: |
+  La mejor forma de lidiar con los mangoneles es no lidiar con ellos en absoluto: mantente fuera de su alcance.
+door14_hint5: |
+  Si no puedes abatir a tiros a todos esos caballeros y espadachines, mantén un ejército terrestre cuerpo a cuerpo que pueda apilarse y resistir sus embestidas.
+door14_hint6: |
+  Acabar primero con el Sultán te da una excelente posición elevada sobre el Emir y desbloquea muchos más recursos.
+door14_hint7: |
+  Un servicio de bomberos contra las balistas de fuego y los esclavos que incendian tus edificios es una gran idea.

@@ -165,6 +165,18 @@
         "rat-remembers": "Die Ratte hat nicht vergessen, wer ihr Richard überließ. Heute wehen ihre Banner an unserer Seite."
       }
     },
+    "door14": {
+      "mission_name": "Türchen 14",
+      "text_description_line_01": "Mein Lord, der Kalif fackelt unsere Männer ab! Wo",
+      "text_description_line_02": "seid Ihr? - Ruhe, Knappe. Ich kümmere mich selbst",
+      "text_description_line_03": "darum. Danach warten noch drei weitere Gestalten",
+      "text_description_line_04": "auf ihre Abreibung. Tor einreißen, Kalif löschen,",
+      "text_description_line_05": "Burg sichern, Wirtschaft hochziehen. Vorwärts!",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Mein Lord, mein Lord! Der Kalif feuert auf unsere Männer. Er wird uns in Brand setzen, mein Lord! Wo seid Ihr? \"Ruhe, Knappe! Ich kümmere mich selbst um das Problem. Meine tapferen Männer helfen mir, diesen Kampf zu beenden! He, du Schwertkämpfer, hilf mir, dieses Tor einzureißen. Wir wollen hier keine Zeit verlieren, danach warten noch drei weitere Plebejer auf uns. Also rasch erledigen, dann befestigen wir unsere Burg und bauen eine Wirtschaft auf. Vorwärts!\""
+    },
     "door05bonus": {
       "mission_name": "Bonus-Türchen 5",
       "text_description_line_01": "Ratten haben den Huehnerstall heimgesucht!",

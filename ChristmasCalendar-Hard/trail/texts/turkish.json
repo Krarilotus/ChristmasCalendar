@@ -165,6 +165,18 @@
         "rat-remembers": "Fare, Richard'ı ona kimin bıraktığını unutmadı. Bugün sancakları bizimkilerin yanında dalgalanıyor."
       }
     },
+    "door14": {
+      "mission_name": "Kapı 14",
+      "text_description_line_01": "Lordum, Lordum! Halife adamlarımıza ateş ediyor.",
+      "text_description_line_02": "Bizi yakacak, Lordum! \"Sessiz ol, silahtar! Bu işi",
+      "text_description_line_03": "kendim hallediyorum. Ondan sonra üç ayak takımı",
+      "text_description_line_04": "daha var. Sonra kaleyi tahkim edip ekonomiyi",
+      "text_description_line_05": "kuracağız.\"",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Lordum, Lordum! Halife adamlarımıza ateş ediyor. Bizi yakacak, Lordum! Neredesiniz? \"Sessiz ol, silahtar! Bu işi kendim hallediyorum. Cesur adamlarım bu savaşı bitirmeme yardım edecek! Hey, sen, kılıççı, şu kapıyı yıkmama yardım et. Daha fazla vakit kaybetmeyelim, ondan sonra üç ayak takımı daha var. Hadi çabuk, sonra kaleyi tahkim edip ekonomiyi kuracağız. İleri!\""
+    },
     "door05bonus": {
       "mission_name": "Bonus Kapı 5",
       "text_description_line_01": "Fareler tavuk kümesini bastı!",

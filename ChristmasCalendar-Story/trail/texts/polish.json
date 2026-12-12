@@ -165,6 +165,18 @@
         "rat-remembers": "Szczur pamięta, kto oddał mu Ryszarda. Dziś jego chorągwie powiewają u naszego boku."
       }
     },
+    "door14": {
+      "mission_name": "Drzwi 14",
+      "text_description_line_01": "Panie, panie! Kalif strzela do naszych ludzi.",
+      "text_description_line_02": "Spali nas żywcem, panie! „Cisza, giermku! Sam się",
+      "text_description_line_03": "tym zajmę. Po nim zostaje jeszcze trzech",
+      "text_description_line_04": "prostaków. Potem umocnimy zamek i rozkręcimy",
+      "text_description_line_05": "gospodarkę”.",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Panie, panie! Kalif strzela do naszych ludzi. Spali nas żywcem, panie! Gdzie jesteś? „Cisza, giermku! Sam się tym zajmę. Moi dzielni ludzie pomogą mi skończyć tę walkę! Hej, ty, miecznik, pomóż mi wyważyć tę bramę. Szkoda czasu, po nim zostaje jeszcze trzech prostaków. Więc migiem, a potem umocnimy zamek i rozkręcimy gospodarkę. Naprzód!”"
+    },
     "door05bonus": {
       "mission_name": "Bonusowe Drzwi 5",
       "text_description_line_01": "Szczury opanowały kurnik!",
