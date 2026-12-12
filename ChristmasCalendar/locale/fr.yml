@@ -385,3 +385,73 @@ door12_hint8: |
   Tu peux recycler la porte et les tours pour récupérer plus de pierre. Certains autres bâtiments sont peut-être aussi plus utiles démolis qu'en activité.
 door12_hint9: |
   Si tu peux t'offrir une cathédrale, les moines peuvent repousser les troupes terrestres pendant que tu vends des épées et des armures à profit.
+door13_story: |
+  ## Porte 13
+
+  ![Vue d'ensemble de la carte de la porte 13](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door13/Door13_preview.jpg)
+
+  Cette carte, cachée derrière ce mastodonte monolithique qu'est la porte 13, m'a demandé énormément de temps à terminer. Tu poursuis ton périple, dont le dernier chapitre s'est déroulé le jour de la Saint-Nicolas. Il s'avère que tu n'as pas vraiment tué le Loup, mais seulement l'un de ses commandants. Il a lancé un autre [**Rat**](#color:#1c5539) sur tes traces, qui vient de te rattraper. Il est juste à côté de toi, bloquant la moitié du passage libre vers les Vizirs. Mais de toute façon, ils sont hostiles eux aussi...
+
+  L'histoire s'expliquera d'elle-même dès que tu ouvriras la carte. Avant cela, jette un coup d'œil à l'image d'aperçu ci-dessus. Tu commences avec ton armée dans le coin inférieur gauche. Quelques cerfs parcourent la carte pour la chasse ; à part ça, tu as déjà quelques bâtiments installés près de la rivière au nord. Le Rat a monté son camp pendant que tu érigeais les 3 tours autour de ta base. Maintenant que tes arbalétriers de renfort sont arrivés, il est temps de lever davantage de troupes, de bâtir ton économie et de conquérir ces terres.
+
+  Outre le Rat et toi, d'autres ennemis occupent le champ de bataille. En haut à gauche, le [**Calife**](#color:#800080) a installé son camp. Juste à côté se dresse le [**Vizir « Le Fléau »**](#color:#6d4100), dominant le paysage depuis ses montagnes de joie. Il est réputé pour choyer son peuple avec des douceurs, puis le taxer jusqu'à la ruine. Sur la droite, tu peux observer le [**Vizir « Le Terrible »**](#color:#614706) régnant sur la montagne de\
+  tourment, où il force ses sujets à travailler jour et nuit. Un **Sultan** tient sa forteresse religieuse nichée dans les falaises en haut à droite. En bas à droite, un [**Philippe**](#color:#0000ff) passe du bon temps à défendre sa petite montagne. Ils forment tous une alliance.
+
+  Comme il s'agit encore d'une mission où **tout repose sur la réflexion stratégique**, tu devras beaucoup planifier et recommencer plusieurs fois. Sans aucun doute, c'est la carte la plus difficile jusqu'ici, mais en poursuivant ton voyage, sois sûr de rencontrer des scénarios encore plus redoutables. Cela dit, si tu ne veux pas passer trop de temps à trouver la bonne stratégie, lis quelques-uns de ces conseils. Mais si tu aimes les défis, essaie de venir à bout de la carte tout seul !
+
+  [Indice 1](#hint:door13_hint1) [Indice 2](#hint:door13_hint2) [Indice 3](#hint:door13_hint3) [Indice 4](#hint:door13_hint4) [Indice 5](#hint:door13_hint5) [Indice 6](#hint:door13_hint6) [Indice 7](#hint:door13_hint7) [Indice 8](#hint:door13_hint8)
+
+  Bon, je vois bien que ces conseils généraux de début de partie risquent de te frustrer. C'est pourquoi j'ai anticipé et préparé des indices plus précis pour te mettre exactement sur la bonne voie :
+
+  [Indice 9](#hint:door13_hint9) [Indice 10](#hint:door13_hint10) [Indice 11](#hint:door13_hint11) [Indice 12](#hint:door13_hint12) [Indice 13](#hint:door13_hint13) [Indice 14](#hint:door13_hint14) [Indice 15](#hint:door13_hint15) [Indice 16](#hint:door13_hint16) [Indice 17](#hint:door13_hint17) [Indice 18](#hint:door13_hint18) [Indice 19](#hint:door13_hint19) [Indice 20](#hint:door13_hint20) [Indice 21](#hint:door13_hint21) [Indice 22](#hint:door13_hint22) [Indice 23](#hint:door13_hint23) [Indice 24](#hint:door13_hint24)
+
+  Si tu galères encore, va jeter un œil à la section commentaires là où tu as téléchargé cette carte. Tu pourras peut-être y partager ton avis et demander de l'aide aux joueurs qui l'ont déjà terminée. J'espère que tu passeras un excellent moment sur ce scénario. Comme toujours, bonne chance et amuse-toi bien.\
+  par Krarilotus
+door13_hint1: |
+  Le Rat est un bouclier derrière lequel t'abriter. Il nous offre un champ où prospérer. Et si tu parviens à lui épargner une mort précoce, ton esprit verra germer de nouvelles idées...
+door13_hint2: |
+  La pierre est une priorité absolue. Garde toujours un peu de pierre en réserve pour réparer les escaliers détruits.
+door13_hint3: |
+  Tu peux créer des passages sûrs en utilisant des murs comme boucliers contre les flèches pour protéger tes paysans.
+door13_hint4: |
+  Une cathédrale se rentabilise avec environ 42 habitants en à peu près 3 ans, rien que par les impôts, si tu ne pouvais pas déjà en percevoir.
+door13_hint5: |
+  Tu as un emplacement de ferme peu sûr près de ta carrière. Si tu n'arrives pas à ramener le blé sans danger, tu t'en sortiras peut-être mieux avec des demi-rations et un peu de production de bière.
+door13_hint6: |
+  Trois investissements très rentables en or pour défendre ton château contre les unités de mêlée : les moines, les frondeurs et surtout les lanceurs de feu.
+door13_hint7: |
+  Tu ne peux pas vendre de pain ni de pierre efficacement, alors trouve d'autres produits à fabriquer et vendre en grande quantité.
+door13_hint8: |
+  Quand tu élimines le Rat, tu gagnes accès à beaucoup de fer. Il serait judicieux de monter tes défenses en un rien de temps pour le protéger immédiatement.
+door13_hint9: |
+  Ce serait vraiment du gâchis d'aller tuer le Rat tout de suite.
+door13_hint10: |
+  Ne déploie aucune unité à distance contre le Rat avant de pouvoir maintenir cette masse critique.
+door13_hint11: |
+  Il te faut quelques archers pour protéger tes convois de pierre contre ceux du Rat, sinon ta pierre n'arrivera jamais à ta réserve.
+door13_hint12: |
+  Place ta réserve de façon à produire des arbalètes en masse pour les vendre. Une grosse production d'armes sera le pilier de ton économie.
+door13_hint13: |
+  Si tu tombes à court de nourriture et de bière, achète simplement de la nourriture et passe aux demi-rations. Tu devrais avoir assez d'or en achetant du bois et en vendant des arbalètes.
+door13_hint14: |
+  Ne vends pas le fer brut : forge plutôt des armures de métal, qui se vendent bien plus cher.
+door13_hint15: |
+  Prévois au moins 40 à 50 pierres avant de tuer le Rat. Tu pourras ainsi bâtir une grande tour carrée avec une baliste pour abattre les engins de siège ennemis qui t'attaqueront une fois ton bouclier disparu.
+door13_hint16: |
+  Place tes arbalétriers et archers de départ sur la petite tour près de la carrière pour garder celle-ci en sécurité.
+door13_hint17: |
+  N'oublie pas que tu peux démolir des structures pour récupérer la moitié de leur coût de construction.
+door13_hint18: |
+  Bloquer l'accès direct à ton château obligera les troupes ennemies à traverser le Rat pour arriver jusqu'à toi.
+door13_hint19: |
+  Essaie de dépasser le Rat au classement le plus vite possible, sinon presque tous les ennemis t'attaqueront en priorité plutôt que lui.
+door13_hint20: |
+  Une fois le Rat mort, tu disposes d'un emplacement pour une ferme supplémentaire, qui sera rasée de temps à autre. Si tu construis une ferme laitière, chaque vache te fournira 3 livraisons d'armures de cuir.
+door13_hint21: |
+  Éliminer Philippe te permet de produire beaucoup de fer sur la droite et de le défendre bien plus facilement.
+door13_hint22: |
+  Philippe possède beaucoup de pierre derrière sa colline. Si tu arrives à sécuriser le sud, tu ne dépendras plus de la pierre précaire du nord.
+door13_hint23: |
+  Éliminer le Calife libérera de la place dans la limite d'unités pour assiéger les châteaux des Vizirs. Dépêche-toi d'abattre tes ennemis, sinon la limite de troupes de la carte sera atteinte.
+door13_hint24: |
+  Les deux Vizirs possèdent d'immenses châteaux. Tu peux tenter de les réduire en cendres dès qu'ils n'ont plus assez d'or pour entretenir leurs pompiers en continu. Trouve lequel des deux Vizirs est le plus facile à affamer et frappe-le en premier !

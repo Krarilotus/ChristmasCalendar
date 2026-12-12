@@ -385,3 +385,73 @@ door12_hint8: |
   Puedes reciclar la casa de la puerta y las torres para obtener más piedra. Puede que otros edificios también sean más útiles demolidos que en funcionamiento.
 door12_hint9: |
   Si puedes permitirte una catedral, los monjes pueden contener a las tropas terrestres mientras vendes espadas y armaduras con beneficio.
+door13_story: |
+  ## Puerta 13
+
+  ![Vista general del mapa de la puerta 13](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door13/Door13_preview.jpg)
+
+  Este mapa, oculto tras la monstruosidad monolítica que es la puerta 13, me llevó mucho tiempo terminarlo. Sigues adelante con tu viaje, cuyo último capítulo tuvo lugar el día de San Nicolás. Resulta que en realidad no mataste al Lobo, solo a uno de sus comandantes. Ha enviado a otra [**Rata**](#color:#1c5539) a seguir tu rastro, y acaba de alcanzarte. Está justo a tu lado, bloqueando la mitad de tu paso libre hacia los Visires. Aunque de todos modos son hostiles...
+
+  La historia se explicará sola en cuanto abras el mapa. Antes de eso, echa un vistazo a la imagen de vista previa arriba. Empiezas con tu ejército en la esquina inferior izquierda del mapa. Hay algunos ciervos para cazar y conseguir comida; aparte de eso, tienes unos cuantos edificios montados junto al río al norte. La Rata ha levantado su campamento mientras tú construías las 3 torres alrededor de tu base. Ahora que han llegado tus ballesteros de refuerzo, es hora de formar más tropas, levantar la economía y reclamar estas tierras.
+
+  Además de la Rata y tú, hay más enemigos en el campo de batalla. Arriba a la izquierda, el [**Califa**](#color:#800080) ha montado su campamento. Junto a él ves al [**Visir «El Azote»**](#color:#6d4100), alzándose sobre el paisaje en sus montañas de alegría. Es famoso por contentar a su pueblo con lujos y luego freírlo a impuestos hasta la bancarrota. A la derecha puedes ver al [**Visir «El Terrible»**](#color:#614706) dominando la montaña de\
+  tormento, donde somete a su gente a trabajar día y noche. Un **Sultán** tiene su bastión religioso encajado en los acantilados arriba a la derecha. Abajo a la derecha, un [**Felipe**](#color:#0000ff) se lo pasa en grande protegiendo su pequeña montaña. Todos colaboran en alianza.
+
+  Como de nuevo se trata de una misión donde **todo gira en torno al pensamiento estratégico**, tendrás que planificar y reintentar mucho. Sin duda, es el mapa más difícil hasta ahora, pero conforme sigas tu viaje ten por seguro que te toparás con escenarios aún más exigentes. Aun así, si no te apetece invertir tiempo en dar con la estrategia adecuada, lee algunos de estos consejos. ¡Pero si te gustan los retos, intenta resolver el mapa por tu cuenta!
+
+  [Pista 1](#hint:door13_hint1) [Pista 2](#hint:door13_hint2) [Pista 3](#hint:door13_hint3) [Pista 4](#hint:door13_hint4) [Pista 5](#hint:door13_hint5) [Pista 6](#hint:door13_hint6) [Pista 7](#hint:door13_hint7) [Pista 8](#hint:door13_hint8)
+
+  Bueno, ya veo que estas pistas generales para el principio de la partida pueden frustrarte un poco. Por eso me adelanté y preparé pistas más concretas para guiarte justo en la dirección correcta:
+
+  [Pista 9](#hint:door13_hint9) [Pista 10](#hint:door13_hint10) [Pista 11](#hint:door13_hint11) [Pista 12](#hint:door13_hint12) [Pista 13](#hint:door13_hint13) [Pista 14](#hint:door13_hint14) [Pista 15](#hint:door13_hint15) [Pista 16](#hint:door13_hint16) [Pista 17](#hint:door13_hint17) [Pista 18](#hint:door13_hint18) [Pista 19](#hint:door13_hint19) [Pista 20](#hint:door13_hint20) [Pista 21](#hint:door13_hint21) [Pista 22](#hint:door13_hint22) [Pista 23](#hint:door13_hint23) [Pista 24](#hint:door13_hint24)
+
+  Si sigues teniendo problemas, pásate por la sección de comentarios donde descargaste este mapa. Quizá puedas compartir tu opinión allí y pedir ayuda a otros jugadores que ya lo hayan completado. Espero que disfrutes muchísimo de este escenario. Como siempre, buena suerte y diviértete.\
+  por Krarilotus
+door13_hint1: |
+  La Rata es un escudo tras el que esconderse. Nos da terreno para crecer dentro. Y si de algún modo le ahorras una muerte temprana, tu mente empezará a concebir nuevas ideas...
+door13_hint2: |
+  La piedra tiene prioridad máxima. Conviene guardar siempre algo de piedra para reparar escaleras rotas.
+door13_hint3: |
+  Puedes crear caminos seguros usando murallas como escudos contra flechas para cubrir a tus campesinos.
+door13_hint4: |
+  Una catedral se amortiza con unos 42 habitantes en aproximadamente 3 años, solo con los impuestos, si antes no podías cobrarlos.
+door13_hint5: |
+  Tienes un espacio de granja poco seguro junto a tu cantera. Si no logras llevar el trigo a salvo, quizá te convenga más usar medias raciones y algo de producción de cerveza.
+door13_hint6: |
+  Tres buenas inversiones por eficiencia de oro para defender tu castillo contra unidades cuerpo a cuerpo: monjes, honderos y, sobre todo, lanzafuegos.
+door13_hint7: |
+  No puedes vender pan ni piedra de forma eficaz, así que busca otros productos que puedas fabricar y vender en grandes cantidades.
+door13_hint8: |
+  Cuando derrotes a la Rata, obtendrás acceso a muchísimo hierro. Te convendría tener tus defensas listas en un santiamén para protegerlo al instante.
+door13_hint9: |
+  Sería un desperdicio ir a matar a la Rata de inmediato.
+door13_hint10: |
+  No despliegues unidades a distancia contra la Rata hasta que puedas mantener esa masa crítica.
+door13_hint11: |
+  Necesitas algunos arqueros para proteger tus envíos de piedra de los arqueros de la Rata, o tu piedra nunca llegará al almacén.
+door13_hint12: |
+  Coloca tu almacén de modo que puedas producir ballestas en masa para venderlas. Mantener una gran producción de armas será la base de tu economía.
+door13_hint13: |
+  Si te quedas sin comida y cerveza, simplemente compra comida y pasa a medias raciones. Deberías tener oro suficiente comprando madera y vendiendo ballestas.
+door13_hint14: |
+  No vendas el hierro directamente; forja armaduras de metal, que se venden a mejor precio.
+door13_hint15: |
+  Necesitas al menos 40-50 de piedra antes de matar a la Rata. Así podrás construir una gran torre cuadrada con una balista para derribar las máquinas de asedio enemigas que te atacarán en cuanto pierdas tu escudo.
+door13_hint16: |
+  Coloca tus ballesteros y arqueros iniciales en la torrecita cercana a la cantera para mantenerla a salvo.
+door13_hint17: |
+  No olvides que puedes demoler estructuras para recuperar la mitad de su coste de construcción.
+door13_hint18: |
+  Bloquear la entrada directa a tu castillo hará que las tropas enemigas pasen a través de la Rata para llegar hasta ti.
+door13_hint19: |
+  Intenta superar a la Rata en puntuación cuanto antes, o casi todos los enemigos priorizarán atacarte a ti en vez de a ella.
+door13_hint20: |
+  Cuando la Rata muera, tendrás sitio para una granja más, que será destruida de vez en cuando. Si montas una granja lechera, cada vaca te rendirá 3 entregas de armadura de cuero.
+door13_hint21: |
+  Matar a Felipe te permite producir montones de hierro a la derecha y defenderlo mucho más fácilmente.
+door13_hint22: |
+  Felipe tiene mucha piedra detrás de su colina. Si logras asegurar la zona sur, dejarás de depender de la inestable piedra del norte.
+door13_hint23: |
+  Matar al Califa liberará espacio de unidades para asediar los castillos de los Visires. Muévete rápido para eliminar enemigos, o se alcanzará el límite de tropas del mapa.
+door13_hint24: |
+  Ambos Visires tienen castillos inmensos. Puedes intentar incendiarlos en cuanto se queden sin oro para mantener a sus bomberos constantemente. ¡Averigua a qué Visir es más fácil asfixiar y golpéalo primero!

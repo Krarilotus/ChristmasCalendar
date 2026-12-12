@@ -150,6 +150,21 @@
       "text_description_line_08": "",
       "scenario_briefing": "Kuzeybatı, güneydoğu ile savaşta. Kimse seni çağırmadı, ama sen de bu topraklara ayak bastın. Çatışmalarını kendi yararına kullanıp hepsine hükmetsene? Kolay olmayacak: görünürde hiçbir kaynak gelirin yok... ve eyvah, iki Fare de seni çoktan kahvaltılık sandı! Pazarımızın tarlalara giden yolunu kesiyorlar. Ürün istiyorsak kendimiz hasat etmeliyiz. En azından un satın alabiliriz. Temel ekonomin kurulu, yani onları ezip bu toprakları fethetmen artık an meselesi, değil mi efendim? Zalim elin seni zafere ve şana götürecek!"
     },
+    "door13": {
+      "mission_name": "Kapı 13",
+      "text_description_line_01": "Kurt'un komutanlarından birini öldürdük. Burada",
+      "text_description_line_02": "Selahaddin'in iki oğluyla karşılaşıyoruz: Vezir",
+      "text_description_line_03": "\"Korkunç\" ve Vezir \"Kırbaç\". Tek bir yol var:",
+      "text_description_line_04": "kalelerini yık, onları esir al ve konuştur. Bu",
+      "text_description_line_05": "lanet kasayı nasıl açacağımızı söylemek",
+      "text_description_line_06": "zorundalar!",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Kurt'un komutanlarından birini öldürdük. Ona kafa tuttuğumuz için bizi kesin avlayacak. Oysa tek istediğimiz bu büyüyü bozmak ya da en azından gizemi çözmek. Sonunda dağların öbür yanına geçtik, ama bir Fare izimizi sürdü. Burada Selahaddin'in iki oğlu, Vezir \"Korkunç\" ve Vezir \"Kırbaç\" yaşıyor, yerel lordlarla ittifak halinde. Hiç memnun görünmüyorlar, hele babalarını öldürdüğümüzden beri... Tek bir yol var: kalelerini yık, onları esir al ve konuştur. Bu lanet kasayı nasıl açacağımızı söylemek zorundalar! Önemli malların yerel pazarı onların elinde: taş, buğday, şerbetçiotu, hatta deri zır... yok yok, o sadece tükenmiş. Bu da ne? Bir şey seziyorsun... belki Kurt'un vasalı Fare'den senden bile çok nefret ediyorlar...",
+      "events": {
+        "rat-remembers": "Fare, Richard'ı ona kimin bıraktığını unutmadı. Bugün sancakları bizimkilerin yanında dalgalanıyor."
+      }
+    },
     "door05bonus": {
       "mission_name": "Bonus Kapı 5",
       "text_description_line_01": "Fareler tavuk kümesini bastı!",

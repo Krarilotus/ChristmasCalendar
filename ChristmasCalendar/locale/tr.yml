@@ -385,3 +385,73 @@ door12_hint8: |
   Daha fazla taş için kapı binasını ve kuleleri yıkıp geri dönüştürebilirsin. Bazı başka binalar da çalışmaktansa yıkıldığında daha faydalı olabilir.
 door12_hint9: |
   Bir katedral yaptırabilirsen, sen kârlı şekilde kılıç ve zırh satarken keşişler gelen kara birliklerini püskürtebilir.
+door13_story: |
+  ## Kapı 13
+
+  ![13. kapının haritasına genel bakış](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door13/Door13_preview.jpg)
+
+  Bu devasa yekpare geçidin, yani 13. kapının ardındaki haritayı tamamlamam çok uzun sürdü. Son bölümü Aziz Nikola Günü'nde yaşanan yolculuğuna devam ediyorsun. Meğer gerçekte Kurt'u değil, sadece komutanlarından birini öldürmüşsün. İzini sürmesi için başka bir [**Fare**](#color:#1c5539) göndermiş ve o da sana yetişmiş durumda. Hemen yanında, Vezirlere giden açık yolun yarısını kapatıyor. Gerçi onlar zaten düşman...
+
+  Haritayı açtığında hikâye zaten kendini anlatacak. Ama ondan önce yukarıdaki önizleme görseline bir göz at. Ordunla haritanın sol alt köşesinde başlıyorsun. Yiyecek için avlanabilecek birkaç geyik var; bunun dışında kuzeydeki nehir kıyısında kurulu birkaç binan bulunuyor. Sen üssünün etrafına 3 kule dikerken Fare kampını kurmuş. Destek arbaletçilerin de geldiğine göre artık daha fazla asker basıp ekonomiyi kurma ve bu toprağı ele geçirme vakti.
+
+  Fare ve senin dışında savaş alanında başka düşmanlar da var. Sol üst köşede [**Halife**](#color:#800080) kampını kurmuş. Hemen yanında [**Vezir "Kırbaç"**](#color:#6d4100), neşe dağlarından manzaraya tepeden bakıyor. Halkını güzel şeylerle şımartıp sonra iflas edene kadar vergiye boğmasıyla tanınır. Sağ tarafta ise [**Vezir "Korkunç"**](#color:#614706),\
+  eziyet dağına hükmediyor ve halkını gece gündüz çalıştırıyor. Bir **Sultan**, sağ üst köşedeki kayalıkların içine dini kalesini kurmuş. Sağ altta ise bir [**Phillip**](#color:#0000ff) küçük dağını koruyarak keyfine bakıyor. Hepsi ittifak halinde birlikte hareket ediyor.
+
+  Bu yine **her şeyin stratejik düşünmeye dayandığı** bir görev olduğu için çok plan yapman ve defalarca denemen gerekecek. Hiç kuşkusuz şimdiye kadarki en zor harita bu, ama yolculuğuna devam ettikçe daha da zorlu senaryolarla karşılaşacağından emin olabilirsin. Yine de doğru stratejiyi bulmaya fazla zaman harcamak istemiyorsan bu ipuçlarından bazılarını oku. Ama meydan okumayı seviyorsan haritayı kendi başına çözmeyi dene!
+
+  [İpucu 1](#hint:door13_hint1) [İpucu 2](#hint:door13_hint2) [İpucu 3](#hint:door13_hint3) [İpucu 4](#hint:door13_hint4) [İpucu 5](#hint:door13_hint5) [İpucu 6](#hint:door13_hint6) [İpucu 7](#hint:door13_hint7) [İpucu 8](#hint:door13_hint8)
+
+  Pekâlâ, oyunun başı için bu genel ipuçlarının biraz sinir bozucu olabileceğini görüyorum. Bu yüzden ileriyi düşünüp seni tam doğru yöne çevirecek daha net ipuçları hazırladım:
+
+  [İpucu 9](#hint:door13_hint9) [İpucu 10](#hint:door13_hint10) [İpucu 11](#hint:door13_hint11) [İpucu 12](#hint:door13_hint12) [İpucu 13](#hint:door13_hint13) [İpucu 14](#hint:door13_hint14) [İpucu 15](#hint:door13_hint15) [İpucu 16](#hint:door13_hint16) [İpucu 17](#hint:door13_hint17) [İpucu 18](#hint:door13_hint18) [İpucu 19](#hint:door13_hint19) [İpucu 20](#hint:door13_hint20) [İpucu 21](#hint:door13_hint21) [İpucu 22](#hint:door13_hint22) [İpucu 23](#hint:door13_hint23) [İpucu 24](#hint:door13_hint24)
+
+  Hâlâ zorlanıyorsan bu haritayı indirdiğin yerdeki geri bildirim bölümüne bir göz at. Belki orada fikrini paylaşıp haritayı çoktan bitirmiş oyunculardan yardım alabilirsin. Umarım bu senaryoda harika vakit geçirirsin. Her zamanki gibi bol şans ve iyi eğlenceler.\
+  Krarilotus tarafından
+door13_hint1: |
+  Fare, arkasına saklanılacak bir kalkandır. Bize içeride büyüyecek bir alan sağlar. Onu erken ölümden kurtarabilirsen, zihnin yeni fikirler üretmeye başlayacaktır...
+door13_hint2: |
+  Taş en yüksek önceliktir. Yıkılan merdivenleri onarmak için elinde mutlaka her zaman bir miktar taş bulundur.
+door13_hint3: |
+  Köylülerini koruyan ok kalkanları gibi surlar kullanarak güvenli geçiş yolları oluşturabilirsin.
+door13_hint4: |
+  Daha önce vergi alamıyorsan, yaklaşık 42 nüfusla bir katedral yalnızca vergilerden kabaca 3 yılda kendi masrafını çıkarır.
+door13_hint5: |
+  Taş ocağının yanında güvensiz bir tarla alanın var. Buğdayı güvenle taşıyamıyorsan, yarım erzak ve biraz bira üretimi daha iyi olabilir.
+door13_hint6: |
+  Kaleni yakın dövüş birliklerine karşı altın verimliliği açısından savunmak için üç öneri: keşişler, sapancılar ve özellikle ateş atıcılar.
+door13_hint7: |
+  Ekmek veya taşı verimli şekilde satamazsın; o yüzden büyük miktarda üretip satabileceğin başka ürünler bul.
+door13_hint8: |
+  Fare'yi indirdiğinde bolca demire erişim kazanırsın. Hemen savunmanı kurup onu anında koruma altına alman büyük fayda sağlar.
+door13_hint9: |
+  Hemen gidip Fare'yi öldürmek büyük israf olur.
+door13_hint10: |
+  Kritik bir sayıya ulaşıp bunu koruyabilecek duruma gelmeden Fare'ye karşı menzilli birlik yerleştirme.
+door13_hint11: |
+  Taş sevkiyatını Fare'nin okçularından korumak için birkaç okçun olmalı, yoksa taşın depona asla ulaşmaz.
+door13_hint12: |
+  Deponu satmak üzere seri arbalet üretecek şekilde yerleştir. Güçlü bir silah üretimi temel ekonomin olacak.
+door13_hint13: |
+  Yiyecek ve bira biterse, sadece yiyecek satın al ve yarım erzağa geç. Odun alıp arbalet satarak yeterince altının olacaktır.
+door13_hint14: |
+  Demiri doğrudan satma; bunun yerine daha yüksek fiyata satılan demir zırhlar üret.
+door13_hint15: |
+  Fare'yi öldürmeden önce en az 40–50 taşın olsun. Böylece kalkanını kaybettiğinde sana saldıracak düşman kuşatma araçlarını vurmak için balistalı bir büyük kare kule dikebilirsin.
+door13_hint16: |
+  Taş ocağını güvende tutmak için başlangıç arbaletçilerini ve okçularını ocağın yanındaki küçük kuleye yerleştir.
+door13_hint17: |
+  Unutma, yapıları yıkarak inşa maliyetlerinin yarısını geri alabilirsin.
+door13_hint18: |
+  Kalene doğrudan girişi kapatmak, düşman birliklerinin sana ulaşmak için Fare'nin içinden geçmesine yol açar.
+door13_hint19: |
+  Puan olarak Fare'yi olabildiğince çabuk geçmeye çalış, yoksa neredeyse tüm düşmanlar onun yerine sana öncelik verir.
+door13_hint20: |
+  Fare öldüğünde zaman zaman yıkılacak bir tarla alanın daha açılır. Oraya mandıra kurarsan her inek sana 3 deri zırh sevkiyatı sağlar.
+door13_hint21: |
+  Phillip'i öldürmek sağ tarafta bolca demir üretmeni ve bunu çok daha kolay korumanı sağlar.
+door13_hint22: |
+  Phillip'in tepesinin arkasında bolca taş var. Alt tarafı güvenceye alırsan artık kuzeydeki riskli taşa bağımlı kalmazsın.
+door13_hint23: |
+  Halife'yi öldürmek, Vezirlerin kalelerini kuşatmak için daha fazla birlik limiti açar. Düşmanları hızlıca elemeye bak, yoksa haritanın asker limitine ulaşılır.
+door13_hint24: |
+  İki Vezirin de devasa kaleleri var. İtfaiyelerini sürekli besleyecek altınları bittiğinde onları yakmayı deneyebilirsin. Hangi Veziri ekonomik olarak çökertmenin daha kolay olduğunu bul ve önce ona vur!

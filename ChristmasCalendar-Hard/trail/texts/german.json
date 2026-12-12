@@ -150,6 +150,21 @@
       "text_description_line_08": "",
       "scenario_briefing": "Der Nordwesten liegt mit dem Südosten im Krieg. Niemand hat nach Euch gefragt, doch nun habt Ihr dieses Land ebenfalls betreten. Vielleicht lässt sich ihr Konflikt nutzen, um sie alle zu beherrschen? Einfach wird das nicht, denn offensichtliche Ressourceneinnahmen habt Ihr kaum... und oh nein, beide Ratten haben Euch bereits als leichtes Opfer für ihre Angriffe ausgewählt! Sie blockieren unserem Markt den Weg zu den Feldern. Wollen wir Ernte, müssen wir sie selbst einfahren. Immerhin können wir Mehl kaufen. Ihr habt eine gute Grundwirtschaft errichtet, also ist es nur eine Frage der Zeit, bis Ihr sie überwältigt und dieses Land erobert, nicht wahr, mein Lehnsherr? Eure grausame Hand führt zu Sieg und Ruhm!"
     },
+    "door13": {
+      "mission_name": "Türchen 13",
+      "text_description_line_01": "Wir haben einen Kommandanten des Wolfs",
+      "text_description_line_02": "ausgeschaltet. Wir treffen auf Saladins Soehne,",
+      "text_description_line_03": "auch bekannt als Wazir \"Der Schreckliche\" und",
+      "text_description_line_04": "Wazir \"Die Plage\". Daher bleibt nur eins:",
+      "text_description_line_05": "Zerstoere ihre Burgen und foltere die Wahrheit aus",
+      "text_description_line_06": "ihnen heraus! Dann oeffnen wir den Tresor!",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Wir haben einen Kommandanten des Wolfs ausgeschaltet. Da wir uns ihm widersetzen, wird er uns jagen! Wir wollen doch bloß diese Magie entzaubern oder zumindest ihr Mysterium lueften. Endlich erreichen wir die andere Seite der Berge, aber eine Ratte ist uns auf den Fersen. Wir treffen auf Saladins Soehne, auch bekannt als Wazir \"Der Schreckliche\" und Wazir \"Die Plage\". Sie regieren das Land in einer Allianz mit den oertlichen Fuersten. Sie scheinen allerdings bereits vom Tod ihres Vaters Kunde erhalten zu haben und sind nicht gut auf dich zu sprechen. Daher bleibt nur eins: Zerstoere ihre Burgen und foltere die Wahrheit aus ihnen heraus! Dann oeffnen wir den Tresor! Sie scheinen ein Handelsembargo verhängt zu haben ueber Gueter wie Stein, Weizen, Hopfen und sogar Leder Rues- ah nein, die sind bloß ausverkauft! Was ist das? Du riechst etwas... ah, die Ratte stinkt! Sie wird als Vasall des Wolfes noch mehr gehasst als du...",
+      "events": {
+        "rat-remembers": "Die Ratte hat nicht vergessen, wer ihr Richard überließ. Heute wehen ihre Banner an unserer Seite."
+      }
+    },
     "door05bonus": {
       "mission_name": "Bonus-Türchen 5",
       "text_description_line_01": "Ratten haben den Huehnerstall heimgesucht!",

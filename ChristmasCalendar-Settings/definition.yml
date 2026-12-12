@@ -1,7 +1,7 @@
 name: ChristmasCalendar-Settings
 display-name: "A Crusader's Christmas: Settings"
 author: Krarilotus, Monsterfish
-version: 1.0.20
+version: 1.0.21
 type: plugin
 game: [SHCE==1.41]
 tags: [scenarios]
@@ -18,7 +18,7 @@ dependencies:
   full-minimap: ^1.0.2
   smarter-walls: =1.0.26
   improved-siegeengines: =1.0.40
-  interface-visual-fixes: =1.0.1
+  interface-visual-fixes: =1.0.2
   ai-ox-tethers: =1.0.5
   aiv-troops-behaviour: =1.0.1
   attack-move: =1.0.4
@@ -42,7 +42,7 @@ dependencies:
   worker-delivery-fix: =1.0.0
   map-layer-fixes: =1.0.0
   scenario-settings-fix: =1.0.0
-  audio-fixes: =1.0.1
+  audio-fixes: =1.0.2
   autoclicker: =1.0.3
   themed-buildings: =1.0.6
   timeprovider: =0.1.0

@@ -150,6 +150,21 @@
       "text_description_line_08": "",
       "scenario_briefing": "Północny zachód walczy z południowym wschodem. Nikt cię nie zapraszał, ale postawiłeś stopę na tej ziemi. Może wykorzystasz ich konflikt, by rządzić wszystkimi? Łatwo nie będzie: nie widać żadnego źródła surowców... a, niech to, oba Szczury już widzą w tobie śniadanie! Blokują drogę z naszego targu na pola. Jeśli chcemy plonów, sami musimy je zebrać. Przynajmniej mąkę można kupić. Podstawy gospodarki już masz, więc to tylko kwestia czasu, aż ich zmiażdżysz i podbijesz tę ziemię, prawda, mój suwerenie? Twa okrutna ręka poprowadzi cię do zwycięstwa i chwały!"
     },
+    "door13": {
+      "mission_name": "Drzwi 13",
+      "text_description_line_01": "Zabiliśmy jednego z dowódców Wilka. Tu spotykamy",
+      "text_description_line_02": "dwóch synów Saladyna: Wezyra „Straszliwego” i",
+      "text_description_line_03": "Wezyra „Bicz Boży”. Jest tylko jedna droga:",
+      "text_description_line_04": "zniszczyć ich zamki, pojmać ich i zmusić do",
+      "text_description_line_05": "mówienia. Muszą zdradzić, jak otworzyć ten",
+      "text_description_line_06": "przeklęty sejf!",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Zabiliśmy jednego z dowódców Wilka. Skoro mu się przeciwstawiliśmy, na pewno będzie nas ścigał. Chcemy tylko zdjąć ten urok albo choć rozwiązać zagadkę. Wreszcie jesteśmy po drugiej stronie gór, ale Szczur szedł naszym tropem. Tu żyją dwaj synowie Saladyna, Wezyr „Straszliwy” i Wezyr „Bicz Boży”, sprzymierzeni z miejscowymi panami. Nie wyglądają na zadowolonych, zwłaszcza że zabiliśmy ich ojca... Jest tylko jedna droga: zniszczyć ich zamki, pojmać ich i zmusić do mówienia. Muszą zdradzić, jak otworzyć ten przeklęty sejf! Kontrolują miejscowy handel ważnymi towarami: kamieniem, pszenicą, chmielem, a nawet skórzanymi zbro... a nie, tych po prostu zabrakło. Co to? Coś wyczuwasz... może nienawidzą Szczura, wasala Wilka, jeszcze bardziej niż ciebie...",
+      "events": {
+        "rat-remembers": "Szczur pamięta, kto oddał mu Ryszarda. Dziś jego chorągwie powiewają u naszego boku."
+      }
+    },
     "door05bonus": {
       "mission_name": "Bonusowe Drzwi 5",
       "text_description_line_01": "Szczury opanowały kurnik!",

@@ -150,6 +150,21 @@
       "text_description_line_08": "",
       "scenario_briefing": "El noroeste está en guerra con el sureste. Nadie te ha llamado, pero ya has pisado esta tierra. ¿Y si aprovechas su conflicto para gobernarlos a todos? No será fácil: no tienes ninguna fuente de recursos a la vista... y, oh no, ¡las dos Ratas ya te ven como su desayuno! Cortan el camino de nuestro mercado a los campos. Si queremos cosechas, tendremos que recogerlas nosotros. Al menos podemos comprar harina. Ya tienes una buena economía básica, así que solo es cuestión de tiempo que los arrolles y conquistes esta tierra, ¿verdad, mi señor? ¡Tu mano cruel te llevará a la victoria y a la gloria!"
     },
+    "door13": {
+      "mission_name": "Puerta 13",
+      "text_description_line_01": "Hemos matado a uno de los comandantes del Lobo.",
+      "text_description_line_02": "Aquí están los dos hijos de Saladino, el Visir «El",
+      "text_description_line_03": "Terrible» y el Visir «El Azote». Solo hay un",
+      "text_description_line_04": "camino: destruir sus castillos, capturarlos y",
+      "text_description_line_05": "hacerlos hablar. ¡Tienen que decirnos cómo abrir",
+      "text_description_line_06": "este maldito cofre!",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Hemos matado a uno de los comandantes del Lobo. Ahora que le plantamos cara, seguro que nos dará caza. Solo queremos romper este hechizo o, al menos, resolver el misterio. Por fin cruzamos las montañas, pero una Rata nos ha seguido la pista. Aquí están los dos hijos de Saladino, el Visir «El Terrible» y el Visir «El Azote», aliados con los señores locales. No parecen contentos, y menos desde que matamos a su padre... Solo hay un camino: destruir sus castillos, capturarlos y hacerlos hablar. ¡Tienen que decirnos cómo abrir este maldito cofre! Controlan el mercado local de bienes importantes como piedra, trigo, lúpulo e incluso armaduras de cue... ah no, eso solo está agotado. ¿Qué es esto? Notas algo... quizá odian a la Rata, el vasallo del Lobo, aún más que a ti...",
+      "events": {
+        "rat-remembers": "La Rata no ha olvidado quién le dejó a Ricardo. Hoy sus estandartes ondean a nuestro lado."
+      }
+    },
     "door05bonus": {
       "mission_name": "Puerta bonus 5",
       "text_description_line_01": "¡Las ratas han plagado el gallinero!",

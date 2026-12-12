@@ -150,6 +150,21 @@
       "text_description_line_08": "",
       "scenario_briefing": "Il nord-ovest è in guerra con il sud-est. Nessuno ti ha invitato, ma ormai hai messo piede qui. E se sfruttassi il loro conflitto per dominarli tutti? Non sarà facile: non hai entrate di risorse in vista... e, oh no, i due Ratti ti vedono già come la loro colazione! Bloccano la strada del nostro mercato verso i campi. Se vogliamo un raccolto, dovremo mieterlo da soli. Almeno la farina si può comprare. La tua economia di base regge: ormai è solo questione di tempo prima di travolgerli e conquistare questa terra, vero, mio signore? La tua mano crudele ti porterà alla vittoria e alla gloria!"
     },
+    "door13": {
+      "mission_name": "Porta 13",
+      "text_description_line_01": "Abbiamo ucciso uno dei comandanti del Lupo. Qui",
+      "text_description_line_02": "incontriamo i due figli di Saladino, il Visir «Il",
+      "text_description_line_03": "Terribile» e il Visir «Il Flagello». C'è un solo",
+      "text_description_line_04": "modo: distruggere i loro castelli, catturarli e",
+      "text_description_line_05": "farli parlare. Devono dirci come aprire questo",
+      "text_description_line_06": "maledetto forziere!",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Abbiamo ucciso uno dei comandanti del Lupo. Ora che ci siamo opposti, di sicuro ci darà la caccia. Vogliamo solo spezzare l'incantesimo, o almeno risolvere il mistero. Finalmente siamo dall'altra parte dei monti, ma un Ratto ci ha seguiti. Qui ci sono i due figli di Saladino, il Visir «Il Terribile» e il Visir «Il Flagello», alleati con i signori locali. Non sembrano contenti, soprattutto da quando abbiamo ucciso il loro padre... C'è un solo modo: distruggere i loro castelli, catturarli e farli parlare. Devono dirci come aprire questo maledetto forziere! Controllano il mercato locale di beni importanti come pietra, grano, luppolo e perfino armature di cuo... ah no, quelle sono solo esaurite. Che cos'è? Fiuti qualcosa... forse odiano il Ratto, vassallo del Lupo, ancora più di te...",
+      "events": {
+        "rat-remembers": "Il Ratto non ha dimenticato chi gli ha lasciato Riccardo. Oggi i suoi stendardi sventolano al nostro fianco."
+      }
+    },
     "door05bonus": {
       "mission_name": "Porta bonus 5",
       "text_description_line_01": "I ratti hanno infestato il pollaio!",

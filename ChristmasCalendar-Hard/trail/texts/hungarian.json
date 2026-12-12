@@ -150,6 +150,21 @@
       "text_description_line_08": "",
       "scenario_briefing": "Az északnyugat háborúban áll a délkelettel. Senki sem hívott, de már ide tetted a lábad. Mi lenne, ha a viszályukat kihasználva mindannyiuk fölött uralkodnál? Nem lesz könnyű: nyersanyag-bevételnek nyoma sincs... és jaj, a két Patkány már reggelinek néz! Elzárják a piacunk útját a földekhez. Ha termést akarunk, magunknak kell learatnunk. Lisztet legalább vehetünk. Az alapgazdaságod áll, így már csak idő kérdése, hogy elsöpörd őket és meghódítsd ezt a földet, igaz, hűbéruram? Kegyetlen kezed győzelemre és dicsőségre visz!"
     },
+    "door13": {
+      "mission_name": "13. ajtó",
+      "text_description_line_01": "Megöltük a Farkas egyik parancsnokát. Itt Szaladin",
+      "text_description_line_02": "két fiával találkozunk: Vezír, „A Rettenetes” és",
+      "text_description_line_03": "Vezír, „Az Ostor”. Egy út van: lerombolni a",
+      "text_description_line_04": "váraikat, foglyul ejteni őket és szóra bírni. Meg",
+      "text_description_line_05": "kell mondaniuk, hogyan nyílik ez az átkozott széf!",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Megöltük a Farkas egyik parancsnokát. Mivel ellenálltunk neki, biztosan vadászni fog ránk. Pedig csak meg akarjuk törni ezt a varázslatot, vagy legalább megfejteni a rejtélyt. Végre átjutottunk a hegyeken, de egy Patkány követte a nyomunkat. Itt él Szaladin két fia, Vezír, „A Rettenetes” és Vezír, „Az Ostor”, a helyi urakkal szövetségben. Nem tűnnek boldognak, főleg mióta megöltük az apjukat... Egy út van: lerombolni a váraikat, foglyul ejteni őket és szóra bírni. Meg kell mondaniuk, hogyan nyílik ez az átkozott széf! Ők uralják a fontos áruk helyi piacát: kő, búza, komló, sőt még a bőrpán... á nem, az csak elfogyott. Mi ez? Megérzel valamit... talán a Patkányt, a Farkas hűbéresét még nálad is jobban gyűlölik...",
+      "events": {
+        "rat-remembers": "A Patkány nem felejtette el, ki engedte át neki Richárdot. Ma az ő zászlói lobognak mellettünk."
+      }
+    },
     "door05bonus": {
       "mission_name": "Bónusz 5. ajtó",
       "text_description_line_01": "Patkányok lepték el a tyúkólat!",

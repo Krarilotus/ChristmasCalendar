@@ -150,6 +150,21 @@
       "text_description_line_08": "",
       "scenario_briefing": "Le Nord-Ouest est en guerre contre le Sud-Est. Personne ne vous a invité, mais vous voilà sur ces terres. Et si vous profitiez de leur conflit pour régner sur tous ? Pas simple : vous n'avez aucun revenu de ressources en vue... et, oh non, les deux Rats vous prennent déjà pour leur petit-déjeuner ! Ils coupent la route de notre marché vers les champs. Si nous voulons des récoltes, il faudra les faire nous-mêmes. On peut au moins acheter de la farine. Votre économie de base tient debout : ce n'est plus qu'une question de temps avant de les submerger et de conquérir ces terres, n'est-ce pas, mon suzerain ? Votre main cruelle vous mènera à la victoire et à la gloire !"
     },
+    "door13": {
+      "mission_name": "Porte 13",
+      "text_description_line_01": "Nous avons tué l'un des commandants du Loup. Voici",
+      "text_description_line_02": "les deux fils de Saladin, le Vizir « Le Terrible »",
+      "text_description_line_03": "et le Vizir « Le Fléau ». Une seule solution :",
+      "text_description_line_04": "détruire leurs châteaux, les capturer et les faire",
+      "text_description_line_05": "parler. Ils doivent révéler comment ouvrir ce",
+      "text_description_line_06": "maudit coffre !",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Nous avons tué l'un des commandants du Loup. Puisque nous défions ses prétentions, il va nous traquer. Nous voulons juste briser ce sort, ou au moins percer ce mystère. Nous voici enfin de l'autre côté des montagnes, mais un Rat a suivi nos traces. Ici vivent les deux fils de Saladin, le Vizir « Le Terrible » et le Vizir « Le Fléau », alliés aux seigneurs locaux. Ils n'ont pas l'air ravis, surtout depuis que nous avons tué leur père... Une seule solution : détruire leurs châteaux, les capturer et les faire parler. Ils doivent révéler comment ouvrir ce maudit coffre ! Ils tiennent le marché local des biens importants : pierre, blé, houblon et même les armures de cu... ah non, ça, c'est juste en rupture de stock. Mais qu'est-ce que c'est ? Vous flairez quelque chose... peut-être détestent-ils le Rat, vassal du Loup, encore plus que vous...",
+      "events": {
+        "rat-remembers": "Le Rat n'a pas oublié qui lui a laissé Richard. Aujourd'hui, ses bannières flottent à nos côtés."
+      }
+    },
     "door05bonus": {
       "mission_name": "Porte bonus 5",
       "text_description_line_01": "Les rats ont envahi le poulailler !",
