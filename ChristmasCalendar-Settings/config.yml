@@ -1067,6 +1067,12 @@ config-sparse:
           spread_outlines:
             contents:
               suggested-value: true
+          plant_variants:
+            contents:
+              suggested-value: true
+          plant_colours:
+            contents:
+              suggested-value: true
         textures:
           gravel_and_iron:
             contents:
@@ -1075,6 +1081,9 @@ config-sparse:
             contents:
               suggested-value: true
           mask_by_type:
+            contents:
+              suggested-value: true
+          below_objects:
             contents:
               suggested-value: true
         water:
@@ -1103,11 +1112,23 @@ config-sparse:
           remove_lost:
             contents:
               suggested-value: true
+          tile_tools:
+            contents:
+              suggested-value: true
+          ground_toggle:
+            contents:
+              suggested-value: true
         heights:
           max_height:
             contents:
               suggested-value: true
           tool_options:
+            contents:
+              suggested-value: true
+          absolute:
+            contents:
+              suggested-value: true
+          ford_depth:
             contents:
               suggested-value: true
         castle:
@@ -1180,6 +1201,12 @@ config-sparse:
           moat_removal_keeps_ground:
             contents:
               suggested-value: true
+          moat_any_height:
+            contents:
+              suggested-value: true
+          moat_dug_keep_ground:
+            contents:
+              suggested-value: true
         herds:
           panel:
             contents:
@@ -1223,6 +1250,9 @@ config-sparse:
             contents:
               suggested-value: true
           camera_edge:
+            contents:
+              suggested-value: true
+          extreme_maps:
             contents:
               suggested-value: true
         menu:
