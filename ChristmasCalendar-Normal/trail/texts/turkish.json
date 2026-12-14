@@ -177,6 +177,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Lordum, Lordum! Halife adamlarımıza ateş ediyor. Bizi yakacak, Lordum! Neredesiniz? \"Sessiz ol, silahtar! Bu işi kendim hallediyorum. Cesur adamlarım bu savaşı bitirmeme yardım edecek! Hey, sen, kılıççı, şu kapıyı yıkmama yardım et. Daha fazla vakit kaybetmeyelim, ondan sonra üç ayak takımı daha var. Hadi çabuk, sonra kaleyi tahkim edip ekonomiyi kuracağız. İleri!\""
     },
+    "door15": {
+      "mission_name": "Kapı 15",
+      "text_description_line_01": "Lordum, adamlarını hazırla! Sayıca azız. İki okçu",
+      "text_description_line_02": "ustası ve bir mızrak ustası bizim için çalışıyor,",
+      "text_description_line_03": "ama sırlarını paylaşmıyorlar, onları hayatta tut.",
+      "text_description_line_04": "Bu başrahipler kanına susamış.",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Lordum, adamlarını hazırla! Sayıca azız. İki okçu ustası ve bir mızrak ustası bizim için çalışıyor, ama sırlarını paylaşmıyorlar, o yüzden onları hayatta ve iş başında tut. Neyse ki kılıç ve demir zırh yapmayı biliyoruz; keşişleri de elimizden geldiğince kullanmalıyız! Sakin ol, efendim: elimizde fazla bir şey yok ve bu başrahipler kanına susamış."
+    },
     "door05bonus": {
       "mission_name": "Bonus Kapı 5",
       "text_description_line_01": "Fareler tavuk kümesini bastı!",

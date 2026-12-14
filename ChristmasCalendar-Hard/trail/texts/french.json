@@ -177,6 +177,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Sire, Sire ! Le Calife tire sur nos hommes. Il va nous faire griller, Sire ! Où êtes-vous ? « Silence, écuyer ! Je m'en occupe moi-même. Mes braves vont m'aider à finir ce combat ! Toi, l'épéiste, aide-moi à enfoncer cette porte. Pas de temps à perdre, il reste trois autres manants à mater après lui. Alors vite, puis nous fortifierons le château et lancerons l'économie. En avant ! »"
     },
+    "door15": {
+      "mission_name": "Porte 15",
+      "text_description_line_01": "Sire, préparez vos hommes ! Nous sommes en",
+      "text_description_line_02": "infériorité numérique. Deux fabricants d'arcs et",
+      "text_description_line_03": "un tourneur de piques travaillent pour nous, sans",
+      "text_description_line_04": "livrer leurs secrets : gardez-les en vie. Ces",
+      "text_description_line_05": "abbés ont soif de votre sang.",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Sire, préparez vos hommes ! Nous sommes en infériorité numérique. Deux fabricants d'arcs et un tourneur de piques travaillent pour nous, mais ils ne livrent pas leurs secrets : gardez-les en vie et au travail. Nous savons quand même forger épées et armures de fer, et devrions employer des moines partout où c'est possible ! Gardez votre sang-froid, Sire : nous n'avons pas grand-chose, et ces abbés ont soif de votre sang."
+    },
     "door05bonus": {
       "mission_name": "Porte bonus 5",
       "text_description_line_01": "Les rats ont envahi le poulailler !",

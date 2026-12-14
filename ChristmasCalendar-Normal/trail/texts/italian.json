@@ -177,6 +177,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Mio signore, mio signore! Il Califfo spara sui nostri uomini. Ci arrostirà, mio signore! Dove siete? «Silenzio, scudiero! Ci penso io. I miei prodi mi aiuteranno a chiudere questa battaglia! Ehi tu, spadaccino, aiutami ad abbattere questa porta. Non perdiamo altro tempo, dopo di lui ci sono altri tre plebei da sistemare. Quindi sbrighiamoci, poi fortificheremo il castello e avvieremo l'economia. Avanti!»"
     },
+    "door15": {
+      "mission_name": "Porta 15",
+      "text_description_line_01": "Mio signore, preparate i vostri uomini! Siamo in",
+      "text_description_line_02": "inferiorità numerica. Abbiamo due arcai e un",
+      "text_description_line_03": "tornitore di picche, ma non svelano i loro",
+      "text_description_line_04": "segreti: teneteli in vita. Quegli abati hanno sete",
+      "text_description_line_05": "del vostro sangue.",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Mio signore, preparate i vostri uomini! Siamo in inferiorità numerica. Abbiamo due arcai e un tornitore di picche sotto contratto, ma non svelano i loro segreti, quindi teneteli in vita e al lavoro. Sappiamo però forgiare spade e armature di ferro, e dovremmo usare i monaci ovunque possibile! Restate calmo, sire: non abbiamo molto con cui lavorare, e quegli abati hanno sete del vostro sangue."
+    },
     "door05bonus": {
       "mission_name": "Porta bonus 5",
       "text_description_line_01": "I ratti hanno infestato il pollaio!",

@@ -485,3 +485,37 @@ door14_hint6: |
   Önce Sultan'ı halletmek sana Emir'e karşı güzel bir yüksek konum kazandırır ve çok daha fazla kaynak açar.
 door14_hint7: |
   Ateş balistalarına ve binalarını ateşe veren kölelere karşı itfaiye kurmak çok iyi bir fikirdir.
+door15_story: |
+  ## Kapı 15
+
+  ![15. kapının haritasına genel bakış](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door15/Door15_preview.jpg)
+
+  Aniden on beşinci kapıdan ışık süzülüyor. Ona tapınmak için diz çökmüyorsun; içinden yürüyüp ışığa dayanamamış üç kişinin daha bulunduğu bir haritada kendini buluyorsun.
+
+  Şimdi seni zorla kendi dinlerine sokmak istiyorlar. Barışçıl yoldan değil; mancınıklar, keşişler ve can yakan kılıçlılarla. Sadece birkaç okçu atölyen var ve onlara karşı bir plana ihtiyacın olacak.
+
+  Dağlar araziyi iki geniş geçitle bölüyor. Senin tarafında birkaç tarla alanı ve kaynak var, üç Başrahip ise bir gölet etrafındaki devasa vahayı paylaşıyor. Henüz devasa kalelerini bitirmediler, yani hazırlanmak için vaktin var. Ama vurduklarında sert vururlar.
+
+  [İpucu 1](#hint:door15_hint1) [İpucu 2](#hint:door15_hint2) [İpucu 3](#hint:door15_hint3) [İpucu 4](#hint:door15_hint4) [İpucu 5](#hint:door15_hint5) [İpucu 6](#hint:door15_hint6) [İpucu 7](#hint:door15_hint7) [İpucu 8](#hint:door15_hint8) [İpucu 9](#hint:door15_hint9) [İpucu 10](#hint:door15_hint10)
+
+  Krarilotus tarafından
+door15_hint1: |
+  Ana ekonomin bir kez daha ekmeğini kazanacak... dur, evet, kelimenin tam anlamıyla ekmek. Bir ekmek ekonomisi kur.
+door15_hint2: |
+  Katedralini çok geçe bırakma. Onların yakın dövüş birliklerini keşişlerle karşılamak hayati önem taşır.
+door15_hint3: |
+  Erkenden odun almak harikadır. Kendi ağaçların büyümeye devam ederken, hendeğin tamamlanmadan dışındaki bir sıra ağacı da kesebilirsin.
+door15_hint4: |
+  Bira ve hanlar, yiyecekten daha ucuza popülerlik sağlar. Bir katedralle birlikte yarım erzak bile değebilir.
+door15_hint5: |
+  Nispeten güvenli 3 taş ocağı, 2 demir madeni ve 3 tarla alabilirsin. Bunları erken kap ve olabildiğince uzun süre koru.
+door15_hint6: |
+  Negatif korku faktörü kısıtlı yay üretimini artırabilir, ama okçuların hasarını zayıflatır.
+door15_hint7: |
+  Daha fazla menzilli güce mi ihtiyacın var? Kulelerde daha çok kuşatma aracı kullan.
+door15_hint8: |
+  Birçok yapay zekâ hendekle zorlanır, ama surun tamamen kapalıysa hendeği doldurup geçeceklerdir.
+door15_hint9: |
+  Mızrakçılar üst geçitten gelen erken okçuları öldürebilir, böylece okçularını alt tarafta toplayabilirsin.
+door15_hint10: |
+  Mızrakçılar ve keşişler saldırgan duruşta daha hızlı koşar ve üst üste yığılır.

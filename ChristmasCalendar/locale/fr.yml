@@ -485,3 +485,37 @@ door14_hint6: |
   T'occuper du Sultan en premier te donne une bonne position dominante sur l'Émir et débloque bien plus de ressources.
 door14_hint7: |
   Une équipe de pompiers contre les balistes incendiaires et les esclaves qui mettent le feu à tes bâtiments est une excellente idée.
+door15_story: |
+  ## Porte 15
+
+  ![Vue d'ensemble de la carte de la porte 15](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door15/Door15_preview.jpg)
+
+  Soudain, une lumière vive jaillit de la quinzième porte. Tu ne tombes pas à genoux pour la vénérer : tu la franchis et te retrouves sur une carte avec trois autres qui, eux, n'ont pas su résister à la lumière.
+
+  Désormais, ils veulent te forcer à rejoindre leur religion. Pas pacifiquement, mais à coups de catapultes, de moines et de quelques épéistes bien douloureux. Tu n'as que peu de facteurs d'arcs et il va te falloir un plan pour les contrer.
+
+  Les montagnes divisent la contrée par deux larges passages. Ton côté compte quelques terres agricoles et ressources, tandis que les trois Abbés se partagent une immense oasis autour d'un étang. Ils n'ont pas encore dressé leurs gigantesques forteresses, tu as donc le temps de te préparer. Mais quand ils frappent, ils frappent fort.
+
+  [Indice 1](#hint:door15_hint1) [Indice 2](#hint:door15_hint2) [Indice 3](#hint:door15_hint3) [Indice 4](#hint:door15_hint4) [Indice 5](#hint:door15_hint5) [Indice 6](#hint:door15_hint6) [Indice 7](#hint:door15_hint7) [Indice 8](#hint:door15_hint8) [Indice 9](#hint:door15_hint9) [Indice 10](#hint:door15_hint10)
+
+  par Krarilotus
+door15_hint1: |
+  Ton économie principale va encore gagner son pain quotidien... enfin oui, littéralement du pain. Bâtis une économie boulangère.
+door15_hint2: |
+  Ne construis pas ta cathédrale trop tard. Opposer tes propres moines à leurs troupes de mêlée est indispensable.
+door15_hint3: |
+  Acheter du bois tôt est une excellente idée. Tu peux aussi couper une rangée d'arbres à l'extérieur de tes douves avant qu'elles ne soient terminées, pendant que ta propre forêt continue de pousser.
+door15_hint4: |
+  La bière et les auberges coûtent moins cher en popularité que la nourriture. Avec une cathédrale, passer aux demi-rations peut même valoir le coup.
+door15_hint5: |
+  Tu peux prendre 3 carrières relativement sûres, 2 mines de fer et 3 fermes. Prends-les tôt et protège-les aussi longtemps que possible.
+door15_hint6: |
+  Un facteur de peur négatif peut augmenter ta production limitée d'arcs, mais il réduit les dégâts de tes archers.
+door15_hint7: |
+  Besoin de plus de puissance à distance ? Installe plus d'engins de siège sur tes tours.
+door15_hint8: |
+  Beaucoup d'IA ont du mal avec les douves, mais elles creuseront pour passer si ton mur est complètement fermé.
+door15_hint9: |
+  Les lanciers peuvent éliminer les premiers archers venant du passage nord, ce qui te permet de regrouper tes archers en bas.
+door15_hint10: |
+  Les lanciers et les moines courent et s'empilent plus vite en posture agressive.

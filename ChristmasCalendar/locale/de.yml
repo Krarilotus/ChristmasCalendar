@@ -484,3 +484,37 @@ door14_hint6: |
   Wenn du zuerst den Sultan erledigst, bekommst du eine gute Position gegen Emir und deutlich mehr Ressourcen.
 door14_hint7: |
   Eine Feuerwehr gegen Feuerballisten und Sklaven, die deine Gebäude anzünden, ist eine gute Idee.
+door15_story: |
+  ## Türchen 15
+
+  ![Übersicht der Karte von Türchen 15](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door15/Door15_preview.jpg)
+
+  Durch Türchen 15 scheint Licht. Du fällst nicht auf die Knie, du gehst hindurch. Fehler? Vielleicht. Drinnen warten drei andere, die dem Leuchten offenbar auch nicht widerstehen konnten.
+
+  Jetzt wollen sie dich bekehren. Natürlich nicht mit Gesprächen, sondern mit Katapulten, Mönchen und ein paar Schwertkämpfern, die definitiv keine Friedensmission sind. Du hast nur wenige Bogenmacher und brauchst dringend einen Plan, bevor der Gottesdienst eskaliert.
+
+  Berge teilen das Land in zwei breite Durchgänge. Auf deiner Seite liegen ein paar Farmplätze und Ressourcen, die drei Äbte teilen sich eine fette Oase um einen Teich. Ihre Festungen stehen noch nicht ganz. Das ist die gute Nachricht. Die schlechte: Wenn sie fertig sind, wird gebetet, und zwar auf dich.
+
+  [Hinweis 1](#hint:door15_hint1) [Hinweis 2](#hint:door15_hint2) [Hinweis 3](#hint:door15_hint3) [Hinweis 4](#hint:door15_hint4) [Hinweis 5](#hint:door15_hint5) [Hinweis 6](#hint:door15_hint6) [Hinweis 7](#hint:door15_hint7) [Hinweis 8](#hint:door15_hint8) [Hinweis 9](#hint:door15_hint9) [Hinweis 10](#hint:door15_hint10)
+
+  von Krarilotus
+door15_hint1: |
+  Deine Hauptwirtschaft lebt wieder von Brot und Butter... Moment, ja, Brot. Baue eine Brotwirtschaft.
+door15_hint2: |
+  Baue deine Kathedrale nicht zu spät. Ihre Nahkämpfer mit eigenen Mönchen zu kontern ist entscheidend.
+door15_hint3: |
+  Früh Holz zu kaufen ist stark. Du kannst auch eine Baumreihe außerhalb deines Grabens fällen, bevor er fertig ist, während dein Wald weiter wächst.
+door15_hint4: |
+  Bier und Gasthäuser sind günstiger für Beliebtheit als Nahrung. Mit Kathedrale können sogar halbe Rationen lohnen.
+door15_hint5: |
+  Du kannst 3 relativ sichere Steinbrüche, 2 Eisenminen und 3 Farmen nehmen. Nimm sie früh und schütz sie so lange wie möglich.
+door15_hint6: |
+  Negativer Angstfaktor erhöht deine begrenzte Bogenproduktion, schwächt aber den Schaden deiner Bogenschützen.
+door15_hint7: |
+  Brauchst du mehr Fernkampf? Nutze mehr Belagerungsgeräte auf Türmen.
+door15_hint8: |
+  Viele KIs haben Probleme mit Graben, graben sich aber durch, wenn deine Mauer geschlossen ist.
+door15_hint9: |
+  Speerträger können frühe Bogenschützen vom oberen Pass erledigen, damit deine Bogenschützen unten bleiben.
+door15_hint10: |
+  Speerträger und Mönche laufen und stapeln schneller im aggressiven Modus.

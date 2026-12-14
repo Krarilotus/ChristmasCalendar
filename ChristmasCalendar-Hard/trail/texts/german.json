@@ -177,6 +177,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Mein Lord, mein Lord! Der Kalif feuert auf unsere Männer. Er wird uns in Brand setzen, mein Lord! Wo seid Ihr? \"Ruhe, Knappe! Ich kümmere mich selbst um das Problem. Meine tapferen Männer helfen mir, diesen Kampf zu beenden! He, du Schwertkämpfer, hilf mir, dieses Tor einzureißen. Wir wollen hier keine Zeit verlieren, danach warten noch drei weitere Plebejer auf uns. Also rasch erledigen, dann befestigen wir unsere Burg und bauen eine Wirtschaft auf. Vorwärts!\""
     },
+    "door15": {
+      "mission_name": "Türchen 15",
+      "text_description_line_01": "Macht die Männer bereit, mein Lord! Wir sind in",
+      "text_description_line_02": "der Unterzahl und die Äbte lechzen nach Blut. Zwei",
+      "text_description_line_03": "Bogenmacher und ein Lanzendreher arbeiten für uns,",
+      "text_description_line_04": "verraten aber keinen einzigen Trick. Haltet sie am",
+      "text_description_line_05": "Leben, sonst war's das mit der Produktion.",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Mein Lord, macht Eure Männer bereit! Wir sind in der Unterzahl. Zwei Bogenmacher und ein Lanzendreher stehen unter Vertrag, doch sie verraten ihre Geheimnisse nicht, also haltet sie am Leben und am Arbeiten. Schwerter und Eisenrüstungen können wir allerdings herstellen und Mönche sollten wir nutzen, wo immer es geht! Bleibt gelassen, Sire, wir haben nicht viel, womit wir arbeiten können, und diese Äbte dürsten nach Eurem Blut."
+    },
     "door05bonus": {
       "mission_name": "Bonus-Türchen 5",
       "text_description_line_01": "Ratten haben den Huehnerstall heimgesucht!",

@@ -177,6 +177,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "大人，大人！哈里发在向我们的人开火。他要把我们烧了，大人！您在哪儿？“安静，侍从！我亲自来解决。我的勇士们会帮我结束这场战斗！喂，你，剑士，帮我把这扇门砸开。别再浪费时间了，之后还有三个乡巴佬要收拾。动作快点，然后我们加固城堡，发展经济。出发！”"
     },
+    "door15": {
+      "mission_name": "第15扇门",
+      "text_description_line_01": "大人，让您的人做好准备！我们寡不敌众。有两个弓匠",
+      "text_description_line_02": "和一个长矛匠为我们干活，但他们不肯透露手艺，所以",
+      "text_description_line_03": "要保住他们的命。那些修道院长渴望您的血。",
+      "text_description_line_04": "",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "大人，让您的人做好准备！我们寡不敌众。有两个弓匠和一个长矛匠为我们干活，但他们不肯透露手艺，所以要保住他们的命，让他们一直干活。好在我们会打造剑和铁甲，还应尽量多用修道士！冷静点，陛下：我们手头不多，而那些修道院长渴望您的血。"
+    },
     "door05bonus": {
       "mission_name": "奖励第5扇门",
       "text_description_line_01": "老鼠把鸡窝给祸害了！在这场“小三鸡”支线任务里，",

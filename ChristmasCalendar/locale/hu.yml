@@ -485,3 +485,37 @@ door14_hint6: |
   Ha először a Szultánnal végzel, remek magaslatot kapsz Emír fölött, és sokkal több nyersanyag nyílik meg előtted.
 door14_hint7: |
   Egy tűzoltócsapat a tűzballiszták és az épületeidet felgyújtó rabszolgák ellen nagyon jó ötlet.
+door15_story: |
+  ## 15. ajtó
+
+  ![A(z) 15. ajtó térképének áttekintése](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door15/Door15_preview.jpg)
+
+  Hirtelen fény ragyog át a tizenötödik ajtón. Nem borulsz térdre előtte imádkozni — átsétálsz rajta, és egy olyan pályán találod magad három másikkal együtt, akik viszont nem bírtak ellenállni a fénynek.
+
+  Most erővel akarnak megtéríteni a vallásukra. Nem békésen, hanem katapultokkal, szerzetesekkel és néhány igen fájdalmas kardforgatóval. Csak kevés íjkészítőd van, így tervre lesz szükséged ellenük.
+
+  A hegyek két széles átjáróval osztják ketté a vidéket. A te oldaladon akad pár farmhely és nyersanyag, míg a három Apát egy hatalmas oázison osztozik egy tó körül. Még nem húzták fel óriási erődjeiket, így van időd felkészülni. Ha viszont lecsapnak, keményen ütnek.
+
+  [Tipp 1](#hint:door15_hint1) [Tipp 2](#hint:door15_hint2) [Tipp 3](#hint:door15_hint3) [Tipp 4](#hint:door15_hint4) [Tipp 5](#hint:door15_hint5) [Tipp 6](#hint:door15_hint6) [Tipp 7](#hint:door15_hint7) [Tipp 8](#hint:door15_hint8) [Tipp 9](#hint:door15_hint9) [Tipp 10](#hint:door15_hint10)
+
+  készítette: Krarilotus
+door15_hint1: |
+  A fő gazdaságod ismét a mindennapi kenyeréből él majd... várj csak, igen, szó szerint kenyérből. Építs kenyérgazdaságot.
+door15_hint2: |
+  Ne építsd túl későn a katedrálisodat. Létfontosságú, hogy saját szerzetesekkel vedd fel a versenyt a közelharcosaikkal.
+door15_hint3: |
+  Korán fát vásárolni remek húzás. A várárkod elkészülte előtt még egy sor fát ki is vághatsz rajta kívül, miközben a saját fáid tovább nőnek.
+door15_hint4: |
+  A sör és a fogadók olcsóbb népszerűséget adnak, mint az élelem. Katedrálissal még a fél adag is megérheti.
+door15_hint5: |
+  3 viszonylag biztonságos kőfejtőt, 2 vasbányát és 3 farmot foglalhatsz el. Vedd el őket korán, és védd meg minél tovább.
+door15_hint6: |
+  A negatív félelemfaktor növelheti a korlátozott íjtermelésedet, de gyengíti az íjászok sebzését.
+door15_hint7: |
+  Több távolsági tűzerő kell? Használj több ostromgépet a tornyokon.
+door15_hint8: |
+  Sok MI küszködik a várárokkal, de átássák magukat rajta, ha a falad teljesen zárt.
+door15_hint9: |
+  A lándzsások el tudják intézni a felső átjáróból érkező korai íjászokat, így alulra csoportosíthatod az íjászaidat.
+door15_hint10: |
+  A lándzsások és szerzetesek támadó harci módban gyorsabban futnak és tömörülnek.

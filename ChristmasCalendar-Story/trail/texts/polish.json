@@ -177,6 +177,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Panie, panie! Kalif strzela do naszych ludzi. Spali nas żywcem, panie! Gdzie jesteś? „Cisza, giermku! Sam się tym zajmę. Moi dzielni ludzie pomogą mi skończyć tę walkę! Hej, ty, miecznik, pomóż mi wyważyć tę bramę. Szkoda czasu, po nim zostaje jeszcze trzech prostaków. Więc migiem, a potem umocnimy zamek i rozkręcimy gospodarkę. Naprzód!”"
     },
+    "door15": {
+      "mission_name": "Drzwi 15",
+      "text_description_line_01": "Panie, szykuj ludzi! Mają nad nami przewagę",
+      "text_description_line_02": "liczebną. Pracuje dla nas dwóch łuczarzy i jeden",
+      "text_description_line_03": "tokarz pik, ale nie zdradzą swoich sekretów, więc",
+      "text_description_line_04": "dbaj o nich. Ci opaci łakną twojej krwi.",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Panie, szykuj ludzi! Mają nad nami przewagę liczebną. Pracuje dla nas dwóch łuczarzy i jeden tokarz pik, ale nie zdradzą swoich sekretów, więc dbaj, by żyli i pracowali. Umiemy za to wykuwać miecze i żelazne zbroje, a mnichów powinniśmy wykorzystać, gdzie się da! Zachowaj zimną krew, panie: niewiele mamy, a ci opaci łakną twojej krwi."
+    },
     "door05bonus": {
       "mission_name": "Bonusowe Drzwi 5",
       "text_description_line_01": "Szczury opanowały kurnik!",

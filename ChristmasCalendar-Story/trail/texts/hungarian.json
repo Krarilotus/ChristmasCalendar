@@ -177,6 +177,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Uram, Uram! A Kalifa lövi az embereinket. Fel fog gyújtani minket, Uram! Hol vagy? „Csend, apród! Majd én elintézem. Bátor embereim segítenek befejezni ezt a harcot! Hé, te ott, kardforgató, segíts betörni ezt a kaput. Ne vesztegessük az időt, utána még három pórral kell elbánni. Szóval gyorsan, aztán megerősítjük a várat, és beindítjuk a gazdaságot. Előre!”"
     },
+    "door15": {
+      "mission_name": "15. ajtó",
+      "text_description_line_01": "Uram, készítsd fel az embereidet! Túlerőben",
+      "text_description_line_02": "vannak. Két íjkészítő és egy csukaesztergályos",
+      "text_description_line_03": "dolgozik nekünk, de a titkaikat nem árulják el,",
+      "text_description_line_04": "úgyhogy vigyázz rájuk. Ezek az apátok a véredet",
+      "text_description_line_05": "szomjazzák.",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Uram, készítsd fel az embereidet! Túlerőben vannak. Két íjkészítő és egy csukaesztergályos dolgozik nekünk, de a titkaikat nem árulják el, úgyhogy tartsd őket életben és munkában. Kardot és vaspáncélt viszont tudunk kovácsolni, és ahol csak lehet, szerzeteseket kéne bevetni! Csak nyugalom, Uram: nincs sok mindenünk, és ezek az apátok a véredet szomjazzák."
+    },
     "door05bonus": {
       "mission_name": "Bónusz 5. ajtó",
       "text_description_line_01": "Patkányok lepték el a tyúkólat!",

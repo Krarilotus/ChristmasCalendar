@@ -177,6 +177,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "¡Mi señor, mi señor! El Califa está disparando a nuestros hombres. ¡Nos va a achicharrar, mi señor! ¿Dónde estáis? «¡Silencio, escudero! Yo me encargo. ¡Mis valientes me ayudarán a acabar esta lucha! Eh, tú, espadachín, ayúdame a echar abajo esta puerta. No perdamos más tiempo, que después quedan tres plebeyos más. Así que rapidito, y luego fortificaremos el castillo y levantaremos la economía. ¡En marcha!»"
     },
+    "door15": {
+      "mission_name": "Puerta 15",
+      "text_description_line_01": "¡Mi señor, preparad a vuestros hombres! Nos",
+      "text_description_line_02": "superan en número. Tenemos a dos flecheros y un",
+      "text_description_line_03": "tornero de picas, pero no comparten sus secretos:",
+      "text_description_line_04": "mantenedlos con vida. Esos abades tienen sed de",
+      "text_description_line_05": "vuestra sangre.",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "¡Mi señor, preparad a vuestros hombres! Nos superan en número. Tenemos a dos flecheros y un tornero de picas, pero no comparten sus secretos, así que mantenedlos con vida y trabajando. Eso sí, sabemos forjar espadas y armaduras de hierro, ¡y deberíamos usar monjes siempre que podamos! Mantened la calma, señor: no tenemos mucho con lo que trabajar, y esos abades tienen sed de vuestra sangre."
+    },
     "door05bonus": {
       "mission_name": "Puerta bonus 5",
       "text_description_line_01": "¡Las ratas han plagado el gallinero!",

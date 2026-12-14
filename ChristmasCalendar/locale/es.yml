@@ -485,3 +485,37 @@ door14_hint6: |
   Acabar primero con el Sultán te da una excelente posición elevada sobre el Emir y desbloquea muchos más recursos.
 door14_hint7: |
   Un servicio de bomberos contra las balistas de fuego y los esclavos que incendian tus edificios es una gran idea.
+door15_story: |
+  ## Puerta 15
+
+  ![Vista general del mapa de la puerta 15](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door15/Door15_preview.jpg)
+
+  De repente, una luz brilla a través de la decimoquinta puerta. No caes de rodillas para adorarla: la cruzas y te encuentras en un mapa con otros tres que no pudieron resistirse a la luz.
+
+  Ahora quieren obligarte a unirte a su religión. No pacíficamente, sino con catapultas, monjes y algunos espadachines bastante dolorosos. Solo tienes unos pocos fabricantes de arcos y necesitas un plan para contrarrestarlos.
+
+  Las montañas dividen el terreno con dos amplios pasos. Tu lado tiene algunos terrenos de cultivo y recursos, mientras los tres Abades comparten un enorme oasis alrededor de un estanque. Aún no han levantado sus enormes fortalezas, así que tienes tiempo para prepararte. Cuando golpean, golpean fuerte.
+
+  [Pista 1](#hint:door15_hint1) [Pista 2](#hint:door15_hint2) [Pista 3](#hint:door15_hint3) [Pista 4](#hint:door15_hint4) [Pista 5](#hint:door15_hint5) [Pista 6](#hint:door15_hint6) [Pista 7](#hint:door15_hint7) [Pista 8](#hint:door15_hint8) [Pista 9](#hint:door15_hint9) [Pista 10](#hint:door15_hint10)
+
+  por Krarilotus
+door15_hint1: |
+  Tu economía principal volverá a ganarse el pan de cada día... espera, sí, literalmente pan. Monta una economía panadera.
+door15_hint2: |
+  No tardes demasiado en construir tu catedral. Igualar a sus tropas cuerpo a cuerpo con monjes es crucial.
+door15_hint3: |
+  Comprar madera pronto es genial. También puedes talar una fila fuera de tu foso antes de terminarlo, mientras tus propios árboles siguen creciendo.
+door15_hint4: |
+  La cerveza y las posadas dan popularidad más barata que la comida. Con una catedral, incluso las medias raciones pueden merecer la pena.
+door15_hint5: |
+  Puedes tomar 3 canteras relativamente seguras, 2 minas de hierro y 3 granjas. Tómalas pronto y protégelas todo el tiempo que puedas.
+door15_hint6: |
+  El factor de miedo negativo puede aumentar tu limitada producción de arcos, pero reduce el daño de los arqueros.
+door15_hint7: |
+  ¿Necesitas más poder a distancia? Usa más máquinas de asedio en las torres.
+door15_hint8: |
+  Muchas IA tienen problemas con el foso, pero cavarán para atravesarlo si tu muralla está completamente cerrada.
+door15_hint9: |
+  Los lanceros pueden eliminar a los primeros arqueros del paso superior, dejándote agrupar arqueros en el inferior.
+door15_hint10: |
+  Los lanceros y monjes corren y se apilan más rápido en postura agresiva.
