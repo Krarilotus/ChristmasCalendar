@@ -13,6 +13,12 @@ config-sparse:
             suggested-value: '2026-12-25'
     smarter-walls:
       config:
+        repairRadius:
+          contents:
+            suggested-value: 3
+        repairAlt:
+          contents:
+            suggested-value: true
         crenellationHeights:
           contents:
             suggested-value: true
@@ -64,6 +70,12 @@ config-sparse:
     improved-siegeengines:
       config:
         catapults:
+          stances:
+            contents:
+              suggested-value: true
+          move_up:
+            contents:
+              suggested-value: true
           drop_destroyed:
             contents:
               suggested-value: true
@@ -96,6 +108,12 @@ config-sparse:
             contents:
               suggested-value: 10
         towers:
+          fall_damage:
+            contents:
+              suggested-value: 50
+          health_bar_drop:
+            contents:
+              suggested-value: 38
           crew:
             contents:
               suggested-value: true
@@ -122,6 +140,9 @@ config-sparse:
             contents:
               suggested-value: true
         oil:
+          impact:
+            contents:
+              suggested-value: 50
           aim:
             contents:
               suggested-value: true
@@ -650,6 +671,11 @@ config-sparse:
             InitialRole_Slave:
               contents:
                 suggested-value: dig
+    smooth-zoom:
+      config:
+        quiet_sound:
+          contents:
+            suggested-value: 40
     attack-move:
       config:
         waypoints:
@@ -660,6 +686,9 @@ config-sparse:
             contents:
               suggested-value: true
         stacking:
+          engines:
+            contents:
+              suggested-value: true
           alt:
             contents:
               suggested-value: true
@@ -1254,7 +1283,7 @@ config-sparse:
               suggested-value: true
           extreme_maps:
             contents:
-              suggested-value: false
+              suggested-value: true
         menu:
           always_update:
             contents:
