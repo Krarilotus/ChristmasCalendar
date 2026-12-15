@@ -1,0 +1,36 @@
+{
+  "$schema": "https://github.com/gynt/ucp-extension-custom-skirmish-trails/resources/mission.schema.json",
+  "format": 1,
+  "map_name": "Door16",
+  "mission_name": "Door 16",
+  "mission_type": "skirmish_scenario",
+  "difficulty_scaling": "none",
+  "scenario_player_name": "profile",
+  "text_description": [
+    "These rats are controlled by the Snake, found to",
+    "be the lord of this realm in the North-East. You",
+    "have only limited access to troops, but there is",
+    "no other way, but killing all these rats and this",
+    "snake to regain control of this realm.",
+    "Small mercy: an apothecary for your lord, and",
+    "wheat and bread at the market. Nobody conquers",
+    "a labyrinth on an empty stomach."
+  ],
+  "scenario_briefing": "These rats are controlled by the Snake, found to be the lord of this realm in the North-East. You have only limited access to troops, but there is no other way, but killing all these rats and this snake to regain control of this realm and flourish in wealth and growth. Beware, the rats will attack fast and full of energy. Maybe we can use this labyrinth to our advantage? There are resources and farmland scattered around us everywhere. Small mercy, Sire: an apothecary has set up shop to patch up your lord, and the market sells wheat and bread. Nobody conquers a labyrinth on an empty stomach. Take care Sire, I'm out! Peace :D",
+  "unit_limit": {
+    "formula": {
+      "base": 2500,
+      "offset": 40
+    }
+  },
+  "players": [
+    {}
+  ],
+  "icon": {
+    "available": 61,
+    "won": 62
+  },
+  "buildable": {
+    "hunters_post": 1
+  }
+}

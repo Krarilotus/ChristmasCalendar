@@ -518,3 +518,39 @@ door15_hint9: |
   Speerträger können frühe Bogenschützen vom oberen Pass erledigen, damit deine Bogenschützen unten bleiben.
 door15_hint10: |
   Speerträger und Mönche laufen und stapeln schneller im aggressiven Modus.
+door16_story: |
+  ## Türchen 16
+
+  ![Übersicht der Karte von Türchen 16](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door16/Door16_preview.jpg)
+
+  Du hast das Land von den Fanatikern zurückerobert, trittst durch das 16. Portal und merkst sofort: keine Ahnung, wo du hier gelandet bist. Sehr professionell.
+
+  Unten links hockt die [**Ratte**](#color:#6d4100) auf wertvollen Ressourcen. Oben rechts wartet der eigentliche Hausherr: die [**Schlange**](#color:#800080). Dazwischen wuseln fünf weitere **Ratten** herum, bereit jeden Befehl auszuführen und dir den Tag zu ruinieren.
+
+  Das Labyrinth ist dafür gebaut, alle zu verwirren, also herzlichen Glückwunsch: Es funktioniert. Du und die KI werdet mit Klippen, Mauern und Wegfindung ringen. Kannst du das Reich trotzdem holen? Kleiner Trost: Als Fernkämpfer bleiben dir im Grunde nur Schleuderer. Viel Spaß mit der Steinzeit.
+
+  [Hinweis 1](#hint:door16_hint1) [Hinweis 2](#hint:door16_hint2) [Hinweis 3](#hint:door16_hint3) [Hinweis 4](#hint:door16_hint4) [Hinweis 5](#hint:door16_hint5) [Hinweis 6](#hint:door16_hint6) [Hinweis 7](#hint:door16_hint7) [Hinweis 8](#hint:door16_hint8) [Hinweis 9](#hint:door16_hint9) [Hinweis 10](#hint:door16_hint10) [Hinweis 11](#hint:door16_hint11)
+
+  von Krarilotus
+door16_hint1: |
+  Schleuderer nahe eines feindlichen Bergfrieds können den Lord herauslocken, wenn keine stärkeren Nahkämpfer von dir in der Nähe sind.
+door16_hint2: |
+  Stapel deine Schleuderer im Kampf gegen einen Lord; billige Einheiten können ihn so erstaunlich effizient töten.
+door16_hint3: |
+  Wenn Schleuderer nicht reichen, nutze deinen Lord. Er hat mehr Leben. Später hast du auch Ritter.
+door16_hint4: |
+  Du kannst die Wege der KI zu deinem Gebiet mit Mauern im Labyrinth blockieren.
+door16_hint5: |
+  Kontrolliere den Eingang, den die KI nehmen muss, und stapel dort Schleuderer. Sie sind stark gegen Speerträger und Bogenschützen.
+door16_hint6: |
+  Untätige Bauern am Lagerfeuer passen hier vielleicht nicht; du hast wahrscheinlich genug Gold für billige Einheiten.
+door16_hint7: |
+  Ein Rush auf die [**Ratte**](#color:#6d4100) gibt dir sicheren Raum zur Expansion.
+door16_hint8: |
+  Bewege Schleuderer immer in ihre bevorzugte Reichweite gegen Bogenschützen.
+door16_hint9: |
+  Burgen anzuzünden ist möglich, aber Ausgabengebäude zu zerstören und dann den Lord wegen seiner Schatzkammer zu rushen kann besser sein.
+door16_hint10: |
+  Heile deinen Lord beim Apotheker, nachdem er einen Kill gesichert hat.
+door16_hint11: |
+  Du kannst unten und die Eisenklippen an der Seite mit Treppen verbinden. Eine Treppe ist vorhanden; lösche sie, wenn Gegner sie ausnutzen, und baue sie später neu.

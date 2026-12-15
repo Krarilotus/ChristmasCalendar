@@ -189,6 +189,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Mio signore, preparate i vostri uomini! Siamo in inferiorità numerica. Abbiamo due arcai e un tornitore di picche sotto contratto, ma non svelano i loro segreti, quindi teneteli in vita e al lavoro. Sappiamo però forgiare spade e armature di ferro, e dovremmo usare i monaci ovunque possibile! Restate calmo, sire: non abbiamo molto con cui lavorare, e quegli abati hanno sete del vostro sangue."
     },
+    "door16": {
+      "mission_name": "Porta 16",
+      "text_description_line_01": "Questi ratti obbediscono al Serpente, signore di",
+      "text_description_line_02": "questo regno a nord-est. Le tue truppe sono",
+      "text_description_line_03": "limitate, ma non c'è altra via: uccidi tutti",
+      "text_description_line_04": "questi ratti e questo serpente per riprenderti il",
+      "text_description_line_05": "regno.",
+      "text_description_line_06": "Buone notizie: genieri, baliste di fuoco,",
+      "text_description_line_07": "farmacista, cattedrale e cibo al mercato. Nessuno",
+      "text_description_line_08": "conquista un labirinto a stomaco vuoto.",
+      "scenario_briefing": "Questi ratti obbediscono al Serpente, signore di questo regno a nord-est. Le tue truppe sono limitate, ma non c'è altra via: uccidi tutti questi ratti e questo serpente per riprenderti il regno e farlo prosperare. Attento, i ratti attaccheranno veloci e pieni di energia. Possiamo sfruttare questo labirinto a nostro vantaggio? Risorse e terreni fertili sono sparsi ovunque intorno a noi. Buone notizie, sire: i genieri si sono trasferiti e non vedono l'ora di costruire baliste di fuoco, il farmacista ha disfatto le sue erbe e i preti hanno finalmente la loro cattedrale. Il mercato vende perfino luppolo, grano, pane, formaggio, carne e frutta. Nessuno conquista un labirinto a stomaco vuoto. Abbiate cura di voi, sire, io me la filo! Peace :D"
+    },
     "door05bonus": {
       "mission_name": "Porta bonus 5",
       "text_description_line_01": "I ratti hanno infestato il pollaio!",

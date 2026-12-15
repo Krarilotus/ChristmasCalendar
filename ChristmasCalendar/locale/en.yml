@@ -519,3 +519,39 @@ door15_hint9: |
   Spearmen can kill early archers from the top pass, letting you group archers at the bottom.
 door15_hint10: |
   Spearmen and monks run and stack faster in aggressive stance.
+door16_story: |
+  ## Door 16
+
+  ![Overview of the map of door 16](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door16/Door16_preview.jpg)
+
+  You conquered the land back from the fanatics and entered the 16th portal, only to realize you have no clue where you are.
+
+  Bottom left sits [**Rat**](#color:#6d4100) on valuable resources. In the top right waits the lord of this realm: [**Snake**](#color:#800080). Between them are five more **Rats**, ready to follow orders and throw everything at you.
+
+  The labyrinth is designed to confuse everyone. You and the AIs will struggle to navigate cliffs and walls. Can you conquer the land? Side note: your ranged unit options are reduced to slingers.
+
+  [Hint 1](#hint:door16_hint1) [Hint 2](#hint:door16_hint2) [Hint 3](#hint:door16_hint3) [Hint 4](#hint:door16_hint4) [Hint 5](#hint:door16_hint5) [Hint 6](#hint:door16_hint6) [Hint 7](#hint:door16_hint7) [Hint 8](#hint:door16_hint8) [Hint 9](#hint:door16_hint9) [Hint 10](#hint:door16_hint10) [Hint 11](#hint:door16_hint11)
+
+  by Krarilotus
+door16_hint1: |
+  Slingers near an enemy keep can lure out the lord if you have no stronger melee units nearby.
+door16_hint2: |
+  Stack slingers when fighting a lord; cheap units can kill him efficiently.
+door16_hint3: |
+  If slingers are not enough, use your lord. He has more health. Later you will have knights as well.
+door16_hint4: |
+  You can block AI pathing to your area with walls inside the labyrinth.
+door16_hint5: |
+  Control the entry point the AI must use and stack slingers there. They are efficient against spearmen and archers.
+door16_hint6: |
+  Idle peasants at the campfire may not suit this map; you likely have enough gold to recruit cheap units anytime.
+door16_hint7: |
+  Rushing [**Rat**](#color:#6d4100) gives you safe expansion space.
+door16_hint8: |
+  Move slingers into their preferred range against archers to win fights.
+door16_hint9: |
+  Burning enemy castles is possible, but destroying spending buildings and rushing the lord for his treasury can be better.
+door16_hint10: |
+  Heal your lord at the apothecary after securing a kill with him.
+door16_hint11: |
+  You can connect the bottom and side iron cliffs with stairs. One staircase is preinstalled; erase it if enemies abuse it, rebuild it later.

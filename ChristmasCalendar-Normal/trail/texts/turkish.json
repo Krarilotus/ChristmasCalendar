@@ -189,6 +189,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Lordum, adamlarını hazırla! Sayıca azız. İki okçu ustası ve bir mızrak ustası bizim için çalışıyor, ama sırlarını paylaşmıyorlar, o yüzden onları hayatta ve iş başında tut. Neyse ki kılıç ve demir zırh yapmayı biliyoruz; keşişleri de elimizden geldiğince kullanmalıyız! Sakin ol, efendim: elimizde fazla bir şey yok ve bu başrahipler kanına susamış."
     },
+    "door16": {
+      "mission_name": "Kapı 16",
+      "text_description_line_01": "Bu fareleri kuzeydoğudaki bu diyarın lordu Yılan",
+      "text_description_line_02": "yönetiyor. Askerlere erişimin kısıtlı, ama başka",
+      "text_description_line_03": "yolu yok: diyarı geri almak için bütün bu fareleri",
+      "text_description_line_04": "ve bu yılanı öldür.",
+      "text_description_line_05": "Küçük bir teselli: lordunu yamayacak bir eczacı",
+      "text_description_line_06": "ve pazarda buğday ile ekmek var. Kimse boş",
+      "text_description_line_07": "mideyle labirent fethedemez.",
+      "text_description_line_08": "",
+      "scenario_briefing": "Bu fareleri kuzeydoğudaki bu diyarın lordu Yılan yönetiyor. Askerlere erişimin kısıtlı, ama başka yolu yok: diyarı geri alıp zenginleştirmek için bütün bu fareleri ve bu yılanı öldür. Dikkat, fareler hızlı ve enerjik saldıracak. Belki bu labirenti lehimize kullanabiliriz? Kaynaklar ve tarlalar her yana dağılmış. Küçük bir teselli efendim: lordunu yamamak için bir eczacı dükkân açtı, pazarda da buğday ile ekmek satılıyor. Kimse boş mideyle labirent fethedemez. Kendine iyi bak efendim, ben kaçar! Peace :D"
+    },
     "door05bonus": {
       "mission_name": "Bonus Kapı 5",
       "text_description_line_01": "Fareler tavuk kümesini bastı!",

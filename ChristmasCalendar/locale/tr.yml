@@ -519,3 +519,39 @@ door15_hint9: |
   Mızrakçılar üst geçitten gelen erken okçuları öldürebilir, böylece okçularını alt tarafta toplayabilirsin.
 door15_hint10: |
   Mızrakçılar ve keşişler saldırgan duruşta daha hızlı koşar ve üst üste yığılır.
+door16_story: |
+  ## Kapı 16
+
+  ![16. kapının haritasına genel bakış](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door16/Door16_preview.jpg)
+
+  Toprakları fanatiklerden geri aldın ve 16. geçitten girdin — ta ki nerede olduğuna dair hiçbir fikrin olmadığını fark edene kadar.
+
+  Sol altta [**Fare**](#color:#6d4100) değerli kaynakların üzerinde oturuyor. Sağ üstte bu diyarın efendisi bekliyor: [**Yılan**](#color:#800080). Aralarında emirleri yerine getirmeye ve elindeki her şeyi üstüne atmaya hazır beş **Fare** daha var.
+
+  Labirent herkesin kafasını karıştırmak için tasarlanmış. Hem sen hem de yapay zekâlar uçurumlar ve duvarlar arasında yol bulmakta zorlanacaksınız. Bu diyarı fethedebilecek misin? Küçük bir not: menzilli birlik seçeneğin sadece sapancılarla sınırlı.
+
+  [İpucu 1](#hint:door16_hint1) [İpucu 2](#hint:door16_hint2) [İpucu 3](#hint:door16_hint3) [İpucu 4](#hint:door16_hint4) [İpucu 5](#hint:door16_hint5) [İpucu 6](#hint:door16_hint6) [İpucu 7](#hint:door16_hint7) [İpucu 8](#hint:door16_hint8) [İpucu 9](#hint:door16_hint9) [İpucu 10](#hint:door16_hint10) [İpucu 11](#hint:door16_hint11)
+
+  Krarilotus tarafından
+door16_hint1: |
+  Düşman iç kalesinin yakınındaki sapancılar, yakında daha güçlü yakın dövüş birliklerin yoksa lordu dışarı çekebilir.
+door16_hint2: |
+  Bir lordla savaşırken sapancıları üst üste yığ; ucuz birlikler onu şaşırtıcı derecede verimli öldürebilir.
+door16_hint3: |
+  Sapancılar yetmezse kendi lordunu kullan — daha fazla canı var. İleride şövalyelerin de olacak.
+door16_hint4: |
+  Labirentin içine duvarlar örerek yapay zekânın senin bölgene giden yollarını kapatabilirsin.
+door16_hint5: |
+  Yapay zekânın kullanmak zorunda olduğu giriş noktasını tut ve oraya sapancı yığ. Mızrakçılara ve okçulara karşı çok etkilidirler.
+door16_hint6: |
+  Kamp ateşinde boş duran köylüler bu haritaya pek uymayabilir; muhtemelen her an ucuz birlik toplayacak kadar altının olacaktır.
+door16_hint7: |
+  [**Fare**](#color:#6d4100)'ye erken baskın yapmak sana güvenli bir genişleme alanı verir.
+door16_hint8: |
+  Okçulara karşı çatışmaları kazanmak için sapancıları tercih ettikleri menzile getir.
+door16_hint9: |
+  Düşman kalelerini yakmak mümkün, ama altın harcadıkları binaları yıkıp hazinesi için lorda saldırmak daha iyi olabilir.
+door16_hint10: |
+  Lordunla bir düşmanı öldürdükten sonra onu eczacıda iyileştir.
+door16_hint11: |
+  Alt ve yan demir kayalıklarını merdivenlerle bağlayabilirsin. Bir merdiven baştan kurulu; düşmanlar bunu suistimal ederse sil, sonra tekrar yap.

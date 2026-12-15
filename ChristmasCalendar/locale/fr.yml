@@ -519,3 +519,39 @@ door15_hint9: |
   Les lanciers peuvent éliminer les premiers archers venant du passage nord, ce qui te permet de regrouper tes archers en bas.
 door15_hint10: |
   Les lanciers et les moines courent et s'empilent plus vite en posture agressive.
+door16_story: |
+  ## Porte 16
+
+  ![Vue d'ensemble de la carte de la porte 16](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door16/Door16_preview.jpg)
+
+  Tu as reconquis ces terres sur les fanatiques et franchi le 16e portail, avant de réaliser que tu n'as pas la moindre idée d'où tu es.
+
+  En bas à gauche, le [**Rat**](#color:#6d4100) trône sur de précieuses ressources. En haut à droite t'attend le maître des lieux : le [**Serpent**](#color:#800080). Entre eux, cinq autres **Rats** sont prêts à obéir aux ordres et à te jeter tout ce qu'ils ont à la figure.
+
+  Le labyrinthe est conçu pour désorienter tout le monde. Toi comme les IA aurez du mal à vous repérer entre les falaises et les murs. Parviendras-tu à conquérir ce territoire ? Petit détail au passage : tes unités à distance se limitent aux frondeurs.
+
+  [Indice 1](#hint:door16_hint1) [Indice 2](#hint:door16_hint2) [Indice 3](#hint:door16_hint3) [Indice 4](#hint:door16_hint4) [Indice 5](#hint:door16_hint5) [Indice 6](#hint:door16_hint6) [Indice 7](#hint:door16_hint7) [Indice 8](#hint:door16_hint8) [Indice 9](#hint:door16_hint9) [Indice 10](#hint:door16_hint10) [Indice 11](#hint:door16_hint11)
+
+  par Krarilotus
+door16_hint1: |
+  Des frondeurs proches d'un donjon ennemi peuvent attirer le Seigneur dehors si tu n'as aucune unité de mêlée plus forte à proximité.
+door16_hint2: |
+  Empile tes frondeurs pour combattre un Seigneur : des unités bon marché peuvent le tuer très efficacement.
+door16_hint3: |
+  Si les frondeurs ne suffisent pas, utilise ton Seigneur : il a plus de points de vie. Plus tard, tu auras aussi des chevaliers.
+door16_hint4: |
+  Tu peux bloquer la recherche de chemin de l'IA vers ta zone avec des murs dans le labyrinthe.
+door16_hint5: |
+  Contrôle le point d'entrée que l'IA est obligée d'emprunter et empile des frondeurs à cet endroit. Ils sont très efficaces contre les lanciers et les archers.
+door16_hint6: |
+  Laisser des paysans oisifs autour du feu de camp n'est peut-être pas adapté à cette carte : tu as probablement assez d'or pour recruter des unités bon marché à tout moment.
+door16_hint7: |
+  Foncer sur le [**Rat**](#color:#6d4100) dès le début t'offre un espace d'expansion sûr.
+door16_hint8: |
+  Déplace tes frondeurs à leur portée optimale contre les archers pour remporter tes duels.
+door16_hint9: |
+  Brûler les châteaux ennemis est possible, mais détruire leurs bâtiments de dépense puis foncer sur le Seigneur pour son trésor peut s'avérer plus rentable.
+door16_hint10: |
+  Soigne ton Seigneur chez l'apothicaire après qu'il a achevé un adversaire.
+door16_hint11: |
+  Tu peux relier les falaises de fer du bas et du côté avec des escaliers. Un escalier est déjà installé : supprime-le si les ennemis en abusent, puis reconstruis-le plus tard.

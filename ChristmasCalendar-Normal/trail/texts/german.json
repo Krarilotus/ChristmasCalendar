@@ -189,6 +189,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Mein Lord, macht Eure Männer bereit! Wir sind in der Unterzahl. Zwei Bogenmacher und ein Lanzendreher stehen unter Vertrag, doch sie verraten ihre Geheimnisse nicht, also haltet sie am Leben und am Arbeiten. Schwerter und Eisenrüstungen können wir allerdings herstellen und Mönche sollten wir nutzen, wo immer es geht! Bleibt gelassen, Sire, wir haben nicht viel, womit wir arbeiten können, und diese Äbte dürsten nach Eurem Blut."
     },
+    "door16": {
+      "mission_name": "Türchen 16",
+      "text_description_line_01": "Dieses Rattennest gehorcht der Schlange im",
+      "text_description_line_02": "Nordosten. Ihr habt nur begrenzte Truppen, kaum",
+      "text_description_line_03": "Luxus und ein Labyrinth. Die Ratten greifen",
+      "text_description_line_04": "schnell und giftig an. Schlagt Euch Stück für",
+      "text_description_line_05": "Stück durch. Am Ende gehört dieses Reich wieder",
+      "text_description_line_06": "uns.",
+      "text_description_line_07": "Immerhin: eine Apotheke zum Verarzten und",
+      "text_description_line_08": "Getreide und Brot auf dem Markt.",
+      "scenario_briefing": "Diese Ratten werden von der Schlange kontrolliert, die sich als Herr dieses Reiches im Nordosten herausgestellt hat. Euch stehen nur begrenzt Truppen zur Verfügung, doch es gibt keinen anderen Weg, als all diese Ratten und die Schlange zu töten, um dieses Reich zurückzugewinnen und in Reichtum und Wachstum zu erblühen. Nehmt Euch in Acht, die Ratten greifen schnell und voller Energie an. Vielleicht können wir dieses Labyrinth zu unserem Vorteil nutzen? Überall um uns herum liegen Ressourcen und Farmland verstreut. Ein kleiner Trost, Sire: Eine Apotheke hat aufgemacht, um Euch zusammenzuflicken, und der Markt verkauft Getreide und Brot. Mit leerem Magen erobert niemand ein Labyrinth. Passt auf Euch auf, Sire, ich bin raus! Peace :D"
+    },
     "door05bonus": {
       "mission_name": "Bonus-Türchen 5",
       "text_description_line_01": "Ratten haben den Huehnerstall heimgesucht!",

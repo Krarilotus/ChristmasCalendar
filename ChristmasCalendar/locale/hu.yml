@@ -519,3 +519,39 @@ door15_hint9: |
   A lándzsások el tudják intézni a felső átjáróból érkező korai íjászokat, így alulra csoportosíthatod az íjászaidat.
 door15_hint10: |
   A lándzsások és szerzetesek támadó harci módban gyorsabban futnak és tömörülnek.
+door16_story: |
+  ## 16. ajtó
+
+  ![A(z) 16. ajtó térképének áttekintése](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door16/Door16_preview.jpg)
+
+  Visszahódítottad a földet a fanatikusoktól és beléptél a 16. portálon, csak hogy ráébredj: fogalmad sincs, hol vagy.
+
+  Balra lent a [**Patkány**](#color:#6d4100) ücsörög értékes nyersanyagokon. Jobbra fent vár ennek a birodalomnak az ura: a [**Kígyó**](#color:#800080). Köztük öt további **Patkány** készen áll teljesíteni minden parancsot és mindent rád zúdítani.
+
+  A labirintust úgy tervezték, hogy mindenkit megzavarjon. Te is és az MI-k is megküzdötök a sziklák és falak közti útvonalkereséssel. Meg tudod hódítani a vidéket? Mellékes megjegyzés: távolsági egységként csak parittyásaid maradnak.
+
+  [Tipp 1](#hint:door16_hint1) [Tipp 2](#hint:door16_hint2) [Tipp 3](#hint:door16_hint3) [Tipp 4](#hint:door16_hint4) [Tipp 5](#hint:door16_hint5) [Tipp 6](#hint:door16_hint6) [Tipp 7](#hint:door16_hint7) [Tipp 8](#hint:door16_hint8) [Tipp 9](#hint:door16_hint9) [Tipp 10](#hint:door16_hint10) [Tipp 11](#hint:door16_hint11)
+
+  készítette: Krarilotus
+door16_hint1: |
+  Egy ellenséges vártorony közelében lévő parittyások ki tudják csalogatni a lordot, ha nincs erősebb közelharci egységed a közelben.
+door16_hint2: |
+  Tömörítsd a parittyásokat lord elleni harcban: az olcsó egységek meglepően hatékonyan megölhetik.
+door16_hint3: |
+  Ha a parittyások nem elegek, használd a lordodat — neki több életereje van. Később lovagjaid is lesznek.
+door16_hint4: |
+  A labirintusban falakkal elzárhatod az MI útvonalkeresését a területed felé.
+door16_hint5: |
+  Urald azt a bejáratot, amelyet az MI-nek használnia kell, és halmozz fel ott parittyásokat. Hatékonyak lándzsások és íjászok ellen.
+door16_hint6: |
+  A tábortűznél tétlenkedő parasztok nem biztos, hogy illenek ehhez a pályához; valószínűleg bármikor van elég aranyad olcsó egységeket toborozni.
+door16_hint7: |
+  A [**Patkány**](#color:#6d4100) gyors lerohanása biztonságos terjeszkedési területet ad.
+door16_hint8: |
+  Íjászok ellen mozgasd a parittyásokat az ideális lőtávjukra, hogy megnyerd a harcokat.
+door16_hint9: |
+  Az ellenséges várak felgyújtása lehetséges, de a pénznyelő épületek lerombolása, majd a lord lerohanása a kincstáráért jobb lehet.
+door16_hint10: |
+  Gyógyítsd meg a lordodat a patikusnál, miután végzett egy ellenféllel.
+door16_hint11: |
+  Lépcsőkkel összekötheted az alsó és az oldalsó vasas sziklákat. Egy lépcső már eleve ott van; töröld le, ha az ellenség kihasználja, és építsd újra később.

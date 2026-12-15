@@ -189,6 +189,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Panie, szykuj ludzi! Mają nad nami przewagę liczebną. Pracuje dla nas dwóch łuczarzy i jeden tokarz pik, ale nie zdradzą swoich sekretów, więc dbaj, by żyli i pracowali. Umiemy za to wykuwać miecze i żelazne zbroje, a mnichów powinniśmy wykorzystać, gdzie się da! Zachowaj zimną krew, panie: niewiele mamy, a ci opaci łakną twojej krwi."
     },
+    "door16": {
+      "mission_name": "Drzwi 16",
+      "text_description_line_01": "Tymi szczurami rządzi Wąż, władca tego królestwa",
+      "text_description_line_02": "na północnym wschodzie. Masz ograniczony dostęp do",
+      "text_description_line_03": "wojsk, ale nie ma innej drogi: zabij wszystkie",
+      "text_description_line_04": "szczury i tego węża, by odzyskać królestwo.",
+      "text_description_line_05": "Dobra wiadomość: inżynierowie, balisty ogniowe,",
+      "text_description_line_06": "zielarz, katedra i jedzenie na targu. Nikt nie",
+      "text_description_line_07": "zdobywa labiryntu o pustym żołądku.",
+      "text_description_line_08": "",
+      "scenario_briefing": "Tymi szczurami rządzi Wąż, władca tego królestwa na północnym wschodzie. Masz ograniczony dostęp do wojsk, ale nie ma innej drogi: zabij wszystkie szczury i tego węża, by odzyskać królestwo i sprawić, by rozkwitło. Uwaga, szczury zaatakują szybko i z werwą. Może ten labirynt obrócimy na naszą korzyść? Surowce i pola uprawne są rozsiane wszędzie wokół nas. Dobra wiadomość, panie: inżynierowie się wprowadzili i rwą się do budowy balist ogniowych, zielarz rozpakował swoje zioła, a kapłani wreszcie mają katedrę. Na targu jest nawet chmiel, pszenica, chleb, ser, mięso i owoce. Nikt nie zdobywa labiryntu o pustym żołądku. Trzymaj się, panie, ja spadam! Peace :D"
+    },
     "door05bonus": {
       "mission_name": "Bonusowe Drzwi 5",
       "text_description_line_01": "Szczury opanowały kurnik!",

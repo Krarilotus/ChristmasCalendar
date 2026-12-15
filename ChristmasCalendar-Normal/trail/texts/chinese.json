@@ -189,6 +189,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "大人，让您的人做好准备！我们寡不敌众。有两个弓匠和一个长矛匠为我们干活，但他们不肯透露手艺，所以要保住他们的命，让他们一直干活。好在我们会打造剑和铁甲，还应尽量多用修道士！冷静点，陛下：我们手头不多，而那些修道院长渴望您的血。"
     },
+    "door16": {
+      "mission_name": "第16扇门",
+      "text_description_line_01": "这些老鼠受东北方这片领域的领主——蛇的控制。你能",
+      "text_description_line_02": "用的兵种有限，但别无他法：杀光这些老鼠和这条蛇，",
+      "text_description_line_03": "夺回这片领域。",
+      "text_description_line_04": "聊胜于无：药剂师能给领主疗伤，市场上也有小麦",
+      "text_description_line_05": "和面包。空着肚子可打不下迷宫。",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "这些老鼠受东北方这片领域的领主——蛇的控制。你能用的兵种有限，但别无他法：杀光这些老鼠和这条蛇，夺回这片领域，让它繁荣兴旺。当心，老鼠们会来势汹汹地快速进攻。也许我们能利用这座迷宫？资源和农田散布在我们四周。聊胜于无，陛下：药剂师开了铺子，能给领主疗伤；市场上也卖小麦和面包。空着肚子可打不下迷宫。保重，陛下，我先溜了！Peace :D"
+    },
     "door05bonus": {
       "mission_name": "奖励第5扇门",
       "text_description_line_01": "老鼠把鸡窝给祸害了！在这场“小三鸡”支线任务里，",

@@ -189,6 +189,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Sire, préparez vos hommes ! Nous sommes en infériorité numérique. Deux fabricants d'arcs et un tourneur de piques travaillent pour nous, mais ils ne livrent pas leurs secrets : gardez-les en vie et au travail. Nous savons quand même forger épées et armures de fer, et devrions employer des moines partout où c'est possible ! Gardez votre sang-froid, Sire : nous n'avons pas grand-chose, et ces abbés ont soif de votre sang."
     },
+    "door16": {
+      "mission_name": "Porte 16",
+      "text_description_line_01": "Ces rats obéissent au Serpent, seigneur de ce",
+      "text_description_line_02": "royaume au nord-est. Vos troupes sont limitées,",
+      "text_description_line_03": "mais il n'y a pas d'autre voie : tuez tous ces",
+      "text_description_line_04": "rats et ce serpent pour reprendre ce royaume.",
+      "text_description_line_05": "Petit réconfort : un apothicaire pour soigner",
+      "text_description_line_06": "votre seigneur, du blé et du pain au marché. On",
+      "text_description_line_07": "ne conquiert pas un labyrinthe le ventre vide.",
+      "text_description_line_08": "",
+      "scenario_briefing": "Ces rats obéissent au Serpent, seigneur de ce royaume au nord-est. Vos troupes sont limitées, mais il n'y a pas d'autre voie : tuez tous ces rats et ce serpent pour reprendre ce royaume et le faire prospérer. Attention, les rats attaqueront vite et avec fougue. Ce labyrinthe pourrait-il tourner à notre avantage ? Ressources et terres fertiles sont éparpillées tout autour de nous. Petit réconfort, Sire : un apothicaire a ouvert boutique pour rafistoler votre seigneur, et le marché vend du blé et du pain. On ne conquiert pas un labyrinthe le ventre vide. Prenez soin de vous, Sire, moi je file ! Peace :D"
+    },
     "door05bonus": {
       "mission_name": "Porte bonus 5",
       "text_description_line_01": "Les rats ont envahi le poulailler !",

@@ -189,6 +189,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Uram, készítsd fel az embereidet! Túlerőben vannak. Két íjkészítő és egy csukaesztergályos dolgozik nekünk, de a titkaikat nem árulják el, úgyhogy tartsd őket életben és munkában. Kardot és vaspáncélt viszont tudunk kovácsolni, és ahol csak lehet, szerzeteseket kéne bevetni! Csak nyugalom, Uram: nincs sok mindenünk, és ezek az apátok a véredet szomjazzák."
     },
+    "door16": {
+      "mission_name": "16. ajtó",
+      "text_description_line_01": "Ezeket a patkányokat a Kígyó irányítja, a",
+      "text_description_line_02": "birodalom ura északkeleten. Kevés csapat áll",
+      "text_description_line_03": "rendelkezésedre, de nincs más út: végezz az összes",
+      "text_description_line_04": "patkánnyal és ezzel a kígyóval, hogy visszaszerezd",
+      "text_description_line_05": "a birodalmat.",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Ezeket a patkányokat a Kígyó irányítja, a birodalom ura északkeleten. Kevés csapat áll rendelkezésedre, de nincs más út: végezz az összes patkánnyal és ezzel a kígyóval, hogy visszaszerezd a birodalmat és felvirágoztasd. Vigyázz, a patkányok gyorsan és nagy lendülettel támadnak. Talán a labirintust a javunkra fordíthatjuk? Nyersanyag és termőföld szanaszét mindenfelé. Vigyázz magadra, Uram, én leléptem! Peace :D"
+    },
     "door05bonus": {
       "mission_name": "Bónusz 5. ajtó",
       "text_description_line_01": "Patkányok lepték el a tyúkólat!",

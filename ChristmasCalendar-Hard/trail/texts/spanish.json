@@ -189,6 +189,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "¡Mi señor, preparad a vuestros hombres! Nos superan en número. Tenemos a dos flecheros y un tornero de picas, pero no comparten sus secretos, así que mantenedlos con vida y trabajando. Eso sí, sabemos forjar espadas y armaduras de hierro, ¡y deberíamos usar monjes siempre que podamos! Mantened la calma, señor: no tenemos mucho con lo que trabajar, y esos abades tienen sed de vuestra sangre."
     },
+    "door16": {
+      "mission_name": "Puerta 16",
+      "text_description_line_01": "Estas ratas obedecen a la Serpiente, señor de este",
+      "text_description_line_02": "reino en el noreste. Tienes pocas tropas a tu",
+      "text_description_line_03": "alcance, pero no hay otra: mata a todas estas",
+      "text_description_line_04": "ratas y a esta serpiente para recuperar el reino.",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Estas ratas obedecen a la Serpiente, señor de este reino en el noreste. Tienes pocas tropas a tu alcance, pero no hay otra: mata a todas estas ratas y a esta serpiente para recuperar el reino y hacerlo prosperar. Ojo, las ratas atacarán rápido y con mucha energía. ¿Podremos sacar partido de este laberinto? Hay recursos y tierras de cultivo repartidos por todas partes. Cuidaos, señor, ¡yo me piro! Peace :D"
+    },
     "door05bonus": {
       "mission_name": "Puerta bonus 5",
       "text_description_line_01": "¡Las ratas han plagado el gallinero!",
