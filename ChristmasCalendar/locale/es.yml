@@ -555,3 +555,49 @@ door16_hint10: |
   Cura a tu Señor en el boticario después de rematar a un enemigo con él.
 door16_hint11: |
   Puedes conectar los acantilados de hierro inferiores y laterales con escaleras. Hay una escalera preinstalada; bórrala si los enemigos abusan de ella y reconstrúyela más tarde.
+door17_story: |
+  ## Puerta 17
+
+  ![Vista general del mapa de la puerta 17](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door17/Door17_preview.jpg)
+
+  Empieza la última semana al abrir la puerta 17. Impresionante cómo has completado cada mapa en un solo día, honrada y justamente, hasta llegar aquí.
+
+  Este fue el tercer mapa diseñado para el calendario. Al principio estaba pensado para la puerta tres, pero los probadores lo llamaron difícil. Así que se mejoró hasta convertirlo en un verdadero desafío. ¿Qué esperabas? La dificultad sube cada día.
+
+  Estás rodeado y en una mala posición. Al menos tienes un multiplicador de ingresos fiscales de 1,25. La única salida pasa por [**Federico**](#color:#800080). Tienes un castillo decente, aunque no óptimo, un gran ejército y mucho oro. ¿Suena fácil? Demuéstralo.
+
+  No te saltes la imagen de vista previa. Averigua dónde está todo antes de lanzarte a la batalla.
+
+  [Pista 1](#hint:door17_hint1) [Pista 2](#hint:door17_hint2) [Pista 3](#hint:door17_hint3) [Pista 4](#hint:door17_hint4) [Pista 5](#hint:door17_hint5) [Pista 6](#hint:door17_hint6) [Pista 7](#hint:door17_hint7) [Pista 8](#hint:door17_hint8) [Pista 9](#hint:door17_hint9) [Pista 10](#hint:door17_hint10) [Pista 11](#hint:door17_hint11) [Pista 12](#hint:door17_hint12) [Pista 13](#hint:door17_hint13) [Pista 14](#hint:door17_hint14) [Pista 15](#hint:door17_hint15)
+
+  por Krarilotus
+door17_hint1: |
+  No abuses de sobrecargar torres de vigilancia enviando unidades a los muros cercanos. Si las sobrecargas, al menos hazlo mientras estén vacías.
+door17_hint2: |
+  Invierte en 1 o 2 torres grandes para disparar a los Califas, o tus tropas en las torres de vigilancia no durarán nada.
+door17_hint3: |
+  Tienes exactamente 4 escudos. Colócalos con cabeza.
+door17_hint4: |
+  Tu ariete destruyó la puerta frontal de [**Federico**](#color:#800080). Si lo proteges, puede destruir más.
+door17_hint5: |
+  Usa caballeros para encargarte de arqueros y ballesteros sueltos.
+door17_hint6: |
+  Los caballeros pueden neutralizar a la mayoría de ingenieros de brea y trampas.
+door17_hint7: |
+  Piqueros y maceros son muy buenos limpiando torres. Súbelos a las murallas de [**Federico**](#color:#800080).
+door17_hint8: |
+  Usa tus pocos ingenieros para balistas de fuego o una torre de asedio, y quizá máquinas defensivas contra las balistas de fuego de los Califas.
+door17_hint9: |
+  Tus tres trabuquetes pueden arrasar las economías enemigas.
+door17_hint10: |
+  Destruye el cuartel de [**Federico**](#color:#800080) para impedirle gastar oro en tropas para las murallas.
+door17_hint11: |
+  Elimina los edificios que no uses, monta defensa contra incendios y levanta muros exteriores contra el fuego.
+door17_hint12: |
+  Los Califas solo construyen balistas de fuego por encima de cierto umbral de oro, alrededor de 350. Mantén su oro bajo.
+door17_hint13: |
+  Quita muros o añade escaleras delante de tu fortaleza para mejorar la búsqueda de rutas de tus tropas.
+door17_hint14: |
+  Cuando [**Federico**](#color:#800080) muera, hostiga la economía de los Califas con caballeros, asesinos, esclavos y arqueros a caballo.
+door17_hint15: |
+  Espadachines y asesinos son los mejores para matar Señores. Resérvalos para los golpes finales.

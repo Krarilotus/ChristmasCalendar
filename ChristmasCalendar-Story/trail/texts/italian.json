@@ -201,6 +201,18 @@
       "text_description_line_08": "conquista un labirinto a stomaco vuoto.",
       "scenario_briefing": "Questi ratti obbediscono al Serpente, signore di questo regno a nord-est. Le tue truppe sono limitate, ma non c'è altra via: uccidi tutti questi ratti e questo serpente per riprenderti il regno e farlo prosperare. Attento, i ratti attaccheranno veloci e pieni di energia. Possiamo sfruttare questo labirinto a nostro vantaggio? Risorse e terreni fertili sono sparsi ovunque intorno a noi. Buone notizie, sire: i genieri si sono trasferiti e non vedono l'ora di costruire baliste di fuoco, il farmacista ha disfatto le sue erbe e i preti hanno finalmente la loro cattedrale. Il mercato vende perfino luppolo, grano, pane, formaggio, carne e frutta. Nessuno conquista un labirinto a stomaco vuoto. Abbiate cura di voi, sire, io me la filo! Peace :D"
     },
+    "door17": {
+      "mission_name": "Porta 17",
+      "text_description_line_01": "Maledizione, siamo intrappolati in quest'angolo!",
+      "text_description_line_02": "Il nemico si stringe, sempre più vicino! Se non ti",
+      "text_description_line_03": "muovi, si raduneranno e ci mureranno vivi. Abbiamo",
+      "text_description_line_04": "ancora un esercito e dobbiamo sfondare. Ce la fai,",
+      "text_description_line_05": "sire?",
+      "text_description_line_06": "Buone notizie: l'armeria trabocca di archi,",
+      "text_description_line_07": "picche, spade e corazze di metallo, e i genieri",
+      "text_description_line_08": "costruiranno tutto ciò che scaglia pietre.",
+      "scenario_briefing": "Maledizione, siamo intrappolati in quest'angolo! Il nemico si stringe, sempre più vicino! Se non ti muovi, si raduneranno e ci mureranno vivi. Abbiamo ancora un esercito e dobbiamo sfondare. Ce la fai, sire? Dai l'ordine! Il castello ce l'abbiamo già, niente tempo per l'economia: muoversi, muoversi, muoversi! Buone notizie, sire: l'armeria trabocca di archi, picche, spade e corazze di metallo, e i genieri costruiranno qualsiasi cosa scagli pietre. Non dimenticare di rispondere al fuoco alle spalle, perché uno scontro perso ci costerà l'intera battaglia! Un'ultima cosa: secondo un esploratore, il Califfo si è infiltrato nel nostro esercito. Uccideremo gli spadaccini che si nascondono da troppo tempo dietro false identità. Stai attento!"
+    },
     "door05bonus": {
       "mission_name": "Porta bonus 5",
       "text_description_line_01": "I ratti hanno infestato il pollaio!",

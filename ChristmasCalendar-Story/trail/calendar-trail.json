@@ -296,6 +296,17 @@
       "click_half": 30,
       "requires": [
         "door15"
+      ]
+    },
+    "door17": {
+      "file": "missions/door17.json",
+      "position": {
+        "x": 348,
+        "y": 378
+      },
+      "click_half": 30,
+      "requires": [
+        "door16"
       ],
       "end": false
     },

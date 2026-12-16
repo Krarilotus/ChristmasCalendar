@@ -555,3 +555,49 @@ door16_hint10: |
   Lordunla bir düşmanı öldürdükten sonra onu eczacıda iyileştir.
 door16_hint11: |
   Alt ve yan demir kayalıklarını merdivenlerle bağlayabilirsin. Bir merdiven baştan kurulu; düşmanlar bunu suistimal ederse sil, sonra tekrar yap.
+door17_story: |
+  ## Kapı 17
+
+  ![17. kapının haritasına genel bakış](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door17/Door17_preview.jpg)
+
+  17\. kapıyı açarken son hafta başlıyor. Her haritayı tek günde, dürüst ve adil biçimde bitirip buraya kadar gelmen gerçekten etkileyici.
+
+  Bu, takvim için tasarlanan üçüncü haritaydı. Eskiden üçüncü kapı için düşünülmüştü ama testçiler zor olduğunu söyledi. O yüzden geliştirilip gerçek bir meydan okumaya dönüştürüldü. Ne bekliyordun ki? Zorluk her gün artıyor.
+
+  Kuşatılmış durumdasın ve kötü bir noktadasın. En azından 1,25 vergi geliri çarpanın var. Tek çıkış yolu [**Frederick**](#color:#800080)'in içinden geçiyor. Fena olmayan ama kusursuz da sayılmayan bir kalen, büyük bir ordun ve bolca altının var. Kulağa kolay mı geliyor? Kanıtla bakalım.
+
+  Önizleme görselini atlama. Savaşa dalmadan önce neyin nerede olduğunu çöz.
+
+  [İpucu 1](#hint:door17_hint1) [İpucu 2](#hint:door17_hint2) [İpucu 3](#hint:door17_hint3) [İpucu 4](#hint:door17_hint4) [İpucu 5](#hint:door17_hint5) [İpucu 6](#hint:door17_hint6) [İpucu 7](#hint:door17_hint7) [İpucu 8](#hint:door17_hint8) [İpucu 9](#hint:door17_hint9) [İpucu 10](#hint:door17_hint10) [İpucu 11](#hint:door17_hint11) [İpucu 12](#hint:door17_hint12) [İpucu 13](#hint:door17_hint13) [İpucu 14](#hint:door17_hint14) [İpucu 15](#hint:door17_hint15)
+
+  Krarilotus tarafından
+door17_hint1: |
+  Yakındaki surlara birlik göndererek gözetleme kulelerini aşırı doldurma açığını kullanma. Yine de yapacaksan, en azından kuleler boşken gönder.
+door17_hint2: |
+  Halifelere ateş etmek için 1–2 büyük kuleye yatırım yap, yoksa gözetleme kulelerindeki birliklerin pek dayanamaz.
+door17_hint3: |
+  Tam olarak 4 kalkanın var. Onları akıllıca yerleştir.
+door17_hint4: |
+  Koçbaşın [**Frederick**](#color:#800080)'in ön kapısını yıktı. Korunursa daha fazlasını da yıkabilir.
+door17_hint5: |
+  Etrafta dolaşan okçular ve arbaletçilerle ilgilenmek için şövalyeleri kullan.
+door17_hint6: |
+  Şövalyeler zift mühendislerinin ve tuzakların çoğunu etkisiz hale getirebilir.
+door17_hint7: |
+  Kargıcılar ve gürzcüler kule temizlemede çok iyidir. Onları [**Frederick**](#color:#800080)'in surlarına çıkar.
+door17_hint8: |
+  Sınırlı sayıdaki mühendislerini ateş balistaları veya bir kuşatma kulesi için, belki de Halifelerin ateş balistalarına karşı savunma araçları için kullan.
+door17_hint9: |
+  Üç trebuşen düşman ekonomilerini yerle bir edebilir.
+door17_hint10: |
+  [**Frederick**](#color:#800080)'in surlara asker basmak için altın harcamasını durdurmak adına kışlasını yok et.
+door17_hint11: |
+  Kullanılmayan binaları sil, yangın savunması kur ve ateşe karşı dış duvarlar çek.
+door17_hint12: |
+  Halifeler yalnızca belirli bir altın eşiğinin — yaklaşık 350 — üzerindeyken ateş balistası yapar. Altınlarını düşük tut.
+door17_hint13: |
+  Birliklerin yol bulmasını iyileştirmek için iç kalenin önündeki duvarları kaldır veya merdiven ekle.
+door17_hint14: |
+  [**Frederick**](#color:#800080) öldükten sonra Halifelerin ekonomisini şövalyeler, suikastçılar, köleler ve atlı okçularla taciz et.
+door17_hint15: |
+  Lordları öldürmek için en iyi birlikler kılıçlılar ve suikastçılardır. Onları son darbeler için sakla.

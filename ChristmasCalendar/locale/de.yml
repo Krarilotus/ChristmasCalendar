@@ -554,3 +554,49 @@ door16_hint10: |
   Heile deinen Lord beim Apotheker, nachdem er einen Kill gesichert hat.
 door16_hint11: |
   Du kannst unten und die Eisenklippen an der Seite mit Treppen verbinden. Eine Treppe ist vorhanden; lösche sie, wenn Gegner sie ausnutzen, und baue sie später neu.
+door17_story: |
+  ## Türchen 17
+
+  ![Übersicht der Karte von Türchen 17](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door17/Door17_preview.jpg)
+
+  Die letzte Woche beginnt mit Türchen 17. Beeindruckend, dass du jede Karte brav an einem Tag, ehrlich und fair geschafft hast. Ganz bestimmt.
+
+  Diese Karte war früh im Kalender geplant, bis Tester sie anschauten und ungefähr “nein” sagten. Also wurde sie verschoben, aufpoliert und zu einer echten Gemeinheit gemacht. Was hast du erwartet? Die Schwierigkeit steigt, die Gnade sinkt.
+
+  Du bist umzingelt, stehst mies, hast aber immerhin einen 1,25-Steuerbonus. Der einzige Weg raus führt durch [**Friedrich**](#color:#800080). Du hast eine brauchbare Burg, eine große Armee und viel Gold. Klingt einfach? Dann beweis es, Held.
+
+  Überspring die Vorschau nicht. Erst gucken, dann rennen, dann schreien.
+
+  [Hinweis 1](#hint:door17_hint1) [Hinweis 2](#hint:door17_hint2) [Hinweis 3](#hint:door17_hint3) [Hinweis 4](#hint:door17_hint4) [Hinweis 5](#hint:door17_hint5) [Hinweis 6](#hint:door17_hint6) [Hinweis 7](#hint:door17_hint7) [Hinweis 8](#hint:door17_hint8) [Hinweis 9](#hint:door17_hint9) [Hinweis 10](#hint:door17_hint10) [Hinweis 11](#hint:door17_hint11) [Hinweis 12](#hint:door17_hint12) [Hinweis 13](#hint:door17_hint13) [Hinweis 14](#hint:door17_hint14) [Hinweis 15](#hint:door17_hint15)
+
+  von Krarilotus
+door17_hint1: |
+  Nutze keinen Exploit, um Wachtürme über nahe Mauern zu überfüllen. Wenn schon, dann wenigstens solange sie unbemannt sind.
+door17_hint2: |
+  Investiere in 1-2 große Türme gegen die Kalifen, sonst halten deine Truppen auf den Wachtürmen nicht lange.
+door17_hint3: |
+  Du hast genau 4 Schilde. Positioniere sie weise.
+door17_hint4: |
+  Dein Rammbock hat [**Friedrichs**](#color:#800080) Vordertor zerstört. Geschützt kann er noch mehr zerstören.
+door17_hint5: |
+  Nutze Ritter gegen herumziehende Bogenschützen und Armbrustschützen.
+door17_hint6: |
+  Ritter können die meisten Pechbauer und Pechfallen entschärfen.
+door17_hint7: |
+  Pikeniere und Streitkolbenkämpfer räumen Türme gut. Bring sie auf [**Friedrichs**](#color:#800080) Mauern.
+door17_hint8: |
+  Nutze deine begrenzten Baumeister für Feuerballisten oder einen Belagerungsturm und eventuell Verteidigungsgeräte gegen Feuerballisten der Kalifen.
+door17_hint9: |
+  Deine drei Triböcke können gegnerische Wirtschaften verwüsten.
+door17_hint10: |
+  Zerstöre [**Friedrichs**](#color:#800080) Kaserne, damit er sein Gold nicht weiter in Mauereinheiten steckt.
+door17_hint11: |
+  Reiße ungenutzte Gebäude ab, baue Feuerwehr und Schutzmauern gegen Feuer.
+door17_hint12: |
+  Kalifen bauen Feuerballisten nur oberhalb einer Goldschwelle, etwa 350. Halte ihr Gold niedrig.
+door17_hint13: |
+  Entferne Mauern oder baue Treppen vor deinem Bergfried, um die Wegfindung zu verbessern.
+door17_hint14: |
+  Nach [**Friedrichs**](#color:#800080) Tod störe die Wirtschaft der Kalifen mit Rittern, Assassinen, Sklaven und berittenen Bogenschützen.
+door17_hint15: |
+  Schwertkämpfer und Assassinen eignen sich am besten für Lords. Heb sie für den finalen Schlag auf.

@@ -201,6 +201,18 @@
       "text_description_line_08": "Getreide und Brot auf dem Markt.",
       "scenario_briefing": "Diese Ratten werden von der Schlange kontrolliert, die sich als Herr dieses Reiches im Nordosten herausgestellt hat. Euch stehen nur begrenzt Truppen zur Verfügung, doch es gibt keinen anderen Weg, als all diese Ratten und die Schlange zu töten, um dieses Reich zurückzugewinnen und in Reichtum und Wachstum zu erblühen. Nehmt Euch in Acht, die Ratten greifen schnell und voller Energie an. Vielleicht können wir dieses Labyrinth zu unserem Vorteil nutzen? Überall um uns herum liegen Ressourcen und Farmland verstreut. Ein kleiner Trost, Sire: Eine Apotheke hat aufgemacht, um Euch zusammenzuflicken, und der Markt verkauft Getreide und Brot. Mit leerem Magen erobert niemand ein Labyrinth. Passt auf Euch auf, Sire, ich bin raus! Peace :D"
     },
+    "door17": {
+      "mission_name": "Türchen 17",
+      "text_description_line_01": "Mist, wir sitzen in der Ecke fest! Die Feinde",
+      "text_description_line_02": "machen den Sack zu, enger und enger. Wenn Ihr",
+      "text_description_line_03": "trödelt, mauern sie uns ein und lachen dabei. Wir",
+      "text_description_line_04": "haben noch eine Armee, eine Burg und keine Zeit",
+      "text_description_line_05": "für gemütlichen Aufbau. Also raus da!",
+      "text_description_line_06": "Die Waffenkammer hat noch Bögen, Piken, Schwerter",
+      "text_description_line_07": "und eiserne Rüstungen. Schildmacher und",
+      "text_description_line_08": "Mangenbauer sind leider zuerst desertiert.",
+      "scenario_briefing": "Mist, wir sitzen in dieser Ecke fest! Die Feinde schließen uns ein, immer enger! Wenn Ihr Euch nicht schnell bewegt, sammeln sie sich und errichten ihre Befestigungen um uns herum. Wir haben noch eine Armee und müssen ausbrechen. Könnt Ihr das schaffen, Sire? Gebt den Befehl! Eine Burg haben wir bereits, keine Zeit für Wirtschaft, los, los, los! Die Waffenkammer hat noch Bögen, Piken, Schwerter und eiserne Rüstungen. Leider sind die Schildmacher und Mangenbauer als Erste desertiert. Vergesst nicht, auch hinter Euch zurückzufeuern, denn ein verlorener Kampf kostet uns die ganze Schlacht! Noch etwas: Laut Späherbericht hat der Kalif unsere Armee unterwandert. Wir werden die Schwertkämpfer töten, die sich zu lange hinter falschen Identitäten versteckt haben. Bleibt sicher!"
+    },
     "door05bonus": {
       "mission_name": "Bonus-Türchen 5",
       "text_description_line_01": "Ratten haben den Huehnerstall heimgesucht!",

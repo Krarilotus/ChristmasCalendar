@@ -201,6 +201,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Ezeket a patkányokat a Kígyó irányítja, a birodalom ura északkeleten. Kevés csapat áll rendelkezésedre, de nincs más út: végezz az összes patkánnyal és ezzel a kígyóval, hogy visszaszerezd a birodalmat és felvirágoztasd. Vigyázz, a patkányok gyorsan és nagy lendülettel támadnak. Talán a labirintust a javunkra fordíthatjuk? Nyersanyag és termőföld szanaszét mindenfelé. Vigyázz magadra, Uram, én leléptem! Peace :D"
     },
+    "door17": {
+      "mission_name": "17. ajtó",
+      "text_description_line_01": "A fenébe, sarokba szorítottak! Az ellenség egyre",
+      "text_description_line_02": "közelebb nyomul! Ha nem sietsz, összegyűlnek és",
+      "text_description_line_03": "körbefalaznak minket. Van még seregünk, ki kell",
+      "text_description_line_04": "törnünk. Menni fog, Uram?",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "A fenébe, sarokba szorítottak! Az ellenség egyre közelebb nyomul! Ha nem sietsz, összegyűlnek és körbefalaznak minket. Van még seregünk, ki kell törnünk. Menni fog, Uram? Add ki a parancsot! Várunk már van, a gazdaságra nincs idő: gyerünk, gyerünk, gyerünk! Ne felejts hátrafelé is visszalőni, mert egy elvesztett ütközet az egész csatába kerül! Még valami: egy felderítő szerint a Kalifa beépült a seregünkbe. Megöljük a kardforgatókat, akik túl sokáig rejtőztek álnév mögött. Vigyázz magadra!"
+    },
     "door05bonus": {
       "mission_name": "Bónusz 5. ajtó",
       "text_description_line_01": "Patkányok lepték el a tyúkólat!",

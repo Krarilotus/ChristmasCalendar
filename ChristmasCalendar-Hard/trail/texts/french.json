@@ -201,6 +201,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Ces rats obéissent au Serpent, seigneur de ce royaume au nord-est. Vos troupes sont limitées, mais il n'y a pas d'autre voie : tuez tous ces rats et ce serpent pour reprendre ce royaume et le faire prospérer. Attention, les rats attaqueront vite et avec fougue. Ce labyrinthe pourrait-il tourner à notre avantage ? Ressources et terres fertiles sont éparpillées tout autour de nous. Prenez soin de vous, Sire, moi je file ! Peace :D"
     },
+    "door17": {
+      "mission_name": "Porte 17",
+      "text_description_line_01": "Zut, nous voilà coincés dans ce coin ! L'ennemi se",
+      "text_description_line_02": "resserre, toujours plus près ! Si vous traînez,",
+      "text_description_line_03": "ils se rassembleront et nous emmureront. Nous",
+      "text_description_line_04": "avons encore une armée et devons percer. Vous en",
+      "text_description_line_05": "êtes capable, Sire ?",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Zut, nous voilà coincés dans ce coin ! L'ennemi se resserre, toujours plus près ! Si vous traînez, ils se rassembleront et nous emmureront. Nous avons encore une armée et devons percer. Vous en êtes capable, Sire ? Donnez l'ordre ! Nous avons déjà un château, pas le temps pour l'économie : allez, allez, allez ! N'oubliez pas de riposter vers l'arrière, car un combat perdu nous coûtera toute la bataille ! Autre chose : selon un éclaireur, le Calife a infiltré notre armée. Nous allons tuer ces épéistes qui se cachent depuis trop longtemps derrière une fausse identité. Restez prudent !"
+    },
     "door05bonus": {
       "mission_name": "Porte bonus 5",
       "text_description_line_01": "Les rats ont envahi le poulailler !",

@@ -201,6 +201,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Tymi szczurami rządzi Wąż, władca tego królestwa na północnym wschodzie. Masz ograniczony dostęp do wojsk, ale nie ma innej drogi: zabij wszystkie szczury i tego węża, by odzyskać królestwo i sprawić, by rozkwitło. Uwaga, szczury zaatakują szybko i z werwą. Może ten labirynt obrócimy na naszą korzyść? Surowce i pola uprawne są rozsiane wszędzie wokół nas. Mała pociecha, panie: zielarz otworzył kram, żeby połatać twojego władcę, a na targu jest pszenica i chleb. Nikt nie zdobywa labiryntu o pustym żołądku. Trzymaj się, panie, ja spadam! Peace :D"
     },
+    "door17": {
+      "mission_name": "Drzwi 17",
+      "text_description_line_01": "Cholera, utknęliśmy w tym rogu! Wróg się zbliża,",
+      "text_description_line_02": "coraz bliżej i bliżej! Jeśli się nie pospieszysz,",
+      "text_description_line_03": "zbiorą się i obmurują nas. Wciąż mamy armię i",
+      "text_description_line_04": "musimy się wyrwać. Dasz radę, panie?",
+      "text_description_line_05": "Zbrojownia wciąż ma łuki, piki, miecze i zbroje",
+      "text_description_line_06": "stalowe. Niestety twórcy tarcz i mangoneli",
+      "text_description_line_07": "zdezerterowali jako pierwsi.",
+      "text_description_line_08": "",
+      "scenario_briefing": "Cholera, utknęliśmy w tym rogu! Wróg się zbliża, coraz bliżej i bliżej! Jeśli się nie pospieszysz, zbiorą się i obmurują nas. Wciąż mamy armię i musimy się wyrwać. Dasz radę, panie? Wydaj rozkaz! Zamek już mamy, nie ma czasu na gospodarkę: naprzód, naprzód, naprzód! Zbrojownia wciąż ma łuki, piki, miecze i zbroje stalowe. Niestety twórcy przenośnych tarcz i mangoneli zdezerterowali jako pierwsi. Pamiętaj, by odpowiadać ogniem za plecami, bo jedna przegrana potyczka będzie nas kosztować całą bitwę! Jeszcze jedno: według zwiadowcy Kalif przeniknął do naszej armii. Zabijemy mieczników, którzy zbyt długo kryli się pod fałszywą tożsamością. Uważaj na siebie!"
+    },
     "door05bonus": {
       "mission_name": "Bonusowe Drzwi 5",
       "text_description_line_01": "Szczury opanowały kurnik!",

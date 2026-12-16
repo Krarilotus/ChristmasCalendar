@@ -201,6 +201,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Bu fareleri kuzeydoğudaki bu diyarın lordu Yılan yönetiyor. Askerlere erişimin kısıtlı, ama başka yolu yok: diyarı geri alıp zenginleştirmek için bütün bu fareleri ve bu yılanı öldür. Dikkat, fareler hızlı ve enerjik saldıracak. Belki bu labirenti lehimize kullanabiliriz? Kaynaklar ve tarlalar her yana dağılmış. Küçük bir teselli efendim: lordunu yamamak için bir eczacı dükkân açtı, pazarda da buğday ile ekmek satılıyor. Kimse boş mideyle labirent fethedemez. Kendine iyi bak efendim, ben kaçar! Peace :D"
     },
+    "door17": {
+      "mission_name": "Kapı 17",
+      "text_description_line_01": "Kahretsin, bu köşede kapana kısıldık! Düşmanlar",
+      "text_description_line_02": "çemberi daraltıyor, gittikçe yaklaşıyor! Hızlı",
+      "text_description_line_03": "davranmazsan toplanıp etrafımızı surla",
+      "text_description_line_04": "çevirecekler. Hâlâ bir ordumuz var ve",
+      "text_description_line_05": "kurtulmalıyız. Yapabilir misin, efendim?",
+      "text_description_line_06": "Cephanelikte hâlâ yay, mızrak, kılıç ve çelik",
+      "text_description_line_07": "zırh var. Ne yazık ki kalkan ve mangonel",
+      "text_description_line_08": "ustaları ilk kaçanlar oldu.",
+      "scenario_briefing": "Kahretsin, bu köşede kapana kısıldık! Düşmanlar çemberi daraltıyor, gittikçe yaklaşıyor! Hızlı davranmazsan toplanıp etrafımızı surla çevirecekler. Hâlâ bir ordumuz var ve kurtulmalıyız. Yapabilir misin, efendim? Emri ver! Kalemiz zaten var, ekonomiye vakit yok: hadi, hadi, hadi! Cephanelikte hâlâ yay, uzun mızrak, kılıç ve çelik zırh var. Ne yazık ki taşınabilir kalkan ve mangonel ustaları ilk kaçanlar oldu. Arkana da karşılık vermeyi unutma, kaybedilen tek bir çatışma bize bütün savaşı kaybettirir! Bir şey daha: bir gözcünün raporuna göre Halife ordumuza sızmış. Sahte kimliklerin ardında fazla uzun süre saklanan kılıççıları öldüreceğiz. Kendine dikkat et!"
+    },
     "door05bonus": {
       "mission_name": "Bonus Kapı 5",
       "text_description_line_01": "Fareler tavuk kümesini bastı!",

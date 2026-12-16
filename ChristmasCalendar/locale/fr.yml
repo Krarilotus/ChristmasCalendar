@@ -555,3 +555,49 @@ door16_hint10: |
   Soigne ton Seigneur chez l'apothicaire après qu'il a achevé un adversaire.
 door16_hint11: |
   Tu peux relier les falaises de fer du bas et du côté avec des escaliers. Un escalier est déjà installé : supprime-le si les ennemis en abusent, puis reconstruis-le plus tard.
+door17_story: |
+  ## Porte 17
+
+  ![Vue d'ensemble de la carte de la porte 17](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door17/Door17_preview.jpg)
+
+  La dernière semaine commence alors que tu ouvres la porte 17. Impressionnant de voir comme tu as fini chaque carte en un jour, honnêtement et loyalement, pour arriver jusqu'ici.
+
+  C'était la troisième carte conçue pour le calendrier. Elle devait au départ occuper la porte 3, mais les testeurs l'ont trouvée difficile. Elle a donc été retravaillée pour devenir un vrai défi. À quoi t'attendais-tu ? La difficulté grimpe chaque jour.
+
+  Tu es encerclé et dans une mauvaise posture. Au moins, tu profites d'un multiplicateur d'impôts de 1,25. La seule issue passe par [**Frédéric**](#color:#800080). Tu as un château correct, sans être optimal, une grande armée et plein d'or. Ça a l'air facile ? Prouve-le.
+
+  Ne saute pas l'image d'aperçu. Repère où tout se trouve avant de foncer tête baissée dans la bataille.
+
+  [Indice 1](#hint:door17_hint1) [Indice 2](#hint:door17_hint2) [Indice 3](#hint:door17_hint3) [Indice 4](#hint:door17_hint4) [Indice 5](#hint:door17_hint5) [Indice 6](#hint:door17_hint6) [Indice 7](#hint:door17_hint7) [Indice 8](#hint:door17_hint8) [Indice 9](#hint:door17_hint9) [Indice 10](#hint:door17_hint10) [Indice 11](#hint:door17_hint11) [Indice 12](#hint:door17_hint12) [Indice 13](#hint:door17_hint13) [Indice 14](#hint:door17_hint14) [Indice 15](#hint:door17_hint15)
+
+  par Krarilotus
+door17_hint1: |
+  N'abuse pas du surpeuplement des tours de guet en envoyant des unités sur les murs voisins. Si tu le fais quand même, envoie-les au moins tant qu'elles sont vides.
+door17_hint2: |
+  Investis dans 1 ou 2 grandes tours pour tirer sur les Califes, sinon tes troupes dans les tours de guet ne feront pas long feu.
+door17_hint3: |
+  Tu disposes d'exactement 4 boucliers. Positionne-les intelligemment.
+door17_hint4: |
+  Ton bélier a détruit la porte avant de [**Frédéric**](#color:#800080). Bien protégé, il peut en démolir encore davantage.
+door17_hint5: |
+  Utilise des chevaliers pour régler leur compte aux archers et arbalétriers errants.
+door17_hint6: |
+  Les chevaliers peuvent neutraliser la plupart des ingénieurs de brai et des pièges.
+door17_hint7: |
+  Les piquiers et les massiers sont excellents pour nettoyer les tours. Fais-les monter sur les murs de [**Frédéric**](#color:#800080).
+door17_hint8: |
+  Utilise tes ingénieurs limités pour des balistes incendiaires ou une tour de siège, et éventuellement des engins défensifs contre les balistes incendiaires des Califes.
+door17_hint9: |
+  Tes trois trébuchets peuvent dévaster les économies ennemies.
+door17_hint10: |
+  Détruis la caserne de [**Frédéric**](#color:#800080) pour l'empêcher de dépenser son or en troupes pour ses remparts.
+door17_hint11: |
+  Supprime les bâtiments inutilisés, mets en place une défense incendie et construis des murs extérieurs contre le feu.
+door17_hint12: |
+  Les Califes ne construisent des balistes incendiaires qu'au-dessus d'un certain seuil d'or, autour de 350. Maintiens leur or au plus bas.
+door17_hint13: |
+  Retire des murs ou ajoute des escaliers devant ton donjon pour améliorer la recherche de chemin de tes troupes.
+door17_hint14: |
+  Après la mort de [**Frédéric**](#color:#800080), harcèle l'économie des Califes avec des chevaliers, des assassins, des esclaves et des archers montés.
+door17_hint15: |
+  Les épéistes et les assassins sont les meilleurs pour tuer les Seigneurs. Garde-les pour les coups de grâce.
