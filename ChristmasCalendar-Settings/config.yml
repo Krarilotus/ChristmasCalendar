@@ -13,12 +13,6 @@ config-sparse:
             suggested-value: '2026-12-25'
     smarter-walls:
       config:
-        repairRadius:
-          contents:
-            suggested-value: 3
-        repairAlt:
-          contents:
-            suggested-value: true
         crenellationHeights:
           contents:
             suggested-value: true
@@ -66,7 +60,7 @@ config-sparse:
             suggested-value: true
         repairOnly:
           contents:
-            suggested-value: true
+            suggested-value: false
     improved-siegeengines:
       config:
         catapults:

@@ -1,7 +1,7 @@
 name: ChristmasCalendar-Settings
 display-name: "A Crusader's Christmas: Settings"
 author: Krarilotus, Monsterfish
-version: 1.0.26
+version: 1.0.27
 type: plugin
 game: [SHCE==1.41]
 tags: [scenarios]
@@ -30,7 +30,7 @@ dependencies:
   smarter-recruits: =1.0.15
   custom-projectiles: =1.8.24
   automarket: =1.1.1
-  ally-deliveries: =1.0.3
+  ally-deliveries: =1.0.4
   citizens: =1.0.3
   workers: =0.0.3
   build-over-workers: =1.1.1
