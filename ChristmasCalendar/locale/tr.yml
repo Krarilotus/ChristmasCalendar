@@ -601,3 +601,39 @@ door17_hint14: |
   [**Frederick**](#color:#800080) öldükten sonra Halifelerin ekonomisini şövalyeler, suikastçılar, köleler ve atlı okçularla taciz et.
 door17_hint15: |
   Lordları öldürmek için en iyi birlikler kılıçlılar ve suikastçılardır. Onları son darbeler için sakla.
+door18_story: |
+  ## Kapı 18
+
+  ![18. kapının haritasına genel bakış](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door18/Door18_preview.jpg)
+
+  Aşırı krizlerde aşırı önlemler almak gerekir. 18. kapı ekstrem bir senaryo sunuyor: sadece odun ve silah üretimine mahkûmsun. Hepsi bu.
+
+  Diğer herkes sana karşı; hatta aslanlar bile tarım arazilerini ele geçirmiş. Düşmanların senden fazla büyümeden ya da çok fazla gelir binanı yıkmadan kaleni güvenceye al ve kazan. Yaratıcılık ve kalıpların dışında düşünmek çok işe yarar.
+
+  [İpucu 1](#hint:door18_hint1) [İpucu 2](#hint:door18_hint2) [İpucu 3](#hint:door18_hint3) [İpucu 4](#hint:door18_hint4) [İpucu 5](#hint:door18_hint5) [İpucu 6](#hint:door18_hint6) [İpucu 7](#hint:door18_hint7) [İpucu 8](#hint:door18_hint8) [İpucu 9](#hint:door18_hint9) [İpucu 10](#hint:door18_hint10) [İpucu 11](#hint:door18_hint11) [İpucu 12](#hint:door18_hint12)
+
+  Krarilotus tarafından
+door18_hint1: |
+  [**Richard**](#color:#0000ff)'a erken saldırı yap. Yoksa seni taş yağmuruna tutar. Önceki haritalardan bunun nasıl işlediğini muhtemelen biliyorsundur.
+door18_hint2: |
+  Eczacılar en güvenli yatırımındır. Atlı okçuların ve birliklerin iyileşmeye ihtiyaç duyduğu her yerde kurulu şifa noktaları maliyet verimliliğini müthiş artırır.
+door18_hint3: |
+  Silah üretip satabilirsin. [**Richard**](#color:#0000ff)'ın kuzeyinde 3 demir madeni, nehir geçişinin yakınında ise kaynak ağırlıklı bir yaklaşım izlersen tutulabilecek bir şerbetçiotu tarlası var.
+door18_hint4: |
+  Kazanmanın iki yolu var: güvenle kapanıp yavaşça ordu kurmak ya da daha ilginci, her an haritanın olabildiğince büyük kısmını kontrol altında tutmak.
+door18_hint5: |
+  Rastgele asker kaybetmek istemiyorsan **Phillip**'in mangonel menzilinin dışında kal.
+door18_hint6: |
+  Aslanları erkenden öldürmek, kalenin arkasındaki geyikleri avcılık için serbest bırakır.
+door18_hint7: |
+  Atlı okçu mikro yönetimi çoğu okçuyu pek darbe almadan öldürür, ama ateş balistaları onları daha hızlı vurur. Dikkatli ol.
+door18_hint8: |
+  Gelen saldırıları kontrol altında tutmak için birliklerini sürekli kullan.
+door18_hint9: |
+  Surlarda ve kulelerde yeterince sapancı olması kapılara tırmanan suikastçılarla başa çıkabilir.
+door18_hint10: |
+  Kuşatma araçlarını erkenden yok etmek için huruç birlikleri hazır bulundur.
+door18_hint11: |
+  Kaynağa ihtiyacın olursa daha az gereken binaları yık.
+door18_hint12: |
+  Önce atlı okçularla [**Halife**](#color:#614706) ve Yılan'ı temizlemek hayatta kalmayı kolaylaştırır, çünkü durmadan saldırmak yerine savunmalarını yeniden kurarlar.

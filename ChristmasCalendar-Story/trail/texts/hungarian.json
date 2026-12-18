@@ -213,6 +213,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "A fenébe, sarokba szorítottak! Az ellenség egyre közelebb nyomul! Ha nem sietsz, összegyűlnek és körbefalaznak minket. Van még seregünk, ki kell törnünk. Menni fog, Uram? Add ki a parancsot! Várunk már van, a gazdaságra nincs idő: gyerünk, gyerünk, gyerünk! Jó hír, Uram: a fegyvertár roskadozik az íjaktól, lándzsáktól, kardoktól és acélpáncéloktól, a mérnökök pedig bármit megépítenek, ami követ hajít. Ne felejts hátrafelé is visszalőni, mert egy elvesztett ütközet az egész csatába kerül! Még valami: egy felderítő szerint a Kalifa beépült a seregünkbe. Megöljük a kardforgatókat, akik túl sokáig rejtőztek álnév mögött. Vigyázz magadra!"
     },
+    "door18": {
+      "mission_name": "18. ajtó",
+      "text_description_line_01": "Sajnos elég rossz a helyzet. Csak faanyagunk van.",
+      "text_description_line_02": "Némi termelés már megy, de egyelőre ennyivel kell",
+      "text_description_line_03": "beérnünk. Meg kell védenünk a meglévő gazdaságot,",
+      "text_description_line_04": "és a végsőkig kisajtolni az adókat.",
+      "text_description_line_05": "",
+      "text_description_line_06": "Jó hír: teli kincstár, feltöltött magtár, új",
+      "text_description_line_07": "kőfejtők, vasbányák, szurokkutak; újra építhetünk",
+      "text_description_line_08": "kutakat, bányákat, almáskerteket és tejfarmokat.",
+      "scenario_briefing": "Sajnos elég rossz a helyzet. Csak faanyagunk van. Némi termelés már megy, de egyelőre ennyivel kell beérnünk. Meg kell védenünk a meglévő gazdaságot, és a végsőkig kisajtolni az adókat. Légy résen, az ellenség ki akarja majd használni, hogy elveszett a tudásunk. Remélem, újra sínre teszed a dolgokat. Jó hír, Uram: a kincstár tele, a magtár feltöltve, új kőfejtők, vasbányák és szurokkutak állnak készen a folyónál, és újra építhetünk szurokkutakat, vasbányákat, almáskerteket és tejfarmokat."
+    },
     "door05bonus": {
       "mission_name": "Bónusz 5. ajtó",
       "text_description_line_01": "Patkányok lepték el a tyúkólat!",

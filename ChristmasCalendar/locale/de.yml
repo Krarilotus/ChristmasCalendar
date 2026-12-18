@@ -600,3 +600,39 @@ door17_hint14: |
   Nach [**Friedrichs**](#color:#800080) Tod störe die Wirtschaft der Kalifen mit Rittern, Assassinen, Sklaven und berittenen Bogenschützen.
 door17_hint15: |
   Schwertkämpfer und Assassinen eignen sich am besten für Lords. Heb sie für den finalen Schlag auf.
+door18_story: |
+  ## Türchen 18
+
+  ![Übersicht der Karte von Türchen 18](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door18/Door18_preview.jpg)
+
+  Extreme Krise, extreme Maßnahmen. Türchen 18 nimmt dir fast alles weg und zeigt dann auf Holz und Waffenproduktion: Bitte, dein Königreich.
+
+  Alle sind gegen dich. Sogar die Löwen haben Farmland besetzt, weil offenbar jeder mitmachen darf. Sichere deine Burg und gewinne, bevor die Gegner dich wirtschaftlich überrollen oder deine letzten Einkommensgebäude in Kleinholz verwandeln. Kreativität hilft. Verzweiflung vermutlich auch.
+
+  [Hinweis 1](#hint:door18_hint1) [Hinweis 2](#hint:door18_hint2) [Hinweis 3](#hint:door18_hint3) [Hinweis 4](#hint:door18_hint4) [Hinweis 5](#hint:door18_hint5) [Hinweis 6](#hint:door18_hint6) [Hinweis 7](#hint:door18_hint7) [Hinweis 8](#hint:door18_hint8) [Hinweis 9](#hint:door18_hint9) [Hinweis 10](#hint:door18_hint10) [Hinweis 11](#hint:door18_hint11) [Hinweis 12](#hint:door18_hint12)
+
+  von Krarilotus
+door18_hint1: |
+  Rushe [**Richard**](#color:#0000ff). Sonst bombardiert er dich mit Stein. Aus den letzten Karten weißt du vermutlich, wie das läuft.
+door18_hint2: |
+  Apotheker sind hier keine Deko. Heilerstationen dort, wo berittene Bogenschützen und Truppen dauernd bluten, zahlen sich brutal aus.
+door18_hint3: |
+  Du kannst Waffen produzieren und verkaufen. Nördlich von [**Richard**](#color:#0000ff) liegen 3 Eisenminen, am Flussübergang eine Hopfenfarm, falls du ressourcenintensiv spielst.
+door18_hint4: |
+  Es gibt zwei Wege: einbunkern und langsam eine Armee aufbauen, oder spannender, jederzeit möglichst viel Karte kontrollieren.
+door18_hint5: |
+  Bleib aus **Philipps** Mangonellenreichweite, wenn du keine zufälligen Verluste willst.
+door18_hint6: |
+  Töte die Löwen früh, damit die Rehe hinter deiner Burg für die Jagd frei werden.
+door18_hint7: |
+  Mikro mit berittenen Bogenschützen erledigt die meisten Bogenschützen ohne viele Treffer, aber Feuerballisten treffen sie schnell. Pass auf.
+door18_hint8: |
+  Nutze deine Truppen ständig, um Angriffe zu kontrollieren.
+door18_hint9: |
+  Genug Schleuderer auf Mauern und Türmen helfen gegen Assassinen an den Toren.
+door18_hint10: |
+  Halte Ausfalltruppen bereit, um Belagerungsgeräte früh auszuschalten.
+door18_hint11: |
+  Wenn du Ressourcen brauchst, reiße weniger wichtige Gebäude ab.
+door18_hint12: |
+  [**Kalif**](#color:#614706) und Schlange zuerst mit berittenen Bogenschützen zu säubern macht das Überleben leichter, weil sie Verteidigung nachbauen statt ständig anzugreifen.

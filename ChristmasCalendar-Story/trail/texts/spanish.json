@@ -213,6 +213,18 @@
       "text_description_line_08": "ingenieros construirán todo lo que lance piedras.",
       "scenario_briefing": "¡Mierda, nos han acorralado en esta esquina! ¡El enemigo se cierra, cada vez más cerca! Si no te das prisa, se reunirán y nos amurallarán. Aún tenemos un ejército y hay que escapar. ¿Puedes hacerlo, mi señor? ¡Da la orden! Ya tenemos castillo, no hay tiempo para la economía: ¡vamos, vamos, vamos! Buenas noticias, señor: la armería rebosa de arcos, picas, espadas y armaduras de metal, y los ingenieros construirán todo lo que lance piedras. No olvides devolver el fuego a tu espalda: ¡un combate perdido nos costará toda la batalla! Una cosa más: según un explorador, el Califa ha infiltrado nuestro ejército. Mataremos a los espadachines que llevan demasiado tiempo escondidos tras identidades falsas. ¡Cuídate!"
     },
+    "door18": {
+      "mission_name": "Puerta 18",
+      "text_description_line_01": "Mala pinta tiene esto. Solo nos queda madera. Algo",
+      "text_description_line_02": "de producción ya funciona, pero es todo lo que",
+      "text_description_line_03": "tenemos. Debemos defender nuestra economía y",
+      "text_description_line_04": "exprimir los impuestos al máximo.",
+      "text_description_line_05": "",
+      "text_description_line_06": "Buenas noticias: tesoro y granero llenos, nuevas",
+      "text_description_line_07": "canteras, minas de hierro, pozas de brea; podemos",
+      "text_description_line_08": "montar pozas, minas, huertos y granjas lecheras.",
+      "scenario_briefing": "Mala pinta tiene esto. Solo nos queda madera. Algo de producción ya funciona, pero es todo lo que tenemos por ahora. Debemos defender nuestra economía y exprimir los impuestos al máximo. Atento, tus enemigos querrán aprovecharse de nuestro saber perdido. Espero que logres enderezar el rumbo. Buenas noticias, señor: el tesoro está lleno, el granero está surtido, nuevas canteras, minas de hierro y pozas de brea están listas junto al río, y podemos volver a construir pozas de brea, minas de hierro, huertos de manzanas y granjas lecheras."
+    },
     "door05bonus": {
       "mission_name": "Puerta bonus 5",
       "text_description_line_01": "¡Las ratas han plagado el gallinero!",

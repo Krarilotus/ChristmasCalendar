@@ -601,3 +601,39 @@ door17_hint14: |
   After [**Frederick**](#color:#800080) dies, harass Caliph economy with knights, assassins, slaves and horse archers.
 door17_hint15: |
   Swordsmen and assassins are best for killing lords. Reserve them for final blows.
+door18_story: |
+  ## Door 18
+
+  ![Overview of the map of door 18](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door18/Door18_preview.jpg)
+
+  In extreme crisis, extreme measures have to be taken. Door 18 features an extreme scenario: you are stuck with wood and weapon production. That’s it.
+
+  Everyone else is against you, and even lions have taken over farmland. Secure your castle and win before your enemies outscale you or kill too many income buildings. Creativity and thinking outside the box help a lot.
+
+  [Hint 1](#hint:door18_hint1) [Hint 2](#hint:door18_hint2) [Hint 3](#hint:door18_hint3) [Hint 4](#hint:door18_hint4) [Hint 5](#hint:door18_hint5) [Hint 6](#hint:door18_hint6) [Hint 7](#hint:door18_hint7) [Hint 8](#hint:door18_hint8) [Hint 9](#hint:door18_hint9) [Hint 10](#hint:door18_hint10) [Hint 11](#hint:door18_hint11) [Hint 12](#hint:door18_hint12)
+
+  by Krarilotus
+door18_hint1: |
+  Rush [**Richard**](#color:#0000ff). Otherwise he will bombard you with stone. You probably know how this works from previous maps.
+door18_hint2: |
+  Apothecaries are your safest bet. Healer stations wherever horse archers and troops need healing greatly improve cost efficiency.
+door18_hint3: |
+  You can produce and sell weapons. North of [**Richard**](#color:#0000ff) are 3 iron mines, and near the river crossing is one hop farm to hold if using a resource-heavy approach.
+door18_hint4: |
+  Two ways to win: bunker safely and slowly build an army, or more interestingly, control as much of the map as possible at all times.
+door18_hint5: |
+  Stay out of **Phillip**’s mangonel range if you do not want to randomly lose troops.
+door18_hint6: |
+  Killing the lions early frees the deer behind your castle for hunting.
+door18_hint7: |
+  Horse archer micro kills most archers without taking many shots, but fire ballistae hit them faster. Watch out.
+door18_hint8: |
+  Use your troops constantly to control incoming attacks.
+door18_hint9: |
+  Enough slingers on walls and towers can handle assassins climbing gates.
+door18_hint10: |
+  Keep sortie units around to deal with siege engines early.
+door18_hint11: |
+  If you need resources, delete buildings you need less.
+door18_hint12: |
+  Clearing [**Caliph**](#color:#614706) and Snake first with horse archers makes survival easier, as they rebuild defenses instead of attacking repeatedly.

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://github.com/gynt/ucp-extension-custom-skirmish-trails/resources/mission.schema.json",
+  "format": 1,
+  "map_name": "Door18",
+  "mission_name": "Door 18",
+  "mission_type": "skirmish_scenario",
+  "difficulty_scaling": "none",
+  "scenario_player_name": "profile",
+  "text_description": [
+    "Unfortunately, we seem to have a bad situation",
+    "here. We are stuck on wood. We got some production",
+    "up already, but that's all we can work with for",
+    "now. We must defend our existing economy and",
+    "leverage taxes to their fullest potential.",
+    "Good news: a full treasury, a stocked granary,",
+    "new quarries, iron mines and pitch rigs, and we",
+    "may build rigs, mines, orchards and dairy farms."
+  ],
+  "scenario_briefing": "Unfortunately, we seem to have a bad situation here. We are stuck on wood. We got some production up already, but that's all we can work with for now. We must defend our existing economy and leverage taxes to their fullest potential. Keep an eye out, as your enemies will want to take advantage of our lost knowledge. I hope you can get back on track. Good news, Sire: the treasury is full, the granary is stocked, new quarries, iron mines and pitch rigs stand ready by the river, and we may build pitch rigs, iron mines, apple orchards and dairy farms again.",
+  "buildable": {
+    "pitch_rig": 1,
+    "iron_mine": 1,
+    "apple_orchard": 1,
+    "dairy_farm": 1,
+    "hunters_post": 1
+  },
+  "unit_limit": {
+    "formula": {
+      "base": 9900,
+      "offset": 40
+    }
+  },
+  "players": [
+    {}
+  ],
+  "icon": {
+    "available": 69,
+    "won": 70
+  }
+}

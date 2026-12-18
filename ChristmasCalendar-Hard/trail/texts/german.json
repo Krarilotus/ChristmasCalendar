@@ -213,6 +213,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Mist, wir sitzen in dieser Ecke fest! Die Feinde schließen uns ein, immer enger! Wenn Ihr Euch nicht schnell bewegt, sammeln sie sich und errichten ihre Befestigungen um uns herum. Wir haben noch eine Armee und müssen ausbrechen. Könnt Ihr das schaffen, Sire? Gebt den Befehl! Eine Burg haben wir bereits, keine Zeit für Wirtschaft, los, los, los! Vergesst nicht, auch hinter Euch zurückzufeuern, denn ein verlorener Kampf kostet uns die ganze Schlacht! Noch etwas: Laut Späherbericht hat der Kalif unsere Armee unterwandert. Wir werden die Schwertkämpfer töten, die sich zu lange hinter falschen Identitäten versteckt haben. Bleibt sicher!"
     },
+    "door18": {
+      "mission_name": "Türchen 18",
+      "text_description_line_01": "Das ist mal eine miese Lage. Holz, ein bisschen",
+      "text_description_line_02": "Waffenproduktion, und sonst fast nichts. Nur Eure",
+      "text_description_line_03": "vorhandenen Gebäude und Steuern bis zum Anschlag.",
+      "text_description_line_04": "Also Augen auf, Burg dichtmachen, Einkommen",
+      "text_description_line_05": "pressen und irgendwie wieder Tritt fassen.",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Leider scheint unsere Lage hier schlecht zu sein. Wir sitzen auf Holz fest. Ein wenig Produktion läuft bereits, aber mehr steht uns vorerst nicht zur Verfügung. Wir müssen unsere bestehende Wirtschaft verteidigen und Steuern bis zum Äußersten ausnutzen. Haltet die Augen offen, denn Eure Feinde werden unsere verlorenen Kenntnisse ausnutzen wollen. Ich hoffe, Ihr findet zurück in die Spur."
+    },
     "door05bonus": {
       "mission_name": "Bonus-Türchen 5",
       "text_description_line_01": "Ratten haben den Huehnerstall heimgesucht!",

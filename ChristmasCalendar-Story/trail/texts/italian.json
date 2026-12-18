@@ -213,6 +213,18 @@
       "text_description_line_08": "costruiranno tutto ciò che scaglia pietre.",
       "scenario_briefing": "Maledizione, siamo intrappolati in quest'angolo! Il nemico si stringe, sempre più vicino! Se non ti muovi, si raduneranno e ci mureranno vivi. Abbiamo ancora un esercito e dobbiamo sfondare. Ce la fai, sire? Dai l'ordine! Il castello ce l'abbiamo già, niente tempo per l'economia: muoversi, muoversi, muoversi! Buone notizie, sire: l'armeria trabocca di archi, picche, spade e corazze di metallo, e i genieri costruiranno qualsiasi cosa scagli pietre. Non dimenticare di rispondere al fuoco alle spalle, perché uno scontro perso ci costerà l'intera battaglia! Un'ultima cosa: secondo un esploratore, il Califfo si è infiltrato nel nostro esercito. Uccideremo gli spadaccini che si nascondono da troppo tempo dietro false identità. Stai attento!"
     },
+    "door18": {
+      "mission_name": "Porta 18",
+      "text_description_line_01": "Brutta situazione, purtroppo. Siamo fermi al",
+      "text_description_line_02": "legno. Un po' di produzione è già avviata, ma è",
+      "text_description_line_03": "tutto ciò che abbiamo. Dobbiamo difendere",
+      "text_description_line_04": "l'economia che c'è e spremere le tasse al massimo.",
+      "text_description_line_05": "",
+      "text_description_line_06": "Buone notizie: tesoro e granaio pieni, nuove cave,",
+      "text_description_line_07": "miniere di ferro e piattaforme della pece; puoi",
+      "text_description_line_08": "costruire piattaforme, miniere, meleti, caseifici.",
+      "scenario_briefing": "Brutta situazione, purtroppo. Siamo fermi al legno. Un po' di produzione è già avviata, ma per ora è tutto ciò che abbiamo. Dobbiamo difendere l'economia che c'è e spremere le tasse al massimo. Occhi aperti: i nemici vorranno approfittare del sapere che abbiamo perso. Spero che riuscirai a rimetterti in carreggiata. Buone notizie, sire: il tesoro è pieno, il granaio è rifornito, nuove cave, miniere di ferro e piattaforme della pece sono pronte lungo il fiume, e possiamo di nuovo costruire piattaforme della pece, miniere di ferro, meleti e caseifici."
+    },
     "door05bonus": {
       "mission_name": "Porta bonus 5",
       "text_description_line_01": "I ratti hanno infestato il pollaio!",

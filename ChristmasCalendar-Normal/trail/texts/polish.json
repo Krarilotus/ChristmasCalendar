@@ -213,6 +213,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Cholera, utknęliśmy w tym rogu! Wróg się zbliża, coraz bliżej i bliżej! Jeśli się nie pospieszysz, zbiorą się i obmurują nas. Wciąż mamy armię i musimy się wyrwać. Dasz radę, panie? Wydaj rozkaz! Zamek już mamy, nie ma czasu na gospodarkę: naprzód, naprzód, naprzód! Zbrojownia wciąż ma łuki, piki, miecze i zbroje stalowe. Niestety twórcy przenośnych tarcz i mangoneli zdezerterowali jako pierwsi. Pamiętaj, by odpowiadać ogniem za plecami, bo jedna przegrana potyczka będzie nas kosztować całą bitwę! Jeszcze jedno: według zwiadowcy Kalif przeniknął do naszej armii. Zabijemy mieczników, którzy zbyt długo kryli się pod fałszywą tożsamością. Uważaj na siebie!"
     },
+    "door18": {
+      "mission_name": "Drzwi 18",
+      "text_description_line_01": "Niestety, sytuacja jest kiepska. Utknęliśmy przy",
+      "text_description_line_02": "drewnie. Trochę produkcji już działa, ale to",
+      "text_description_line_03": "wszystko, czym dysponujemy. Musimy bronić tego, co",
+      "text_description_line_04": "mamy, i wycisnąć podatki do granic.",
+      "text_description_line_05": "",
+      "text_description_line_06": "Przynajmniej w skarbcu jest spora suma, w",
+      "text_description_line_07": "spichlerzu trochę żywności, a nowy kamieniołom,",
+      "text_description_line_08": "kopalnia żelaza i dwie odkrywki smoły są gotowe.",
+      "scenario_briefing": "Niestety, sytuacja jest kiepska. Utknęliśmy przy drewnie. Trochę produkcji już działa, ale na razie to wszystko, czym dysponujemy. Musimy bronić tego, co mamy, i wycisnąć podatki do granic. Miej oczy szeroko otwarte, wrogowie zechcą wykorzystać naszą utraconą wiedzę. Mam nadzieję, że wrócisz na właściwe tory. Przynajmniej w skarbcu jest spora suma, w spichlerzu trochę żywności, a nowy kamieniołom, kopalnia żelaza i dwie odkrywki smoły są gotowe do pracy."
+    },
     "door05bonus": {
       "mission_name": "Bonusowe Drzwi 5",
       "text_description_line_01": "Szczury opanowały kurnik!",

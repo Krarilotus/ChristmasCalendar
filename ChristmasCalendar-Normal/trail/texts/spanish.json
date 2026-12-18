@@ -213,6 +213,18 @@
       "text_description_line_08": "y maganeles desertaron los primeros.",
       "scenario_briefing": "¡Mierda, nos han acorralado en esta esquina! ¡El enemigo se cierra, cada vez más cerca! Si no te das prisa, se reunirán y nos amurallarán. Aún tenemos un ejército y hay que escapar. ¿Puedes hacerlo, mi señor? ¡Da la orden! Ya tenemos castillo, no hay tiempo para la economía: ¡vamos, vamos, vamos! La armería aún guarda arcos, picas, espadas y armaduras de metal. Por desgracia, los fabricantes de escudos portátiles y maganeles desertaron los primeros. No olvides devolver el fuego a tu espalda: ¡un combate perdido nos costará toda la batalla! Una cosa más: según un explorador, el Califa ha infiltrado nuestro ejército. Mataremos a los espadachines que llevan demasiado tiempo escondidos tras identidades falsas. ¡Cuídate!"
     },
+    "door18": {
+      "mission_name": "Puerta 18",
+      "text_description_line_01": "Mala pinta tiene esto. Solo nos queda madera. Algo",
+      "text_description_line_02": "de producción ya funciona, pero es todo lo que",
+      "text_description_line_03": "tenemos. Debemos defender nuestra economía y",
+      "text_description_line_04": "exprimir los impuestos al máximo.",
+      "text_description_line_05": "",
+      "text_description_line_06": "Al menos el tesoro guarda una buena suma, el",
+      "text_description_line_07": "granero algo de comida, y una nueva cantera, una",
+      "text_description_line_08": "mina de hierro y dos pozas de brea están listas.",
+      "scenario_briefing": "Mala pinta tiene esto. Solo nos queda madera. Algo de producción ya funciona, pero es todo lo que tenemos por ahora. Debemos defender nuestra economía y exprimir los impuestos al máximo. Atento, tus enemigos querrán aprovecharse de nuestro saber perdido. Espero que logres enderezar el rumbo. Al menos el tesoro guarda una buena suma, el granero algo de comida, y una nueva cantera, una mina de hierro y dos pozas de brea están listas para trabajar."
+    },
     "door05bonus": {
       "mission_name": "Puerta bonus 5",
       "text_description_line_01": "¡Las ratas han plagado el gallinero!",

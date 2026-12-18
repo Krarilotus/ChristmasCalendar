@@ -601,3 +601,39 @@ door17_hint14: |
   Cuando [**Federico**](#color:#800080) muera, hostiga la economía de los Califas con caballeros, asesinos, esclavos y arqueros a caballo.
 door17_hint15: |
   Espadachines y asesinos son los mejores para matar Señores. Resérvalos para los golpes finales.
+door18_story: |
+  ## Puerta 18
+
+  ![Vista general del mapa de la puerta 18](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door18/Door18_preview.jpg)
+
+  En crisis extremas hay que tomar medidas extremas. La puerta 18 trae un escenario extremo: estás limitado a la madera y a la producción de armas. Nada más.
+
+  Todos los demás están contra ti, y hasta los leones han tomado las tierras de cultivo. Asegura tu castillo y gana antes de que tus enemigos te superen en escala o destruyan demasiados edificios de ingresos. La creatividad y pensar fuera de lo habitual ayudan mucho.
+
+  [Pista 1](#hint:door18_hint1) [Pista 2](#hint:door18_hint2) [Pista 3](#hint:door18_hint3) [Pista 4](#hint:door18_hint4) [Pista 5](#hint:door18_hint5) [Pista 6](#hint:door18_hint6) [Pista 7](#hint:door18_hint7) [Pista 8](#hint:door18_hint8) [Pista 9](#hint:door18_hint9) [Pista 10](#hint:door18_hint10) [Pista 11](#hint:door18_hint11) [Pista 12](#hint:door18_hint12)
+
+  por Krarilotus
+door18_hint1: |
+  Ataca rápido a [**Ricardo**](#color:#0000ff). Si no, te bombardeará con piedras. Seguro que ya sabes cómo funciona esto de mapas anteriores.
+door18_hint2: |
+  Los boticarios son tu apuesta más segura. Puestos de curación allí donde tus arqueros a caballo y tropas necesiten curarse mejoran enormemente la rentabilidad.
+door18_hint3: |
+  Puedes producir y vender armas. Al norte de [**Ricardo**](#color:#0000ff) hay 3 minas de hierro, y cerca del vado del río una granja de lúpulo que controlar si sigues una estrategia intensiva en recursos.
+door18_hint4: |
+  Dos formas de ganar: atrincherarte a salvo y levantar un ejército poco a poco, o —más interesante— controlar la mayor parte del mapa posible en todo momento.
+door18_hint5: |
+  Mantente fuera del alcance de los mangoneles de **Felipe** si no quieres perder tropas al azar.
+door18_hint6: |
+  Matar pronto a los leones libera los ciervos detrás de tu castillo para cazarlos.
+door18_hint7: |
+  El microcontrol de arqueros a caballo mata a casi todos los arqueros sin recibir muchos disparos, pero las balistas de fuego les aciertan más rápido. Ten cuidado.
+door18_hint8: |
+  Usa tus tropas constantemente para controlar los ataques entrantes.
+door18_hint9: |
+  Bastantes honderos en muros y torres pueden encargarse de los asesinos que escalan las puertas.
+door18_hint10: |
+  Ten unidades de salida a mano para acabar pronto con las máquinas de asedio.
+door18_hint11: |
+  Si necesitas recursos, borra los edificios que menos necesites.
+door18_hint12: |
+  Limpiar primero al [**Califa**](#color:#614706) y a la Serpiente con arqueros a caballo facilita sobrevivir, ya que reconstruyen sus defensas en lugar de atacar sin parar.

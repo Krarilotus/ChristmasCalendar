@@ -601,3 +601,39 @@ door17_hint14: |
   Après la mort de [**Frédéric**](#color:#800080), harcèle l'économie des Califes avec des chevaliers, des assassins, des esclaves et des archers montés.
 door17_hint15: |
   Les épéistes et les assassins sont les meilleurs pour tuer les Seigneurs. Garde-les pour les coups de grâce.
+door18_story: |
+  ## Porte 18
+
+  ![Vue d'ensemble de la carte de la porte 18](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door18/Door18_preview.jpg)
+
+  Aux crises extrêmes, les mesures extrêmes. La porte 18 propose un scénario radical : tu n'as droit qu'au bois et à la production d'armes. C'est tout.
+
+  Tout le monde est contre toi, et même les lions ont pris possession des terres agricoles. Sécurise ton château et gagne avant que tes ennemis ne te dépassent ou ne détruisent trop de tes bâtiments de revenus. La créativité et l'audace te seront d'une grande aide.
+
+  [Indice 1](#hint:door18_hint1) [Indice 2](#hint:door18_hint2) [Indice 3](#hint:door18_hint3) [Indice 4](#hint:door18_hint4) [Indice 5](#hint:door18_hint5) [Indice 6](#hint:door18_hint6) [Indice 7](#hint:door18_hint7) [Indice 8](#hint:door18_hint8) [Indice 9](#hint:door18_hint9) [Indice 10](#hint:door18_hint10) [Indice 11](#hint:door18_hint11) [Indice 12](#hint:door18_hint12)
+
+  par Krarilotus
+door18_hint1: |
+  Fonce sur [**Richard**](#color:#0000ff) dès le début, sinon il te bombardera de pierres. Tu sais probablement comment ça se passe depuis les cartes précédentes.
+door18_hint2: |
+  Les apothicaires sont ton pari le plus sûr. Des postes de soin là où tes archers montés et tes troupes ont besoin de récupérer améliorent énormément ta rentabilité.
+door18_hint3: |
+  Tu peux fabriquer et vendre des armes. Au nord de [**Richard**](#color:#0000ff) se trouvent 3 mines de fer, et près du gué de la rivière une houblonnière à tenir si tu optes pour une approche gourmande en ressources.
+door18_hint4: |
+  Deux façons de gagner : te retrancher prudemment et bâtir lentement une armée, ou — plus intéressant — contrôler en permanence autant de territoire que possible.
+door18_hint5: |
+  Reste hors de portée des mangonneaux de **Philippe** si tu ne veux pas perdre des troupes par hasard.
+door18_hint6: |
+  Tuer les lions tôt libère les cerfs derrière ton château pour la chasse.
+door18_hint7: |
+  Bien micro-gérés, les archers montés éliminent la plupart des archers sans encaisser beaucoup de flèches, mais les balistes incendiaires les touchent plus vite. Méfie-toi.
+door18_hint8: |
+  Utilise tes troupes en continu pour contrôler les attaques ennemies.
+door18_hint9: |
+  Suffisamment de frondeurs sur tes murs et tours peuvent repousser les assassins qui escaladent les portes.
+door18_hint10: |
+  Garde des unités de sortie sous la main pour détruire tôt les engins de siège.
+door18_hint11: |
+  Si tu as besoin de ressources, démolis les bâtiments dont tu as le moins besoin.
+door18_hint12: |
+  Nettoyer d'abord le [**Calife**](#color:#614706) et le Serpent avec des archers montés facilite la survie, car ils reconstruisent leurs défenses au lieu d'attaquer sans relâche.

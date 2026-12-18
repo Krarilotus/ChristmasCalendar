@@ -213,6 +213,18 @@
       "text_description_line_08": "şeyi yapar.",
       "scenario_briefing": "Kahretsin, bu köşede kapana kısıldık! Düşmanlar çemberi daraltıyor, gittikçe yaklaşıyor! Hızlı davranmazsan toplanıp etrafımızı surla çevirecekler. Hâlâ bir ordumuz var ve kurtulmalıyız. Yapabilir misin, efendim? Emri ver! Kalemiz zaten var, ekonomiye vakit yok: hadi, hadi, hadi! Müjde efendim: cephanelik yay, uzun mızrak, kılıç ve çelik zırhla dolu, mühendisler de taş fırlatan her şeyi yapar. Arkana da karşılık vermeyi unutma, kaybedilen tek bir çatışma bize bütün savaşı kaybettirir! Bir şey daha: bir gözcünün raporuna göre Halife ordumuza sızmış. Sahte kimliklerin ardında fazla uzun süre saklanan kılıççıları öldüreceğiz. Kendine dikkat et!"
     },
+    "door18": {
+      "mission_name": "Kapı 18",
+      "text_description_line_01": "Ne yazık ki durum kötü. Odunla kaldık. Biraz",
+      "text_description_line_02": "üretim zaten çalışıyor, ama şimdilik elimizdeki bu",
+      "text_description_line_03": "kadar. Mevcut ekonomimizi savunmalı ve vergileri",
+      "text_description_line_04": "sonuna kadar zorlamalıyız.",
+      "text_description_line_05": "",
+      "text_description_line_06": "Müjde: hazine dolu, ambar erzakla dolu, yeni taş",
+      "text_description_line_07": "ocakları, demir madenleri ve zift kuyuları hazır;",
+      "text_description_line_08": "kuyu, maden, elma bahçesi ve mandıra kurabiliriz.",
+      "scenario_briefing": "Ne yazık ki durum kötü. Odunla kaldık. Biraz üretim zaten çalışıyor, ama şimdilik elimizdeki bu kadar. Mevcut ekonomimizi savunmalı ve vergileri sonuna kadar zorlamalıyız. Gözünü dört aç, düşmanların kaybettiğimiz bilgiden faydalanmak isteyecek. Umarım işleri yoluna koyarsın. Müjde efendim: hazine dolu, ambar erzakla dolu, nehir kıyısında yeni taş ocakları, demir madenleri ve zift kuyuları hazır bekliyor; ayrıca yeniden zift kuyusu, demir madeni, elma bahçesi ve mandıra kurabiliriz."
+    },
     "door05bonus": {
       "mission_name": "Bonus Kapı 5",
       "text_description_line_01": "Fareler tavuk kümesini bastı!",
