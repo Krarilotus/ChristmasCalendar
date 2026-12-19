@@ -237,6 +237,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "La partita è appena cominciata, ma hai pianificato la base in anticipo. Hai la posizione migliore, ma reggerai contro i sei nemici uniti intorno a te? Ne dubito! Liberati in fretta di uno di loro, o rischi di essere schiacciato! Ma combatti con saggezza, le risorse sono limitate!"
     },
+    "door20": {
+      "mission_name": "Porta 20",
+      "text_description_line_01": "Hai torturato a morte i figli di Saladino, i",
+      "text_description_line_02": "Visir, e hai scoperto solo che il forziere non",
+      "text_description_line_03": "contiene nulla. Devi marciare verso le terre della",
+      "text_description_line_04": "produzione e passare la grande muraglia. Il Lupo",
+      "text_description_line_05": "ha mandato i caporali Lenny e Reus ad aiutare",
+      "text_description_line_06": "Fred, il guardiano della porta.",
+      "text_description_line_07": "",
+      "text_description_line_08": "Truppe di Waheeb alla tua fortezza. Buona fortuna!",
+      "scenario_briefing": "Hai torturato a morte i figli di Saladino, i Visir, e hai scoperto solo che il forziere non contiene nulla. I figli ti hanno deriso. Morendo, «Il Terribile» ha detto: «Si aprirà quando sarà il momento...» Il momento di cosa?! L'incantesimo ti controlla ancora. Non c'è scelta: verso le terre della produzione. Per arrivarci bisogna passare la grande muraglia. Il Lupo ha mandato i suoi due caporali Lenny e Reus ad aiutare Fred, il guardiano della porta. Nel loro quartier generale preparano un grande assedio contro di te. Il Lupo si dà tanto da fare: che sappia qualcosa dell'incantesimo? Due anime perdute vogliono entrare anche loro e sono rimaste chiuse fuori con te: l'Avvoltoio e Riccardo. Purtroppo non collaboreranno. Le truppe di Waheeb si aggirano vicino alla tua fortezza. Schiacciamoli tutti! Qui si possono costruire solo arieti, torri d'assedio, baliste e scudi mobili."
+    },
     "door05bonus": {
       "mission_name": "Porta bonus 5",
       "text_description_line_01": "I ratti hanno infestato il pollaio!",

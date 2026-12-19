@@ -237,6 +237,18 @@
       "text_description_line_08": "Garnison; zudem sind Triboke und Schilde baubar.",
       "scenario_briefing": "Diese Partie hat gerade erst begonnen, doch Ihr habt Eure Basis im Voraus geplant. Ihr habt die überlegene Position eingenommen, aber könnt Ihr Euch gegen all diese sechs vereinten Feinde um Euch herum behaupten? Ich bezweifle es! Werdet lieber schnell einen von ihnen los, sonst riskiert Ihr, zermalmt zu werden! Kämpft jedoch weise, Eure Ressourcen sind begrenzt! Diesmal habt Ihr reichlich Gold, neue Minen, einen Steinbruch und Farmen, eine starke Garnison und eine gut gefüllte Waffenkammer, und Ihr dürft Triboke und tragbare Schilde bauen."
     },
+    "door20": {
+      "mission_name": "Türchen 20",
+      "text_description_line_01": "Saladins Söhne sind tot, und was kam heraus? Der",
+      "text_description_line_02": "Tresor ist leer. Der Zauber zerrt Euch weiter,",
+      "text_description_line_03": "diesmal ins Land der Produktion. Davor steht die",
+      "text_description_line_04": "große Mauer. Der Wolf hat Lenny und Reus zu",
+      "text_description_line_05": "Torwächter Fred geschickt. Also zerschlagen wir",
+      "text_description_line_06": "sie alle.",
+      "text_description_line_07": "",
+      "text_description_line_08": "Riesiges Heer, alle Belagerungsgeräte, viel Gold!",
+      "scenario_briefing": "Ihr habt Saladins Söhne, die Wazire, zu Tode gefoltert, doch alles, was Ihr erfahren habt, ist, dass der Tresor nichts enthält. Die Söhne lachten Euch aus, weil Ihr versucht habt, ihn zu öffnen. Im Sterben sagte der Schreckliche: \"Er öffnet sich, wenn es Zeit ist...\" Zeit wofür?! Es scheint, als kontrolliere Euch der Zauber noch immer. Euch bleibt keine Wahl, als weiter in das Land der Produktion zu marschieren. Dafür müssen wir die große Mauer passieren. Überraschend hat der Wolf seine Korporale Lenny und Reus geschickt, um Torwächter Fred zu helfen. Sie sammeln sich im Hauptquartier und planen eine Belagerung gegen Euch. Der Wolf stellt sich mit so viel Aufwand in Euren Weg, vielleicht weiß er mehr über den Zauber? Zwei verlorene Seelen wollen ebenfalls hinein, sind aber mit Euch ausgesperrt: Der Geier und Richard. Leider werden sie nicht kooperieren. Waheebs Truppen lauern am Bergfried. Zerschmettern wir sie alle! Riesiges Heer mit Mönchen, viel Gold und alle Belagerungsgeräte."
+    },
     "door05bonus": {
       "mission_name": "Bonus-Türchen 5",
       "text_description_line_01": "Ratten haben den Huehnerstall heimgesucht!",

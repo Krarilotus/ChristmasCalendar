@@ -682,3 +682,55 @@ door19_hint15: |
   Unter schwerem Katapultfeuer fällt jede KI.
 door19_hint16: |
   Verbessere deine Strategie mit jedem Versuch. Bleib nicht bei “hat irgendwie geklappt” stehen; mach es sauberer, schneller, gemeiner.
+door20_story: |
+  ## Türchen 20
+
+  ![Übersicht der Karte von Türchen 20](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door20/Door20_preview.jpg)
+
+  Türchen 20 muss man nicht öffnen, man stemmt es auf. Vielleicht klemmte es. Vielleicht wollte es dich warnen. Diese Karte war ein Biest beim Bauen, also sei so freundlich und leide ein bisschen darauf.
+
+  Die Geschichte aus Türchen 13 geht weiter: Du musst ins Land der Produktion, und davor steht diese große, unverschämt gut platzierte Mauer. Das Tor bewacht [**Friedrich**](#color:#0000ff) mit zwei Korporalen des Wolfs. Hinter der Mauer planen sie im [**Hauptquartier Waheeb**](#color:#005555) schon deine unschöne Zukunft.
+
+  Noch ist die Mauer nicht voll besetzt, aber während du das liest, laufen dort Truppen hoch. Außerdem kaufen sie dir jede Schusseinheit vor der Nase weg und stecken unanständig viel Gold in Verteidigung. Höflich hereinbitten werden sie dich also nicht.
+
+  Deine Armee ist geteilt. Eine große Streitmacht bringst du aus dem letzten Abenteuer mit; der verlassene Bergfried, den du vielleicht gerne hättest, gehört gerade Banditen. Ein Turm lässt sich flicken, eine Baumeistergilde steht noch, und ja, natürlich brennt sie.
+
+  Nebenbei geiert die [**Schlange**](#color:#800080) unten links auf einem Berg und setzt auf Fernkämpfer. **Richard ‘Der Verzweifelte’** unten rechts prügelt sich mit praktisch jedem, der nicht schnell genug wegläuft. Beherrschst du die Kunst des Krieges, oder liest du gleich alle Hinweise?
+
+  [Hinweis 1](#hint:door20_hint1) [Hinweis 2](#hint:door20_hint2) [Hinweis 3](#hint:door20_hint3) [Hinweis 4](#hint:door20_hint4) [Hinweis 5](#hint:door20_hint5) [Hinweis 6](#hint:door20_hint6) [Hinweis 7](#hint:door20_hint7) [Hinweis 8](#hint:door20_hint8) [Hinweis 9](#hint:door20_hint9) [Hinweis 10](#hint:door20_hint10) [Hinweis 11](#hint:door20_hint11) [Hinweis 12](#hint:door20_hint12) [Hinweis 13](#hint:door20_hint13) [Hinweis 14](#hint:door20_hint14) [Hinweis 15](#hint:door20_hint15) [Hinweis 16](#hint:door20_hint16) [Hinweis 17](#hint:door20_hint17)
+
+  von Krarilotus
+door20_hint1: |
+  Kontrollgruppen helfen dir, deine Bodentruppen zu stapeln. Schicke jede Gruppe einzeln auf denselben Punkt, damit Schilde mehr Einheiten gleichzeitig decken.
+door20_hint2: |
+  Hinter deinen Bergfried passen 3 Apfelplantagen. Du kannst sie saisonal wechseln, aber für eine größere Bevölkerung brauchst du vermutlich Brot.
+door20_hint3: |
+  Du kannst Arbeiter außer Holzfällern schon nutzen, bevor der Eingang zum Bergfried frei ist. So löschst du die Baumeistergilde.
+door20_hint4: |
+  Verliere am Anfang nicht zu viele Fernkämpfer, sonst wird die Verteidigung deiner Wirtschaft bis zum Tod von Richard und der Schlange schwer.
+door20_hint5: |
+  Beim Abreißen eines Turms bekommst du immer die Hälfte des Steins zurück. Manchmal ist abreißen und neu bauen billiger als reparieren.
+door20_hint6: |
+  Mit 8 Schilden auf einem großen quadratischen Turm, je zwei pro Seite nahe der Kanten, schützt du Truppen aus allen Richtungen.
+door20_hint7: |
+  Mehr Türme geben dir Platz, um Schilde und Truppen neu zu positionieren.
+door20_hint8: |
+  Wenn du mit der Schlange oder Richard zu lange wartest, blockiert dich das Einheitenlimit. Handle schnell.
+door20_hint9: |
+  Von Richards Seite schießen ein Tribock und eine Katapultlinie. Baue einen neuen Turm, wenn dein vorhandener sie nicht erreicht.
+door20_hint10: |
+  Die Schlange bringt dir nach dem Basisaufbau gut verteidigbare Ressourcen.
+door20_hint11: |
+  Einige überlebende Feuerwerfer aus der Startarmee erledigen die meisten Bodentruppen.
+door20_hint12: |
+  Die Mauer ist der eigentliche Boss. Belagerungstürme auf einer Seite, Schilde und Bodentruppen oben drüber sind eine gute Art, ihr die Meinung zu sagen.
+door20_hint13: |
+  Nutze deine 4 Feuerballisten und berittenen Bogenschützen mit vielen Schilden, um Feuerwerfer auszuschalten, bevor du einmarschierst.
+door20_hint14: |
+  Nutze Schilde für jede Truppe. Mehrere Kontrollgruppen für Schilde helfen dabei.
+door20_hint15: |
+  Setze ihre Burg in Brand, um Verstärkung zu stoppen.
+door20_hint16: |
+  Schalte nur so viele Truppen aus wie nötig, bevor du zum Hauptquartier marschierst. Die Mauer kannst du auch mit Truppen öffnen.
+door20_hint17: |
+  Apotheker können Belagerungsgeräte heilen. Seltsam, aber es funktioniert.

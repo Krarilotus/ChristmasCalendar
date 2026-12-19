@@ -683,3 +683,55 @@ door19_hint15: |
   Bajo un fuego intenso de catapultas, cualquier IA caerá.
 door19_hint16: |
   Mejora tu estrategia en cada intento. No te conformes con lo que funciona: haz que funcione mejor.
+door20_story: |
+  ## Puerta 20
+
+  ![Vista general del mapa de la puerta 20](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door20/Door20_preview.jpg)
+
+  Tienes que hacer palanca para abrir la puerta 20: puede que se haya quedado atascada en el marco. Espero que pases mucho tiempo en este glorioso mapa multinivel. Menuda bestia fue crearlo.
+
+  Continúas la historia de la puerta 13 y debes entrar en la Tierra de la Producción cruzando la gran muralla. La puerta está protegida por [**Federico**](#color:#0000ff) junto a dos cabos del Lobo. Conspiran contra ti desde su cuartel general, representado por las piezas azul claro en una pequeña montaña tras la muralla.
+
+  La muralla es inmensa y está bien guarnecida. No en este mismo segundo, porque acabas de llegar, pero las tropas la están llenando mientras hablamos. Además han firmado un contrato para superarte en puja por cualquier unidad a distancia que quieras, y gastarán lo que haga falta en defensas para mantenerte fuera.
+
+  Tu ejército está dividido en dos. Trajiste una gran fuerza de tu última aventura, mientras que la fortaleza abandonada que quizá quieras reclamar está ocupada por bandidos. Hay una torre que restaurar y un gremio de ingenieros aún intacto, aunque ahora mismo está ardiendo.
+
+  Aparte de eso, la [**Serpiente**](#color:#800080) acecha como un buitre abajo a la izquierda, centrada en unidades a distancia desde su montaña, mientras que **Ricardo «El Desesperado»**, abajo a la derecha, lo pasa mal peleando contra todos los demás. ¿Dominas el arte de la guerra? ¡Diviértete y buena suerte!
+
+  [Pista 1](#hint:door20_hint1) [Pista 2](#hint:door20_hint2) [Pista 3](#hint:door20_hint3) [Pista 4](#hint:door20_hint4) [Pista 5](#hint:door20_hint5) [Pista 6](#hint:door20_hint6) [Pista 7](#hint:door20_hint7) [Pista 8](#hint:door20_hint8) [Pista 9](#hint:door20_hint9) [Pista 10](#hint:door20_hint10) [Pista 11](#hint:door20_hint11) [Pista 12](#hint:door20_hint12) [Pista 13](#hint:door20_hint13) [Pista 14](#hint:door20_hint14) [Pista 15](#hint:door20_hint15) [Pista 16](#hint:door20_hint16) [Pista 17](#hint:door20_hint17)
+
+  por Krarilotus
+door20_hint1: |
+  Los grupos de control te permiten apilar tu ejército terrestre. Envía cada grupo al mismo punto para que los escudos cubran a más tropas a la vez.
+door20_hint2: |
+  Te caben 3 huertos de manzanos en el terreno agrícola detrás de tu fortaleza. Altérnalos por estaciones para conseguir la máxima comida, pero recuerda que quizá necesites pan para una población mayor.
+door20_hint3: |
+  Puedes usar trabajadores aparte de leñadores antes de despejar la entrada a la fortaleza. Eso te permite apagar el incendio del gremio de ingenieros.
+door20_hint4: |
+  No pierdas demasiadas unidades a distancia al principio, o defender tu economía hasta que mueran Ricardo y la Serpiente se volverá difícil.
+door20_hint5: |
+  Demoler una torre siempre devuelve la mitad de su piedra. A veces demoler y reconstruir sale más barato que reparar.
+door20_hint6: |
+  Con 8 escudos en una gran torre cuadrada, colocados de dos en dos cerca de los bordes de cada lado, puedes proteger a tus tropas desde todas las direcciones.
+door20_hint7: |
+  Más torres te dan espacio para recolocar escudos y tropas.
+door20_hint8: |
+  Si esperas demasiado para matar a la Serpiente o a Ricardo, el límite de unidades restringirá tu reclutamiento. Muévete rápido.
+door20_hint9: |
+  Un trabuquete y una línea de catapultas disparan desde el lado de Ricardo. Construye una torre nueva si la que ya tienes no llega hasta ellos.
+door20_hint10: |
+  Eliminar a la Serpiente tras montar tu campamento te proporciona recursos fáciles de defender.
+door20_hint11: |
+  Mantener vivos algunos lanzafuegos iniciales despacha con facilidad a la mayoría de las fuerzas terrestres.
+door20_hint12: |
+  Derribar la muralla es el reto principal. Se recomiendan torres de asedio en un flanco y escudos con tropas terrestres por encima del muro.
+door20_hint13: |
+  Usa tus 4 balistas de fuego y arqueros a caballo con muchos escudos para abatir a los lanzafuegos antes de marchar hacia dentro.
+door20_hint14: |
+  Usa escudos para cada fuerza. Varios grupos de control de escudos ayudan a mantenerlos junto a tus unidades.
+door20_hint15: |
+  Prende fuego a su castillo para cortar los refuerzos.
+door20_hint16: |
+  Elimina solo las tropas necesarias antes de dirigirte al cuartel general. También puedes abrir brecha en la muralla con tropas para que pasen tus unidades a distancia.
+door20_hint17: |
+  Los boticarios pueden curar máquinas de asedio. Raro, pero funciona.

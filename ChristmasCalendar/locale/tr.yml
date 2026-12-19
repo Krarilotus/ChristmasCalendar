@@ -683,3 +683,55 @@ door19_hint15: |
   Yoğun mancınık ateşi altında her yapay zekâ düşer.
 door19_hint16: |
   Her denemede stratejini geliştir. İşe yarayanla yetinme; daha iyi hale getir.
+door20_story: |
+  ## Kapı 20
+
+  ![20. kapının haritasına genel bakış](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door20/Door20_preview.jpg)
+
+  20\. kapıyı kanırtarak açman gerekiyor — çerçeveye sıkışmış olabilir. Umarım bu görkemli çok katmanlı haritada bolca vakit geçirirsin. Yapması tam bir baş belasıydı.
+
+  13\. kapıdaki hikâyeye devam ediyor ve büyük suru aşarak Üretim Diyarı'na girmen gerekiyor. Kapıyı, Kurt'un iki onbaşısının yanında [**Frederick**](#color:#0000ff) koruyor. Surun arkasındaki küçük bir dağda açık mavi taşlarla temsil edilen karargâhlarından sana karşı plan kuruyorlar.
+
+  Sur devasa ve iyi doldurulmuş. Şu saniyede değil, çünkü yeni vardın, ama biz konuşurken birlikler akın akın surlara çıkıyor. Ayrıca isteyebileceğin her menzilli birlik için seni fiyatta alt edecek bir sözleşme imzaladılar ve seni dışarıda tutmak için savunmaya ne gerekiyorsa harcayacaklar.
+
+  Ordun ikiye bölünmüş durumda. Önceki macerandan büyük bir kuvvet getirdin, ele geçirmek isteyebileceğin terk edilmiş iç kale ise haydutların elinde. Onarılacak bir kule ve hâlâ sağlam bir mühendisler loncası var — gerçi şu anda yanıyor.
+
+  Bunların yanında [**Yılan**](#color:#800080) sol altta akbaba gibi bekliyor, dağından menzilli birliklere odaklanıyor; sağ alttaki **"Çaresiz" Richard** ise diğer herkesle savaşmakta zorlanıyor. Savaş sanatında ustalaşabilir misin? İyi eğlenceler ve bol şans!
+
+  [İpucu 1](#hint:door20_hint1) [İpucu 2](#hint:door20_hint2) [İpucu 3](#hint:door20_hint3) [İpucu 4](#hint:door20_hint4) [İpucu 5](#hint:door20_hint5) [İpucu 6](#hint:door20_hint6) [İpucu 7](#hint:door20_hint7) [İpucu 8](#hint:door20_hint8) [İpucu 9](#hint:door20_hint9) [İpucu 10](#hint:door20_hint10) [İpucu 11](#hint:door20_hint11) [İpucu 12](#hint:door20_hint12) [İpucu 13](#hint:door20_hint13) [İpucu 14](#hint:door20_hint14) [İpucu 15](#hint:door20_hint15) [İpucu 16](#hint:door20_hint16) [İpucu 17](#hint:door20_hint17)
+
+  Krarilotus tarafından
+door20_hint1: |
+  Kontrol grupları kara ordunu üst üste yığmanı sağlar. Kalkanların aynı anda daha fazla askeri koruması için her grubu aynı noktaya gönder.
+door20_hint2: |
+  İç kalenin arkasındaki tarım alanına 3 elma bahçesi sığar. Maksimum yiyecek için mevsimlerini dönüşümlü ayarla, ama daha büyük bir nüfus için ekmeğe ihtiyacın olabileceğini unutma.
+door20_hint3: |
+  İç kale girişini temizlemeden önce oduncular dışındaki işçileri kullanabilirsin. Bu sayede mühendisler loncasındaki yangını söndürebilirsin.
+door20_hint4: |
+  Başta çok fazla menzilli birlik kaybetme, yoksa Richard ve Yılan ölene kadar ekonomini savunmak zorlaşır.
+door20_hint5: |
+  Bir kuleyi yıkmak her zaman taşının yarısını geri verir. Bazen yıkıp yeniden yapmak onarmaktan daha ucuzdur.
+door20_hint6: |
+  Büyük bir kare kulede kenarlara yakın her cephede ikişer tane olacak şekilde 8 kalkanla birliklerini her yönden koruyabilirsin.
+door20_hint7: |
+  Daha fazla kule, kalkanları ve birlikleri yeniden konumlandırman için sana alan kazandırır.
+door20_hint8: |
+  Yılan'ı veya Richard'ı öldürmek için fazla beklersen birlik limiti asker toplamanı kısıtlar. Hızlı hareket et.
+door20_hint9: |
+  Richard'ın tarafından bir trebuşe ve bir mancınık hattı ateş ediyor. Mevcut kulen onlara yetişemiyorsa yeni bir kule inşa et.
+door20_hint10: |
+  Kampını kurduktan sonra Yılan'ı aradan çıkarmak sana kolayca savunulabilecek kaynaklar kazandırır.
+door20_hint11: |
+  Başlangıçtaki ateş atıcılardan birkaçını hayatta tutmak çoğu kara kuvvetini kolayca halleder.
+door20_hint12: |
+  Suru aşmak asıl zorluktur. Bir taraftan kuşatma kuleleri, surun üstünden kalkanlar ve kara birlikleri önerilir.
+door20_hint13: |
+  İçeri yürümeden önce ateş atıcıları indirmek için 4 ateş balistanı ve bol kalkanlı atlı okçularını kullan.
+door20_hint14: |
+  Her kuvvet için kalkan kullan. Birden fazla kalkan kontrol grubu onları birliklerinle bir arada tutmaya yardımcı olur.
+door20_hint15: |
+  Takviyeleri durdurmak için kalelerini ateşe ver.
+door20_hint16: |
+  Karargâha yönelmeden önce sadece gerektiği kadar birliği temizle. Menzilli birlikleri içeri sokmak için suru askerlerle de yarabilirsin.
+door20_hint17: |
+  Eczacılar kuşatma araçlarını iyileştirebilir. Tuhaf ama işe yarıyor.

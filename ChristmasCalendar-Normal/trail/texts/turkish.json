@@ -237,6 +237,18 @@
       "text_description_line_08": "ve yanında daha güçlü bir garnizon var.",
       "scenario_briefing": "Maç daha yeni başladı, ama üssünü önceden planladın. En iyi konum senin, ama etrafındaki altı birleşik düşmana dayanabilecek misin? Hiç sanmıyorum! Birinden çabucak kurtul, yoksa ezilirsin! Ama akıllıca savaş, kaynakların sınırlı! Bu kez daha çok altının, yeni demir madenlerin ve çiftliklerin, ayrıca yanında daha güçlü bir garnizonun var."
     },
+    "door20": {
+      "mission_name": "Kapı 20",
+      "text_description_line_01": "Selahaddin'in oğulları Vezirlere ölesiye işkence",
+      "text_description_line_02": "ettin, ama tek öğrendiğin kasanın boş olduğu.",
+      "text_description_line_03": "Üretim Diyarı'na yürümeli, Büyük Sur'u geçmelisin.",
+      "text_description_line_04": "Kurt, onbaşıları Lenny ve Reus'u kapı bekçisi",
+      "text_description_line_05": "Fred'e yardıma yolladı.",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "Daha çok asker, altın, tüm kuşatma aletleri, yay.",
+      "scenario_briefing": "Selahaddin'in oğulları Vezirlere ölesiye işkence ettin, ama tek öğrendiğin kasanın boş olduğu. Oğullar sana güldü. Ölürken \"Korkunç\" şöyle dedi: \"Vakti gelince açılacak...\" Neyin vakti?! Büyü hâlâ seni yönetiyor. Seçenek yok: Üretim Diyarı'na yürüyorsun. Bunun için Büyük Sur'u geçmek gerek. Kurt, iki onbaşısı Lenny ve Reus'u kapı bekçisi Fred'e yardıma yolladı. Karargâhlarında sana karşı büyük bir kuşatma planlıyorlar. Kurt yoluna çıkmak için bu kadar uğraşıyor: büyü hakkında daha fazlasını mı biliyor? İçeri girmek isteyen ve seninle dışarıda kalan iki kayıp ruh daha var: Akbaba ve Richard. Ne yazık ki işbirliği yapmayacaklar. Waheeb'in birlikleri kalenin yakınında oyalanıyor. Hepsini ezelim! Bu kez: daha çok asker, altın ve odun, tüm kuşatma aletleri, pazarda yay."
+    },
     "door05bonus": {
       "mission_name": "Bonus Kapı 5",
       "text_description_line_01": "Fareler tavuk kümesini bastı!",

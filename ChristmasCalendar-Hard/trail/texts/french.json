@@ -237,6 +237,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "La partie vient de commencer, mais vous avez préparé votre base. Vous tenez la meilleure position, mais tiendrez-vous face à ces six ennemis unis autour de vous ? J'en doute ! Débarrassez-vous vite de l'un d'eux, ou vous serez écrasé ! Mais combattez avec sagesse, vos ressources sont limitées !"
     },
+    "door20": {
+      "mission_name": "Porte 20",
+      "text_description_line_01": "Vous avez torturé à mort les fils de Saladin, les",
+      "text_description_line_02": "Vizirs, pour apprendre seulement que le coffre ne",
+      "text_description_line_03": "contient rien. Il faut marcher vers les terres de",
+      "text_description_line_04": "la production et franchir la grande muraille. Le",
+      "text_description_line_05": "Loup a envoyé ses caporaux Lenny et Reus aider",
+      "text_description_line_06": "Fred, le gardien de la porte.",
+      "text_description_line_07": "",
+      "text_description_line_08": "Troupes de Waheeb près du donjon. Bonne chance !",
+      "scenario_briefing": "Vous avez torturé à mort les fils de Saladin, les Vizirs, pour apprendre seulement que le coffre ne contient rien. Les fils se sont moqués de vous. En mourant, « Le Terrible » a lâché : « Il s'ouvrira quand l'heure viendra... » L'heure de quoi ?! Le sort vous tient toujours. Pas le choix : en route vers les terres de la production. Pour cela, il faut franchir la grande muraille. Le Loup a envoyé ses deux caporaux Lenny et Reus aider Fred, le gardien de la porte. Dans leur quartier général, ils préparent un grand siège contre vous. Le Loup se donne bien du mal : en sait-il plus sur le sort ? Deux âmes perdues veulent aussi entrer et sont bloquées avec vous : le Vautour et Richard. Hélas, ils ne coopéreront pas. Les troupes de Waheeb rôdent près de votre donjon. Écrasons-les tous ! Seuls les béliers, tours de siège, balistes et mantelets peuvent être construits ici."
+    },
     "door05bonus": {
       "mission_name": "Porte bonus 5",
       "text_description_line_01": "Les rats ont envahi le poulailler !",

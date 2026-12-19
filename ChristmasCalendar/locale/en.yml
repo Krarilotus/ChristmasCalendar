@@ -683,3 +683,55 @@ door19_hint15: |
   Under heavy catapult fire, any AI will fall.
 door19_hint16: |
   Improve your strategy every try. Do not stop at what works; make it work better.
+door20_story: |
+  ## Door 20
+
+  ![Overview of the map of door 20](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door20/Door20_preview.jpg)
+
+  You have to pry open door 20. It might have been stuck in the frame. I hope you spend a lot of time on this glorious multilayered map. Such a bastard to create.
+
+  You continue the story from door 13 and must enter the Land of Production by passing the great wall. The gate is protected by [**Frederick**](#color:#0000ff) beside two corporals of the Wolf. They plot against you from their headquarters, represented by the light blue pieces on a small mountain behind the wall.
+
+  The wall is large and well manned. Not right now, because you just arrived, but troops are flooding it as we speak. They have also signed a contract to outpay you for any shooting unit you might want, and they will spend anything on defenses to keep you out.
+
+  Your army is split in half. You brought a large force from your last adventure, while the abandoned keep you may want to claim is occupied by bandits. There is a tower to refurbish and an engineer’s guild still intact, though it is currently burning.
+
+  Aside from that, the [**Snake**](#color:#800080) lurks like a vulture in the bottom left, focusing on ranged units from his mountain, while **Richard ‘The Desperate’** in the bottom right is having a hard time fighting everyone else. Can you master the art of war? Have fun and good luck!
+
+  [Hint 1](#hint:door20_hint1) [Hint 2](#hint:door20_hint2) [Hint 3](#hint:door20_hint3) [Hint 4](#hint:door20_hint4) [Hint 5](#hint:door20_hint5) [Hint 6](#hint:door20_hint6) [Hint 7](#hint:door20_hint7) [Hint 8](#hint:door20_hint8) [Hint 9](#hint:door20_hint9) [Hint 10](#hint:door20_hint10) [Hint 11](#hint:door20_hint11) [Hint 12](#hint:door20_hint12) [Hint 13](#hint:door20_hint13) [Hint 14](#hint:door20_hint14) [Hint 15](#hint:door20_hint15) [Hint 16](#hint:door20_hint16) [Hint 17](#hint:door20_hint17)
+
+  by Krarilotus
+door20_hint1: |
+  Control groups let you stack your ground army. Send each group to the same spot so shields cover more troops at once.
+door20_hint2: |
+  You fit 3 apple orchards on the farm spot behind your keep. Alternate them in seasons for maximum food, but remember you may need bread for a bigger population.
+door20_hint3: |
+  You can use workers besides woodcutters before clearing the keep entrance. That lets you put out the engineer guild fire.
+door20_hint4: |
+  Do not lose too many ranged units at the start, or defending your economy until Richard and the Snake die becomes hard.
+door20_hint5: |
+  Salvaging a tower always returns half its stone. Sometimes salvaging and rebuilding is cheaper than repairing.
+door20_hint6: |
+  With 8 shields on a big square tower, placed two per side near the edges, you can protect troops from all directions.
+door20_hint7: |
+  More towers give you room to reposition shields and troops.
+door20_hint8: |
+  If you wait too long to kill the Snake or Richard, the unit limit will constrain recruitment. Move fast.
+door20_hint9: |
+  A trebuchet and catapult line shoot from Richard’s side. Build a new tower if your existing one cannot reach them.
+door20_hint10: |
+  Taking out the Snake after setting up camp gives you easily defendable resources.
+door20_hint11: |
+  Keeping some starting fire throwers alive deals with most ground forces easily.
+door20_hint12: |
+  Bringing down the wall is the main challenge. Siege towers on one side, shields and ground troops over the wall are recommended.
+door20_hint13: |
+  Use your 4 fire ballistae and horse archers with many shields to shoot down fire throwers before marching in.
+door20_hint14: |
+  Use shields for every force. Multiple shield control groups help keep them with your units.
+door20_hint15: |
+  Set their castle on fire to stop reinforcements.
+door20_hint16: |
+  Take out only as many troops as needed before heading to the headquarters. You can also break the wall with troops to let ranged units through.
+door20_hint17: |
+  Apothecaries can heal siege equipment. Odd, but it works.

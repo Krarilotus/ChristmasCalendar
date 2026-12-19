@@ -237,6 +237,18 @@
       "text_description_line_08": "és erősebb helyőrséggel az oldaladon.",
       "scenario_briefing": "A meccs épp most kezdődött, de előre megtervezted a bázisodat. Tiéd a legjobb pozíció, de bírod-e a hat egyesült ellenséggel körülötted? Kétlem! Gyorsan szabadulj meg az egyiktől, különben eltaposnak! De harcolj okosan, kevés a nyersanyag! Ezúttal több aranyad, új vasbányáid és farmjaid vannak, és erősebb helyőrség áll az oldaladon."
     },
+    "door20": {
+      "mission_name": "20. ajtó",
+      "text_description_line_01": "Halálra kínoztad Szaladin fiait, a Vezíreket, de",
+      "text_description_line_02": "csak annyit tudtál meg, hogy a széf üres. A",
+      "text_description_line_03": "Termelés Földjére kell vonulnod, át a Nagy Falon.",
+      "text_description_line_04": "A Farkas elküldte Lenny és Reus tizedest, hogy",
+      "text_description_line_05": "segítsenek Frednek, a kapuőrnek.",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "Több katona, arany, minden ostromgép, íj a piacon.",
+      "scenario_briefing": "Halálra kínoztad Szaladin fiait, a Vezíreket, de csak annyit tudtál meg, hogy a széf üres. A fiúk kinevettek. Haldokolva „A Rettenetes” azt mondta: „Kinyílik, ha eljön az ideje...” Minek az ideje?! A varázslat még mindig irányít. Nincs választás: irány a Termelés Földje. Ehhez át kell jutni a Nagy Falon. A Farkas elküldte két tizedesét, Lennyt és Reust, hogy segítsenek Frednek, a kapuőrnek. A főhadiszállásukon nagy ostromot terveznek ellened. A Farkas ennyire igyekszik: talán többet tud a varázslatról? Két elveszett lélek is be akar jutni, és veled együtt rekedt kint: a Keselyű és Richárd. Sajnos nem fognak együttműködni. Waheeb csapatai a várad közelében ólálkodnak. Zúzzuk szét mindet! Ezúttal: több katona, arany és fa, minden ostromgép, íjak a piacon."
+    },
     "door05bonus": {
       "mission_name": "Bónusz 5. ajtó",
       "text_description_line_01": "Patkányok lepték el a tyúkólat!",

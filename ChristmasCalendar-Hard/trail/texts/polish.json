@@ -237,6 +237,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Mecz dopiero się zaczął, ale zaplanowałeś bazę zawczasu. Masz najlepszą pozycję, ale czy wytrzymasz przeciw sześciu zjednoczonym wrogom dookoła? Wątpię! Szybko pozbądź się jednego, bo cię zmiażdżą! Walcz jednak mądrze, surowce są ograniczone!"
     },
+    "door20": {
+      "mission_name": "Drzwi 20",
+      "text_description_line_01": "Zamęczyłeś na śmierć synów Saladyna, Wezyrów, a",
+      "text_description_line_02": "dowiedziałeś się tylko, że sejf jest pusty. Trzeba",
+      "text_description_line_03": "ruszyć do Krainy Wytwórczości i przejść przez",
+      "text_description_line_04": "Wielki Mur. Wilk wysłał kaprali Lenny'ego i Reusa",
+      "text_description_line_05": "na pomoc Fredowi, strażnikowi bramy.",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "Oddziały Waheeba przy twojej warowni. Powodzenia!",
+      "scenario_briefing": "Zamęczyłeś na śmierć synów Saladyna, Wezyrów, a dowiedziałeś się tylko, że sejf jest pusty. Synowie śmiali się z ciebie. Umierając, „Straszliwy” rzekł: „Otworzy się, gdy nadejdzie czas...” Czas na co?! Zaklęcie wciąż tobą kieruje. Nie ma wyboru: ruszasz do Krainy Wytwórczości. Najpierw trzeba przejść przez Wielki Mur. Wilk wysłał dwóch kaprali, Lenny'ego i Reusa, na pomoc Fredowi, strażnikowi bramy. W kwaterze głównej szykują wielkie oblężenie przeciw tobie. Wilk tak się stara... może wie coś o zaklęciu? Dwie zbłąkane dusze też chcą wejść i utknęły z tobą przed murem: Sęp i Ryszard. Niestety nie będą współpracować. Oddziały Waheeba kręcą się przy twojej warowni. Zmiażdżmy ich wszystkich! Można tu budować tylko tarany, wieże oblężnicze, balisty i przenośne tarcze."
+    },
     "door05bonus": {
       "mission_name": "Bonusowe Drzwi 5",
       "text_description_line_01": "Szczury opanowały kurnik!",

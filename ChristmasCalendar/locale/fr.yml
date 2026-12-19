@@ -683,3 +683,55 @@ door19_hint15: |
   Sous un tir nourri de catapultes, n'importe quelle IA finit par tomber.
 door19_hint16: |
   Améliore ta stratégie à chaque essai. Ne te contente pas de ce qui marche : fais-le encore mieux.
+door20_story: |
+  ## Porte 20
+
+  ![Vue d'ensemble de la carte de la porte 20](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door20/Door20_preview.jpg)
+
+  Il faut forcer la porte 20 au pied-de-biche : elle était peut-être coincée dans son cadre. J'espère que tu passeras beaucoup de temps sur cette glorieuse carte à plusieurs niveaux. Une vraie plaie à créer !
+
+  Tu poursuis l'histoire de la porte 13 et dois pénétrer dans la Terre de Production en franchissant la grande muraille. La porte est défendue par [**Frédéric**](#color:#0000ff) aux côtés de deux caporaux du Loup. Ils complotent contre toi depuis leur quartier général, représenté par les pièces bleu clair sur une petite montagne derrière la muraille.
+
+  La muraille est vaste et solidement garnie. Pas à la seconde même, puisque tu viens tout juste d'arriver, mais les troupes y affluent pendant qu'on parle. Ils ont aussi signé un contrat pour surenchérir sur toi pour chaque unité de tir que tu pourrais vouloir, et ils dépenseront sans compter en défenses pour te garder dehors.
+
+  Ton armée est scindée en deux. Tu as ramené une grosse force de ta dernière aventure, tandis que le donjon abandonné que tu convoites peut-être est occupé par des bandits. Il y a une tour à remettre en état et une guilde des ingénieurs encore debout, même si elle est actuellement en feu.
+
+  En dehors de ça, le [**Serpent**](#color:#800080) rôde tel un vautour en bas à gauche, misant sur les unités à distance depuis sa montagne, tandis que **Richard « Le Désespéré »**, en bas à droite, peine à affronter tout le monde à la fois. Maîtrises-tu l'art de la guerre ? Amuse-toi bien et bonne chance !
+
+  [Indice 1](#hint:door20_hint1) [Indice 2](#hint:door20_hint2) [Indice 3](#hint:door20_hint3) [Indice 4](#hint:door20_hint4) [Indice 5](#hint:door20_hint5) [Indice 6](#hint:door20_hint6) [Indice 7](#hint:door20_hint7) [Indice 8](#hint:door20_hint8) [Indice 9](#hint:door20_hint9) [Indice 10](#hint:door20_hint10) [Indice 11](#hint:door20_hint11) [Indice 12](#hint:door20_hint12) [Indice 13](#hint:door20_hint13) [Indice 14](#hint:door20_hint14) [Indice 15](#hint:door20_hint15) [Indice 16](#hint:door20_hint16) [Indice 17](#hint:door20_hint17)
+
+  par Krarilotus
+door20_hint1: |
+  Les groupes de contrôle te permettent d'empiler ton armée au sol. Envoie chaque groupe au même point pour que les boucliers couvrent davantage de troupes à la fois.
+door20_hint2: |
+  Tu peux placer 3 vergers de pommiers sur la parcelle agricole derrière ton donjon. Alterne leurs saisons pour maximiser la nourriture, mais n'oublie pas qu'il te faudra peut-être du pain pour une population plus importante.
+door20_hint3: |
+  Tu peux utiliser d'autres ouvriers que les bûcherons avant d'avoir dégagé l'entrée du donjon. Cela te permet d'éteindre l'incendie de la guilde des ingénieurs.
+door20_hint4: |
+  Ne perds pas trop d'unités à distance au début, sinon défendre ton économie jusqu'à la mort de Richard et du Serpent deviendra très difficile.
+door20_hint5: |
+  Démolir une tour te rend toujours la moitié de sa pierre. Parfois, démolir et reconstruire coûte moins cher que réparer.
+door20_hint6: |
+  Avec 8 boucliers sur une grande tour carrée, placés deux par côté près des bords, tu peux protéger tes troupes de toutes les directions.
+door20_hint7: |
+  Avoir plus de tours te laisse de la marge pour repositionner tes boucliers et tes troupes.
+door20_hint8: |
+  Si tu tardes trop à tuer le Serpent ou Richard, la limite d'unités bloquera ton recrutement. Agis vite.
+door20_hint9: |
+  Un trébuchet et une ligne de catapultes tirent depuis le côté de Richard. Construis une nouvelle tour si la tienne n'arrive pas à les atteindre.
+door20_hint10: |
+  Éliminer le Serpent après avoir établi ton camp t'offre des ressources faciles à défendre.
+door20_hint11: |
+  Garder en vie quelques lanceurs de feu de départ permet de régler facilement le compte de la plupart des forces terrestres.
+door20_hint12: |
+  Faire tomber la muraille est le défi principal. Des tours de siège d'un côté, puis des boucliers et des troupes au sol par-dessus le rempart : voilà la méthode recommandée.
+door20_hint13: |
+  Utilise tes 4 balistes incendiaires et tes archers montés accompagnés de nombreux boucliers pour abattre les lanceurs de feu avant de lancer l'assaut.
+door20_hint14: |
+  Utilise des boucliers pour chaque groupe d'attaque. Plusieurs groupes de contrôle dédiés aux boucliers aident à les garder collés à tes unités.
+door20_hint15: |
+  Mets le feu à leur château pour couper l'arrivée des renforts.
+door20_hint16: |
+  N'élimine que les troupes strictement nécessaires avant de foncer sur le quartier général. Tu peux aussi percer la muraille avec tes troupes pour laisser passer tes unités à distance.
+door20_hint17: |
+  Les apothicaires peuvent soigner les engins de siège. Étrange, mais ça marche.

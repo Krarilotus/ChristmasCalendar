@@ -237,6 +237,18 @@
       "text_description_line_08": "y una guarnición más fuerte a tu lado.",
       "scenario_briefing": "La partida acaba de empezar, pero ya planeaste tu base. Tienes la mejor posición, pero ¿aguantarás contra los seis enemigos unidos que te rodean? ¡Lo dudo! ¡Quítate a uno de encima rápido o te aplastarán! Pero lucha con cabeza, ¡tus recursos son limitados! Esta vez tienes más oro, nuevas minas de hierro y granjas, y una guarnición más fuerte a tu lado."
     },
+    "door20": {
+      "mission_name": "Puerta 20",
+      "text_description_line_01": "Torturaste a muerte a los hijos de Saladino, los",
+      "text_description_line_02": "Visires, y solo has sacado que el cofre no",
+      "text_description_line_03": "contiene nada. Toca marchar a las tierras de la",
+      "text_description_line_04": "producción y cruzar la gran muralla. El Lobo ha",
+      "text_description_line_05": "enviado a sus cabos Lenny y Reus a ayudar a Fred,",
+      "text_description_line_06": "el guardián de la puerta.",
+      "text_description_line_07": "",
+      "text_description_line_08": "Más tropas, oro, toda máquina de asedio y arcos.",
+      "scenario_briefing": "Torturaste a muerte a los hijos de Saladino, los Visires, y solo has sacado que el cofre no contiene nada. Los hijos se rieron de ti. Al morir, «El Terrible» dijo: «Se abrirá cuando llegue la hora...» ¡¿La hora de qué?! El hechizo aún te controla. No hay elección: rumbo a las tierras de la producción. Para ello hay que cruzar la gran muralla. El Lobo ha enviado a sus dos cabos Lenny y Reus a ayudar a Fred, el guardián de la puerta. En su cuartel general planean un gran asedio contra ti. El Lobo se esfuerza mucho: ¿sabrá algo del hechizo? Hay dos almas perdidas que también quieren entrar y se han quedado fuera contigo: el Buitre y Ricardo. Por desgracia, no cooperarán. Las tropas de Waheeb merodean cerca de tu torreón. ¡Aplastémoslos a todos! Esta vez: más tropas, oro y madera, todas las máquinas de asedio, arcos en el mercado."
+    },
     "door05bonus": {
       "mission_name": "Puerta bonus 5",
       "text_description_line_01": "¡Las ratas han plagado el gallinero!",

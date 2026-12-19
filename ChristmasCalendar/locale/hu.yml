@@ -683,3 +683,55 @@ door19_hint15: |
   Sűrű katapulttűz alatt bármelyik MI elbukik.
 door19_hint16: |
   Minden próbálkozással csiszold a stratégiádat. Ne állj meg annál, ami működik — tedd még jobbá.
+door20_story: |
+  ## 20. ajtó
+
+  ![A(z) 20. ajtó térképének áttekintése](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door20/Door20_preview.jpg)
+
+  A 20. ajtót feszítővassal kell kinyitni — lehet, hogy beszorult a keretbe. Remélem, sok időt töltesz ezen a dicsőséges, többszintű pályán. Igazi szörnyeteg volt megalkotni.
+
+  Folytatod a 13. ajtó történetét, és át kell jutnod a nagy falon a Termelés Földjére. A kaput [**Frigyes**](#color:#0000ff) őrzi a Farkas két tizedesével együtt. A fal mögötti kis hegyről, világoskék bábukkal jelölt főhadiszállásukról szőnek terveket ellened.
+
+  A fal hatalmas és jól őrzött. Nem épp ebben a másodpercben, mert csak most érkeztél, de miközben beszélünk, máris özönlenek rá a csapatok. Ráadásul szerződést kötöttek, hogy minden lövészegységre túllicitálnak téged, és bármennyit költenek a védelemre, hogy kint tartsanak.
+
+  A sereged ketté van szakítva. Hatalmas erőt hoztál magaddal az előző kalandból, miközben az elhagyatott vártornyot, amelyet esetleg elfoglalnál, banditák szállták meg. Van egy felújítandó torony és egy még ép mérnökök céhe — bár éppen lángokban áll.
+
+  Mindezek mellett a [**Kígyó**](#color:#800080) keselyűként leselkedik a bal alsó sarokban, hegyéről távolsági egységekre építve, míg **„A Kétségbeesett” Richárd** a jobb alsó sarokban alaposan megszenved, hogy mindenki mással megküzdjön. Mesterszinten űzöd a hadviselés művészetét? Jó szórakozást és sok szerencsét!
+
+  [Tipp 1](#hint:door20_hint1) [Tipp 2](#hint:door20_hint2) [Tipp 3](#hint:door20_hint3) [Tipp 4](#hint:door20_hint4) [Tipp 5](#hint:door20_hint5) [Tipp 6](#hint:door20_hint6) [Tipp 7](#hint:door20_hint7) [Tipp 8](#hint:door20_hint8) [Tipp 9](#hint:door20_hint9) [Tipp 10](#hint:door20_hint10) [Tipp 11](#hint:door20_hint11) [Tipp 12](#hint:door20_hint12) [Tipp 13](#hint:door20_hint13) [Tipp 14](#hint:door20_hint14) [Tipp 15](#hint:door20_hint15) [Tipp 16](#hint:door20_hint16) [Tipp 17](#hint:door20_hint17)
+
+  készítette: Krarilotus
+door20_hint1: |
+  A vezérlőcsoportokkal egymásra halmozhatod a földi seregedet. Küldd mindegyik csoportot ugyanarra a pontra, hogy a pajzsok egyszerre több katonát fedezzenek.
+door20_hint2: |
+  A vártornyod mögötti termőhelyre 3 almaültetvény fér el. Váltogasd őket évszakonként a maximális élelemért, de ne feledd, nagyobb népességhez kenyérre is szükséged lehet.
+door20_hint3: |
+  A favágókon kívül más munkásokat már a vártorony bejáratának megtisztítása előtt is használhatsz. Így el tudod oltani a tüzet a mérnökök céhén.
+door20_hint4: |
+  Ne veszíts túl sok távolsági egységet az elején, különben nehéz lesz megvédeni a gazdaságodat Richárd és a Kígyó haláláig.
+door20_hint5: |
+  Egy torony lebontása mindig visszaadja a kőköltség felét. Néha olcsóbb lebontani és újraépíteni, mint javítani.
+door20_hint6: |
+  Egy nagy szögletes tornyon 8 pajzzsal — oldalanként kettővel, a szélek közelében — minden irányból megvédheted a csapataidat.
+door20_hint7: |
+  Több torony nagyobb mozgásteret ad a pajzsok és csapatok átrendezéséhez.
+door20_hint8: |
+  Ha túl sokáig vársz a Kígyó vagy Richárd legyőzésével, az egységlimit korlátozni fogja a toborzásodat. Lépj gyorsan.
+door20_hint9: |
+  Richárd oldaláról egy hajítógép és egy katapultsor lő rád. Építs új tornyot, ha a meglévő nem éri el őket.
+door20_hint10: |
+  Ha a tábor felállítása után kiiktatod a Kígyót, könnyen védhető nyersanyagokhoz jutsz.
+door20_hint11: |
+  Néhány kezdő tűzhajító életben tartásával könnyedén elintézheted a legtöbb földi erőt.
+door20_hint12: |
+  A fal bevétele a fő kihívás. Ostromtornyok az egyik oldalon, pajzsok és gyalogság a falon át — ez az ajánlott módszer.
+door20_hint13: |
+  Használd a 4 tűzballisztádat és sok pajzzsal fedezett lovasíjászaidat, hogy kilődd a tűzhajítókat, mielőtt benyomulsz.
+door20_hint14: |
+  Minden támadóerőhöz használj pajzsokat. Több pajzs-vezérlőcsoport segít az egységeid mellett tartani őket.
+door20_hint15: |
+  Gyújtsd fel a várukat, hogy megállítsd az erősítést.
+door20_hint16: |
+  Csak annyi ellenséges egységet iktass ki, amennyit muszáj, mielőtt a főhadiszállás felé indulsz. A falat csapatokkal is áttörheted, hogy beengedd a távolsági egységeket.
+door20_hint17: |
+  A patikusok képesek gyógyítani az ostromgépeket. Furcsa, de működik.
