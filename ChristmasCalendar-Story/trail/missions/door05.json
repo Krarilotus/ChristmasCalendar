@@ -1,0 +1,36 @@
+{
+  "$schema": "https://github.com/gynt/ucp-extension-custom-skirmish-trails/resources/mission.schema.json",
+  "format": 1,
+  "map_name": "Door05",
+  "mission_name": "Door 5",
+  "mission_type": "skirmish_scenario",
+  "difficulty_scaling": "none",
+  "scenario_player_name": "profile",
+  "text_description": [
+    "You find yourself in a volatile situation.",
+    "Frederick wrecked your recruitment facilities and",
+    "most folk now hide under their beds - only a few",
+    "brave souls still sign a contract with you. Manage",
+    "those pigs to defend, raid and attack for you.",
+    "",
+    "",
+    ""
+  ],
+  "scenario_briefing": "You find yourself in a volatile situation. Frederick wrecked your recruitment facilities and most folk now hide under their beds - only a few brave souls still sign a contract with you. With just a small army of your own, you need to manage those pigs to defend, raid and attack for you, while supporting them with the necessary supplies to do so. Care for your troops and play wisely!",
+  "unit_limit": {
+    "formula": {
+      "base": 9900,
+      "offset": 40
+    }
+  },
+  "players": [
+    {}
+  ],
+  "icon": {
+    "available": 17,
+    "won": 18
+  },
+  "buildable": {
+    "hunters_post": 1
+  }
+}

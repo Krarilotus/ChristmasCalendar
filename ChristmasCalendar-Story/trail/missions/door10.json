@@ -1,0 +1,37 @@
+{
+  "$schema": "https://github.com/gynt/ucp-extension-custom-skirmish-trails/resources/mission.schema.json",
+  "format": 2,
+  "map_name": "Door10",
+  "mission_name": "Door 10",
+  "mission_type": "skirmish_scenario",
+  "difficulty_scaling": "none",
+  "scenario_player_name": "profile",
+  "text_description": [
+    "We are in great danger my Lord! The sons of pigs",
+    "have you surrounded and there are no faster men",
+    "than yours to protect you. Try everything to claim",
+    "the land back from these suckers!",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "map_events": true,
+  "scenario_briefing": "We are in great danger my Lord! The sons of pigs have you surrounded and there are no faster men than yours to protect you. Try everything to claim the land back from these suckers! Do you like fire? I have set up some pitch gathering rigs for you.",
+  "unit_limit": {
+    "formula": {
+      "base": 9900,
+      "offset": 40
+    }
+  },
+  "players": [
+    {}
+  ],
+  "icon": {
+    "available": 37,
+    "won": 38
+  },
+  "buildable": {
+    "hunters_post": 1
+  }
+}

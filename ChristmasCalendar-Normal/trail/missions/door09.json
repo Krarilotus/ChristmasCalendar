@@ -1,0 +1,81 @@
+{
+  "$schema": "https://github.com/gynt/ucp-extension-custom-skirmish-trails/resources/mission.schema.json",
+  "format": 2,
+  "map_name": "Door09",
+  "mission_name": "Door 9",
+  "mission_type": "skirmish_scenario",
+  "difficulty_scaling": "none",
+  "scenario_player_name": "profile",
+  "text_description": [
+    "Today you will be facing Richard together with",
+    "your ally - the Rat. We share the same",
+    "technologies, which means you must somehow win",
+    "this battle with only spearmen and archers.",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "map_events": true,
+  "scenario_briefing": "The villagers whisper of what is to come. The travelling fair seeks a town whose armoury holds three dozen bows. The orchards will sicken every year and a half, whatever we do, but a keep safe behind its walls puts the people in the mood for a wedding. A jester will come to laugh at us once the town grows, and fire finds a crowded one. Thieves eye a granary heavy with apples, the woods rot when the woodpile grows large, and a field thick with the dead breeds plague. Today you will be facing Richard together with your ally - the Rat. Not so fast young one, we are bound and held back by our technological pact with the Rat. We share the same technologies, which means you must somehow win this battle with only spearmen and archers. Let the Rat be the one to wither Richard away, and you shall be rewarded.",
+  "remember": {
+    "rat_killed_richard": {
+      "lord_killed_by": {
+        "player": "yellow",
+        "killer": "orange"
+      }
+    }
+  },
+  "events": [
+    {
+      "id": "fair-paid-in-bows",
+      "when": {
+        "all": [
+          {
+            "fair_arrives": {
+              "player": "you"
+            }
+          },
+          {
+            "goods_in_stock": {
+              "player": "you",
+              "good": "bow",
+              "at_least": 48
+            }
+          }
+        ]
+      },
+      "do": [
+        {
+          "take": {
+            "goods": {
+              "bow": 12
+            }
+          }
+        },
+        {
+          "say": {
+            "text": "The travelling fair has come to cheer our people, at a cost of twelve bows from our armoury."
+          }
+        }
+      ],
+      "every": 1
+    }
+  ],
+  "unit_limit": {
+    "formula": {
+      "base": 2500,
+      "offset": 40
+    }
+  },
+  "players": [
+    {}
+  ],
+  "icon": {
+    "available": 33,
+    "won": 34
+  },
+  "buildable": {
+    "hunters_post": 1
+  }
+}

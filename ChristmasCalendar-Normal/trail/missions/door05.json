@@ -1,0 +1,36 @@
+{
+  "$schema": "https://github.com/gynt/ucp-extension-custom-skirmish-trails/resources/mission.schema.json",
+  "format": 1,
+  "map_name": "Door05",
+  "mission_name": "Door 5",
+  "mission_type": "skirmish_scenario",
+  "difficulty_scaling": "none",
+  "scenario_player_name": "profile",
+  "text_description": [
+    "You find yourself in a volatile situation.",
+    "Frederick destroyed your recruitment facilities",
+    "and now nobody wants to sign a contract with you",
+    "- well, only bandits quick with a spear or a bow!",
+    "You need to manage those pigs to defend, raid and",
+    "attack for you.",
+    "",
+    ""
+  ],
+  "scenario_briefing": "You find yourself in a volatile situation. Frederick destroyed your recruitment facilities and now nobody wants to sign a contract with you - well, nobody but a few bandits quick with a spear or a bow! As you can hardly recruit an army yourself, you need to manage those pigs to defend, raid and attack for you, while supporting them with the necessary supplies to do so. Care for your last standing troops and play wisely as this may be no easy task!",
+  "unit_limit": {
+    "formula": {
+      "base": 2500,
+      "offset": 40
+    }
+  },
+  "players": [
+    {}
+  ],
+  "icon": {
+    "available": 17,
+    "won": 18
+  },
+  "buildable": {
+    "hunters_post": 1
+  }
+}
