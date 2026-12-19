@@ -225,6 +225,18 @@
       "text_description_line_08": "zbudujemy odkrywki, kopalnie, sady, farmy mleczne.",
       "scenario_briefing": "Niestety, sytuacja jest kiepska. Utknęliśmy przy drewnie. Trochę produkcji już działa, ale na razie to wszystko, czym dysponujemy. Musimy bronić tego, co mamy, i wycisnąć podatki do granic. Miej oczy szeroko otwarte, wrogowie zechcą wykorzystać naszą utraconą wiedzę. Mam nadzieję, że wrócisz na właściwe tory. Dobra wiadomość, panie: skarbiec jest pełny, spichlerz zaopatrzony, nowe kamieniołomy, kopalnie żelaza i odkrywki smoły stoją gotowe nad rzeką, a my znów możemy budować odkrywki smoły, kopalnie żelaza, sady jabłoni i farmy mleczne."
     },
+    "door19": {
+      "mission_name": "Drzwi 19",
+      "text_description_line_01": "Mecz dopiero się zaczął, ale zaplanowałeś bazę",
+      "text_description_line_02": "zawczasu. Masz najlepszą pozycję, ale czy",
+      "text_description_line_03": "wytrzymasz przeciw sześciu zjednoczonym wrogom",
+      "text_description_line_04": "dookoła? Szybko pozbądź się jednego, bo cię",
+      "text_description_line_05": "zmiażdżą! Walcz jednak mądrze, surowce są",
+      "text_description_line_06": "ograniczone!",
+      "text_description_line_07": "Masz mnóstwo złota, kopalnie, farmy, silny",
+      "text_description_line_08": "garnizon; możesz też budować trebusze i tarcze.",
+      "scenario_briefing": "Mecz dopiero się zaczął, ale zaplanowałeś bazę zawczasu. Masz najlepszą pozycję, ale czy wytrzymasz przeciw sześciu zjednoczonym wrogom dookoła? Wątpię! Szybko pozbądź się jednego, bo cię zmiażdżą! Walcz jednak mądrze, surowce są ograniczone! Tym razem masz mnóstwo złota, nowe kopalnie, kamieniołom i farmy, silny garnizon i zaopatrzoną zbrojownię, a ponadto możesz budować trebusze i przenośne tarcze."
+    },
     "door05bonus": {
       "mission_name": "Bonusowe Drzwi 5",
       "text_description_line_01": "Szczury opanowały kurnik!",

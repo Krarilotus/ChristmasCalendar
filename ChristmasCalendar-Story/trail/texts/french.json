@@ -225,6 +225,18 @@
       "text_description_line_08": "bâtir fosses, mines, pommeraies et laiteries.",
       "scenario_briefing": "La situation n'est pas brillante. Nous n'avons que du bois. Un peu de production tourne déjà, mais c'est tout ce dont nous disposons pour l'instant. Défendons notre économie et poussons les impôts au maximum. Restez vigilant : vos ennemis voudront profiter de notre savoir perdu. J'espère que vous remettrez les choses d'aplomb. Bonne nouvelle, Sire : le trésor est plein, le grenier est garni, de nouvelles carrières, mines de fer et exploitations de brai sont prêtes au bord de la rivière, et nous pouvons à nouveau bâtir des exploitations de brai, mines de fer, pommeraies et laiteries."
     },
+    "door19": {
+      "mission_name": "Porte 19",
+      "text_description_line_01": "La partie vient de commencer, mais vous avez",
+      "text_description_line_02": "préparé votre base. Vous tenez la meilleure",
+      "text_description_line_03": "position, mais tiendrez-vous face à ces six",
+      "text_description_line_04": "ennemis unis autour de vous ? Débarrassez-vous",
+      "text_description_line_05": "vite de l'un d'eux, ou vous serez écrasé !",
+      "text_description_line_06": "Combattez avec sagesse, vos ressources sont",
+      "text_description_line_07": "limitées ! Cette fois : or, mines, fermes, forte",
+      "text_description_line_08": "garnison, trébuchets et mantelets à bâtir.",
+      "scenario_briefing": "La partie vient de commencer, mais vous avez préparé votre base. Vous tenez la meilleure position, mais tiendrez-vous face à ces six ennemis unis autour de vous ? J'en doute ! Débarrassez-vous vite de l'un d'eux, ou vous serez écrasé ! Mais combattez avec sagesse, vos ressources sont limitées ! Cette fois, vous avez beaucoup d'or, de nouvelles mines, une carrière et des fermes, une forte garnison et une armurerie bien garnie, et vous pouvez construire des trébuchets et des mantelets."
+    },
     "door05bonus": {
       "mission_name": "Porte bonus 5",
       "text_description_line_01": "Les rats ont envahi le poulailler !",

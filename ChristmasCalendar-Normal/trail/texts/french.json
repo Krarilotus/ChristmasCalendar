@@ -225,6 +225,18 @@
       "text_description_line_08": "une mine de fer et deux fosses à brai sont prêtes.",
       "scenario_briefing": "La situation n'est pas brillante. Nous n'avons que du bois. Un peu de production tourne déjà, mais c'est tout ce dont nous disposons pour l'instant. Défendons notre économie et poussons les impôts au maximum. Restez vigilant : vos ennemis voudront profiter de notre savoir perdu. J'espère que vous remettrez les choses d'aplomb. Au moins le trésor contient une belle somme, le grenier un peu de nourriture, et une nouvelle carrière, une mine de fer et deux exploitations de brai sont prêtes à fonctionner."
     },
+    "door19": {
+      "mission_name": "Porte 19",
+      "text_description_line_01": "La partie vient de commencer, mais vous avez",
+      "text_description_line_02": "préparé votre base. Vous tenez la meilleure",
+      "text_description_line_03": "position, mais tiendrez-vous face à ces six",
+      "text_description_line_04": "ennemis unis autour de vous ? Débarrassez-vous",
+      "text_description_line_05": "vite de l'un d'eux, ou vous serez écrasé !",
+      "text_description_line_06": "Combattez avec sagesse, vos ressources sont",
+      "text_description_line_07": "limitées ! Cette fois : plus d'or, mines de fer,",
+      "text_description_line_08": "fermes et une garnison plus forte à vos côtés.",
+      "scenario_briefing": "La partie vient de commencer, mais vous avez préparé votre base. Vous tenez la meilleure position, mais tiendrez-vous face à ces six ennemis unis autour de vous ? J'en doute ! Débarrassez-vous vite de l'un d'eux, ou vous serez écrasé ! Mais combattez avec sagesse, vos ressources sont limitées ! Cette fois, vous avez plus d'or, de nouvelles mines de fer et des fermes, et une garnison plus forte à vos côtés."
+    },
     "door05bonus": {
       "mission_name": "Porte bonus 5",
       "text_description_line_01": "Les rats ont envahi le poulailler !",

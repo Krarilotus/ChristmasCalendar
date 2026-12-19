@@ -637,3 +637,49 @@ door18_hint11: |
   Kaynağa ihtiyacın olursa daha az gereken binaları yık.
 door18_hint12: |
   Önce atlı okçularla [**Halife**](#color:#614706) ve Yılan'ı temizlemek hayatta kalmayı kolaylaştırır, çünkü durmadan saldırmak yerine savunmalarını yeniden kurarlar.
+door19_story: |
+  ## Kapı 19
+
+  ![19. kapının haritasına genel bakış](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door19/Door19_preview.jpg)
+
+  Hazırlıklı geldin. Artık zorluğu bildiğinden 19. kapıyı temkinli açtın, yüksek bir konum gördün ve düşmanlar varmadan üssünü kurdun. Şimdi kayalıklarına ve surlarına toslama sırası onlarda.
+
+  Sol altta, tepenin en büyük açıklığında Richard yeşil taşlarla geliyor. Sol üstte siyah Halife hayatını zorlaştıracak. Yanında Fare, sağ üstte ise Fare'den yavaş başlayan ama sonunda sert vuran Frederick var. Sağ altta Emir ve Sultan bir köşeyi paylaşarak sürekli Arap kılıçlı yetiştiriyor.
+
+  Kaynaklar bol: tepenin etrafına tarım arazisi, taş ve demir dağılmış. Ekonomik olarak rahat olmalısın. Peki altı düşmanla başa çıkabilecek misin?
+
+  [İpucu 1](#hint:door19_hint1) [İpucu 2](#hint:door19_hint2) [İpucu 3](#hint:door19_hint3) [İpucu 4](#hint:door19_hint4) [İpucu 5](#hint:door19_hint5) [İpucu 6](#hint:door19_hint6) [İpucu 7](#hint:door19_hint7) [İpucu 8](#hint:door19_hint8) [İpucu 9](#hint:door19_hint9) [İpucu 10](#hint:door19_hint10) [İpucu 11](#hint:door19_hint11) [İpucu 12](#hint:door19_hint12) [İpucu 13](#hint:door19_hint13) [İpucu 14](#hint:door19_hint14) [İpucu 15](#hint:door19_hint15) [İpucu 16](#hint:door19_hint16)
+
+  Krarilotus tarafından
+door19_hint1: |
+  Richard'a yine erken baskın yapmayı düşün. Tek bir yönde sana özgürlük kazandırır.
+door19_hint2: |
+  Bir veya iki düşmana baskın yaparken bile erken kaynak kurulumunu ihmal etme.
+door19_hint3: |
+  Şövalyelerin düşmanların erken ekonomilerini yavaşlatabilir.
+door19_hint4: |
+  Ekonomine misilleme yapılmasını önlemek için girişlerini duvarla kapat.
+door19_hint5: |
+  Her kuleyi mangonellerden korumak için fazla harcama yapma. Koruyabildiğini koru ve çoğu yapay zekânın iç kalene ulaşmak için kullandığı girişe odaklan.
+door19_hint6: |
+  Richard'ın başında büyük bir ödül var. Lordunu dışarı nasıl çekeceğini hatırlıyor musun?
+door19_hint7: |
+  Ateş balistaları şövalye gibi tekil ağır birliklere karşı mükemmeldir.
+door19_hint8: |
+  Genel olarak ateş en güçlü savunma mekaniğidir.
+door19_hint9: |
+  Richard düştükten sonra aşağı doğru genişle ve kalenden daha uzağa kuleler kur.
+door19_hint10: |
+  Halife'nin ateş balistaları kulelerdeki birliklere ağır hasar verir, ama altını düşük kalırsa onları yavaş yeniden kurar.
+door19_hint11: |
+  Tek bir yapay zekâya odaklanan çok sayıda mangonel onun ekonomisini dipte tutabilir.
+door19_hint12: |
+  Başlangıçtaki 3 kalkanın seçtiğin bir cepheyi menzilli saldırılara karşı güvenceye alabilir.
+door19_hint13: |
+  Diğerleri çalışırken biri eczacılarda iyileşsin diye kalkanları dönüşümlü kullan.
+door19_hint14: |
+  Ordu limitine ulaştığında ucuz birlikleri hâlâ daha iyileriyle değiştirebilirsin.
+door19_hint15: |
+  Yoğun mancınık ateşi altında her yapay zekâ düşer.
+door19_hint16: |
+  Her denemede stratejini geliştir. İşe yarayanla yetinme; daha iyi hale getir.

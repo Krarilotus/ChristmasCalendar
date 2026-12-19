@@ -225,6 +225,18 @@
       "text_description_line_08": "Gruben, Minen, Obstgärten und Käsereien baubar.",
       "scenario_briefing": "Leider scheint unsere Lage hier schlecht zu sein. Wir sitzen auf Holz fest. Ein wenig Produktion läuft bereits, aber mehr steht uns vorerst nicht zur Verfügung. Wir müssen unsere bestehende Wirtschaft verteidigen und Steuern bis zum Äußersten ausnutzen. Haltet die Augen offen, denn Eure Feinde werden unsere verlorenen Kenntnisse ausnutzen wollen. Ich hoffe, Ihr findet zurück in die Spur. Gute Nachricht, Sire: Die Schatzkammer ist voll, der Kornspeicher ist gefüllt, neue Steinbrüche, Eisenminen und Pechgruben stehen am Fluss bereit, und wir dürfen wieder Pechgruben, Eisenminen, Obstgärten und Käsereien bauen."
     },
+    "door19": {
+      "mission_name": "Türchen 19",
+      "text_description_line_01": "Die Partie hat kaum begonnen, aber Ihr habt Eure",
+      "text_description_line_02": "Basis schon frech auf die beste Position gesetzt.",
+      "text_description_line_03": "Jetzt müssen nur noch sechs wütende Feinde",
+      "text_description_line_04": "beweisen, dass sie damit ein Problem haben. Werdet",
+      "text_description_line_05": "schnell einen los, sonst rollt die ganze Meute",
+      "text_description_line_06": "über Euch hinweg.",
+      "text_description_line_07": "Mit reichlich Gold, Minen, Farmen und starker",
+      "text_description_line_08": "Garnison; zudem sind Triboke und Schilde baubar.",
+      "scenario_briefing": "Diese Partie hat gerade erst begonnen, doch Ihr habt Eure Basis im Voraus geplant. Ihr habt die überlegene Position eingenommen, aber könnt Ihr Euch gegen all diese sechs vereinten Feinde um Euch herum behaupten? Ich bezweifle es! Werdet lieber schnell einen von ihnen los, sonst riskiert Ihr, zermalmt zu werden! Kämpft jedoch weise, Eure Ressourcen sind begrenzt! Diesmal habt Ihr reichlich Gold, neue Minen, einen Steinbruch und Farmen, eine starke Garnison und eine gut gefüllte Waffenkammer, und Ihr dürft Triboke und tragbare Schilde bauen."
+    },
     "door05bonus": {
       "mission_name": "Bonus-Türchen 5",
       "text_description_line_01": "Ratten haben den Huehnerstall heimgesucht!",

@@ -225,6 +225,18 @@
       "text_description_line_08": "kopalnia żelaza i dwie odkrywki smoły są gotowe.",
       "scenario_briefing": "Niestety, sytuacja jest kiepska. Utknęliśmy przy drewnie. Trochę produkcji już działa, ale na razie to wszystko, czym dysponujemy. Musimy bronić tego, co mamy, i wycisnąć podatki do granic. Miej oczy szeroko otwarte, wrogowie zechcą wykorzystać naszą utraconą wiedzę. Mam nadzieję, że wrócisz na właściwe tory. Przynajmniej w skarbcu jest spora suma, w spichlerzu trochę żywności, a nowy kamieniołom, kopalnia żelaza i dwie odkrywki smoły są gotowe do pracy."
     },
+    "door19": {
+      "mission_name": "Drzwi 19",
+      "text_description_line_01": "Mecz dopiero się zaczął, ale zaplanowałeś bazę",
+      "text_description_line_02": "zawczasu. Masz najlepszą pozycję, ale czy",
+      "text_description_line_03": "wytrzymasz przeciw sześciu zjednoczonym wrogom",
+      "text_description_line_04": "dookoła? Szybko pozbądź się jednego, bo cię",
+      "text_description_line_05": "zmiażdżą! Walcz jednak mądrze, surowce są",
+      "text_description_line_06": "ograniczone!",
+      "text_description_line_07": "Tym razem więcej złota, kopalnie żelaza, farmy",
+      "text_description_line_08": "i silniejszy garnizon u twego boku.",
+      "scenario_briefing": "Mecz dopiero się zaczął, ale zaplanowałeś bazę zawczasu. Masz najlepszą pozycję, ale czy wytrzymasz przeciw sześciu zjednoczonym wrogom dookoła? Wątpię! Szybko pozbądź się jednego, bo cię zmiażdżą! Walcz jednak mądrze, surowce są ograniczone! Tym razem masz więcej złota, nowe kopalnie żelaza i farmy oraz silniejszy garnizon u swojego boku."
+    },
     "door05bonus": {
       "mission_name": "Bonusowe Drzwi 5",
       "text_description_line_01": "Szczury opanowały kurnik!",

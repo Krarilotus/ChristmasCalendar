@@ -225,6 +225,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Leider scheint unsere Lage hier schlecht zu sein. Wir sitzen auf Holz fest. Ein wenig Produktion läuft bereits, aber mehr steht uns vorerst nicht zur Verfügung. Wir müssen unsere bestehende Wirtschaft verteidigen und Steuern bis zum Äußersten ausnutzen. Haltet die Augen offen, denn Eure Feinde werden unsere verlorenen Kenntnisse ausnutzen wollen. Ich hoffe, Ihr findet zurück in die Spur."
     },
+    "door19": {
+      "mission_name": "Türchen 19",
+      "text_description_line_01": "Die Partie hat kaum begonnen, aber Ihr habt Eure",
+      "text_description_line_02": "Basis schon frech auf die beste Position gesetzt.",
+      "text_description_line_03": "Jetzt müssen nur noch sechs wütende Feinde",
+      "text_description_line_04": "beweisen, dass sie damit ein Problem haben. Werdet",
+      "text_description_line_05": "schnell einen los, sonst rollt die ganze Meute",
+      "text_description_line_06": "über Euch hinweg.",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "Diese Partie hat gerade erst begonnen, doch Ihr habt Eure Basis im Voraus geplant. Ihr habt die überlegene Position eingenommen, aber könnt Ihr Euch gegen all diese sechs vereinten Feinde um Euch herum behaupten? Ich bezweifle es! Werdet lieber schnell einen von ihnen los, sonst riskiert Ihr, zermalmt zu werden! Kämpft jedoch weise, Eure Ressourcen sind begrenzt!"
+    },
     "door05bonus": {
       "mission_name": "Bonus-Türchen 5",
       "text_description_line_01": "Ratten haben den Huehnerstall heimgesucht!",

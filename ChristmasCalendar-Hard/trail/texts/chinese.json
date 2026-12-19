@@ -225,6 +225,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "很不幸，我们的处境很糟。我们只剩木材了。已经有一些生产在运转，但暂时也就这些了。我们必须守住现有的经济，把税收榨到极限。留个心眼，敌人会想利用我们失传的知识来占便宜。希望你能重回正轨。"
     },
+    "door19": {
+      "mission_name": "第19扇门",
+      "text_description_line_01": "这局才刚开始，但你早已规划好了基地。你占据了最佳",
+      "text_description_line_02": "位置，可你顶得住周围六个联手的敌人吗？赶紧先干掉",
+      "text_description_line_03": "一个，否则你就会被碾碎！但要聪明地战斗，你的资源",
+      "text_description_line_04": "有限！",
+      "text_description_line_05": "",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "这局才刚开始，但你早已规划好了基地。你占据了最佳位置，可你顶得住周围六个联手的敌人吗？我看悬！赶紧先干掉一个，否则你就会被碾碎！但要聪明地战斗，你的资源有限！"
+    },
     "door05bonus": {
       "mission_name": "奖励第5扇门",
       "text_description_line_01": "老鼠把鸡窝给祸害了！在这场“小三鸡”支线任务里，",

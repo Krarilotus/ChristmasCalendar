@@ -637,3 +637,49 @@ door18_hint11: |
   Si tu as besoin de ressources, démolis les bâtiments dont tu as le moins besoin.
 door18_hint12: |
   Nettoyer d'abord le [**Calife**](#color:#614706) et le Serpent avec des archers montés facilite la survie, car ils reconstruisent leurs défenses au lieu d'attaquer sans relâche.
+door19_story: |
+  ## Porte 19
+
+  ![Vue d'ensemble de la carte de la porte 19](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door19/Door19_preview.jpg)
+
+  Tu es venu préparé. Connaissant maintenant le niveau de difficulté, tu as ouvert la porte 19 avec prudence, repéré un point surélevé et monté une base avant l'arrivée des ennemis. Maintenant, c'est à eux de se casser les dents sur tes falaises et tes murs.
+
+  En bas à gauche, face à la plus grande ouverture de ta colline, Richard arrive avec ses pièces vertes. En haut à gauche, le Calife noir va te mener la vie dure. Près de lui se trouve le Rat, et en haut à droite Frédéric, qui démarre plus lentement que le Rat mais finira par frapper fort. En bas à droite, l'Émir et le Sultan se partagent un coin où ils produisent des épéistes arabes à la chaîne.
+
+  Les ressources abondent : terres arables, pierre et fer sont répartis tout autour de la colline. Côté économie, tu devrais t'en sortir. Mais sauras-tu tenir tête à six ennemis ?
+
+  [Indice 1](#hint:door19_hint1) [Indice 2](#hint:door19_hint2) [Indice 3](#hint:door19_hint3) [Indice 4](#hint:door19_hint4) [Indice 5](#hint:door19_hint5) [Indice 6](#hint:door19_hint6) [Indice 7](#hint:door19_hint7) [Indice 8](#hint:door19_hint8) [Indice 9](#hint:door19_hint9) [Indice 10](#hint:door19_hint10) [Indice 11](#hint:door19_hint11) [Indice 12](#hint:door19_hint12) [Indice 13](#hint:door19_hint13) [Indice 14](#hint:door19_hint14) [Indice 15](#hint:door19_hint15) [Indice 16](#hint:door19_hint16)
+
+  par Krarilotus
+door19_hint1: |
+  Envisage à nouveau un assaut rapide sur Richard. Cela te libère tout un flanc.
+door19_hint2: |
+  N'oublie pas de lancer tôt ton exploitation de ressources, même si tu fonces sur un ou deux ennemis.
+door19_hint3: |
+  Tes chevaliers peuvent ralentir les économies ennemies en début de partie.
+door19_hint4: |
+  Mure tes accès pour empêcher les représailles contre ton économie.
+door19_hint5: |
+  Ne dépense pas trop pour protéger chaque tour des mangonneaux. Défends ce que tu peux et concentre-toi sur l'entrée que la plupart des IA empruntent vers ton donjon.
+door19_hint6: |
+  La tête de Richard vaut une belle prime. Te souviens-tu comment attirer son Seigneur dehors ?
+door19_hint7: |
+  Les balistes incendiaires sont excellentes contre les unités lourdes isolées comme les chevaliers.
+door19_hint8: |
+  Le feu en général est la mécanique défensive la plus puissante.
+door19_hint9: |
+  Après la chute de Richard, étends-toi vers le bas et bâtis des tours plus loin de ton château.
+door19_hint10: |
+  Les balistes incendiaires du Calife font très mal aux unités sur les tours, mais il les reconstruit lentement si son or reste bas.
+door19_hint11: |
+  De nombreux mangonneaux concentrés sur une seule IA peuvent maintenir son économie au plancher.
+door19_hint12: |
+  Tes 3 boucliers de départ peuvent sécuriser le flanc de ton choix contre les tirs à distance.
+door19_hint13: |
+  Fais tourner tes boucliers pour que l'un se soigne chez les apothicaires pendant que les autres travaillent.
+door19_hint14: |
+  Une fois la limite d'armée atteinte, tu peux toujours remplacer tes unités bon marché par de meilleures.
+door19_hint15: |
+  Sous un tir nourri de catapultes, n'importe quelle IA finit par tomber.
+door19_hint16: |
+  Améliore ta stratégie à chaque essai. Ne te contente pas de ce qui marche : fais-le encore mieux.

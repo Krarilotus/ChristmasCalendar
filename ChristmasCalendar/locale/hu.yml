@@ -637,3 +637,49 @@ door18_hint11: |
   Ha nyersanyagra van szükséged, töröld a kevésbé fontos épületeket.
 door18_hint12: |
   Ha lovasíjászokkal először a [**Kalifát**](#color:#614706) és a Kígyót takarítod meg, könnyebb lesz túlélni, mert az állandó támadás helyett a védelmüket építik újra.
+door19_story: |
+  ## 19. ajtó
+
+  ![A(z) 19. ajtó térképének áttekintése](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door19/Door19_preview.jpg)
+
+  Felkészülten érkeztél. Mostanra ismerve a nehézséget, óvatosan nyitottad ki a 19. ajtót, kiszúrtál egy magaslatot, és még az ellenségek érkezése előtt felhúztál egy bázist. Most nekik kell nekifutniuk a szikláidnak és a falaidnak.
+
+  Balra lent, a dombod legnagyobb nyílásánál Richárd érkezik zöld bábukkal. Balra fent a fekete Kalifa keseríti meg az életed. Mellette van a Patkány, jobbra fent pedig Frigyes, aki lassabban indul a Patkánynál, de végül keményen odacsap. Jobbra lent Emír és Szultán osztoznak egy sarkon, arab kardforgatókat nevelgetve.
+
+  Nyersanyag bőven akad: termőföld, kő és vas szóródik szét a domb körül. Gazdaságilag rendben kell lenned. De tudsz lépést tartani hat ellenséggel?
+
+  [Tipp 1](#hint:door19_hint1) [Tipp 2](#hint:door19_hint2) [Tipp 3](#hint:door19_hint3) [Tipp 4](#hint:door19_hint4) [Tipp 5](#hint:door19_hint5) [Tipp 6](#hint:door19_hint6) [Tipp 7](#hint:door19_hint7) [Tipp 8](#hint:door19_hint8) [Tipp 9](#hint:door19_hint9) [Tipp 10](#hint:door19_hint10) [Tipp 11](#hint:door19_hint11) [Tipp 12](#hint:door19_hint12) [Tipp 13](#hint:door19_hint13) [Tipp 14](#hint:door19_hint14) [Tipp 15](#hint:door19_hint15) [Tipp 16](#hint:door19_hint16)
+
+  készítette: Krarilotus
+door19_hint1: |
+  Fontold meg ismét Richárd gyors lerohanását. Egy irányban szabadságot ad.
+door19_hint2: |
+  Ne feledkezz meg a korai nyersanyag-kiépítésről akkor sem, ha egy-két ellenséget lerohansz.
+door19_hint3: |
+  A lovagjaid lelassíthatják az ellenségek korai gazdaságát.
+door19_hint4: |
+  Falazd be a bejárataidat, hogy megelőzd a gazdaságod elleni megtorlást.
+door19_hint5: |
+  Ne költs túl sokat arra, hogy minden egyes tornyot megvédj a kővetőgépektől. Védd, amit tudsz, és arra a bejáratra fókuszálj, amelyen a legtöbb MI közelíti meg a vártornyodat.
+door19_hint6: |
+  Richárd fején hatalmas vérdíj van. Emlékszel, hogyan kell kicsalogatni a lordját?
+door19_hint7: |
+  A tűzballiszták kiválóak egyes nehéz egységek, például lovagok ellen.
+door19_hint8: |
+  Általánosságban a tűz a legerősebb védelmi mechanika.
+door19_hint9: |
+  Richárd bukása után terjeszkedj lefelé, és építs tornyokat távolabb a váradtól.
+door19_hint10: |
+  A Kalifa tűzballisztái erősen sebzik a tornyokon lévő egységeket, de lassan építi őket újra, ha alacsonyan marad az aranya.
+door19_hint11: |
+  Sok, egyetlen MI-re összpontosított kővetőgép padlón tarthatja a gazdaságát.
+door19_hint12: |
+  A 3 kezdő pajzsod biztosítani tudja a választott oldalt a távolsági támadások ellen.
+door19_hint13: |
+  Forgasd a pajzsokat úgy, hogy egy mindig gyógyuljon a patikusoknál, míg a többi dolgozik.
+door19_hint14: |
+  A hadsereg-limit elérésekor az olcsó egységeket továbbra is lecserélheted jobbakra.
+door19_hint15: |
+  Sűrű katapulttűz alatt bármelyik MI elbukik.
+door19_hint16: |
+  Minden próbálkozással csiszold a stratégiádat. Ne állj meg annál, ami működik — tedd még jobbá.

@@ -225,6 +225,18 @@
       "text_description_line_08": "ferro e due piattaforme della pece sono pronte.",
       "scenario_briefing": "Brutta situazione, purtroppo. Siamo fermi al legno. Un po' di produzione è già avviata, ma per ora è tutto ciò che abbiamo. Dobbiamo difendere l'economia che c'è e spremere le tasse al massimo. Occhi aperti: i nemici vorranno approfittare del sapere che abbiamo perso. Spero che riuscirai a rimetterti in carreggiata. Almeno il tesoro contiene una buona somma, il granaio un po' di cibo, e una nuova cava, una miniera di ferro e due piattaforme della pece sono pronte all'opera."
     },
+    "door19": {
+      "mission_name": "Porta 19",
+      "text_description_line_01": "La partita è appena cominciata, ma hai pianificato",
+      "text_description_line_02": "la base in anticipo. Hai la posizione migliore, ma",
+      "text_description_line_03": "reggerai contro i sei nemici uniti intorno a te?",
+      "text_description_line_04": "Liberati in fretta di uno di loro, o rischi di",
+      "text_description_line_05": "essere schiacciato! Ma combatti con saggezza, le",
+      "text_description_line_06": "risorse sono limitate!",
+      "text_description_line_07": "Stavolta con più oro, miniere di ferro, fattorie",
+      "text_description_line_08": "e una guarnigione più forte al tuo fianco.",
+      "scenario_briefing": "La partita è appena cominciata, ma hai pianificato la base in anticipo. Hai la posizione migliore, ma reggerai contro i sei nemici uniti intorno a te? Ne dubito! Liberati in fretta di uno di loro, o rischi di essere schiacciato! Ma combatti con saggezza, le risorse sono limitate! Stavolta hai più oro, nuove miniere di ferro e fattorie, e una guarnigione più forte al tuo fianco."
+    },
     "door05bonus": {
       "mission_name": "Porta bonus 5",
       "text_description_line_01": "I ratti hanno infestato il pollaio!",

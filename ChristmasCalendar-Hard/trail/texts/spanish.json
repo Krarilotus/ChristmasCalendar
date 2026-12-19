@@ -225,6 +225,18 @@
       "text_description_line_08": "",
       "scenario_briefing": "Mala pinta tiene esto. Solo nos queda madera. Algo de producción ya funciona, pero es todo lo que tenemos por ahora. Debemos defender nuestra economía y exprimir los impuestos al máximo. Atento, tus enemigos querrán aprovecharse de nuestro saber perdido. Espero que logres enderezar el rumbo."
     },
+    "door19": {
+      "mission_name": "Puerta 19",
+      "text_description_line_01": "La partida acaba de empezar, pero ya planeaste tu",
+      "text_description_line_02": "base. Tienes la mejor posición, pero ¿aguantarás",
+      "text_description_line_03": "contra los seis enemigos unidos que te rodean?",
+      "text_description_line_04": "¡Quítate a uno de encima rápido o te aplastarán!",
+      "text_description_line_05": "Pero lucha con cabeza, tus recursos son limitados.",
+      "text_description_line_06": "",
+      "text_description_line_07": "",
+      "text_description_line_08": "",
+      "scenario_briefing": "La partida acaba de empezar, pero ya planeaste tu base. Tienes la mejor posición, pero ¿aguantarás contra los seis enemigos unidos que te rodean? ¡Lo dudo! ¡Quítate a uno de encima rápido o te aplastarán! Pero lucha con cabeza, ¡tus recursos son limitados!"
+    },
     "door05bonus": {
       "mission_name": "Puerta bonus 5",
       "text_description_line_01": "¡Las ratas han plagado el gallinero!",

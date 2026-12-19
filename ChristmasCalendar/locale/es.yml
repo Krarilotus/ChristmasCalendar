@@ -637,3 +637,49 @@ door18_hint11: |
   Si necesitas recursos, borra los edificios que menos necesites.
 door18_hint12: |
   Limpiar primero al [**Califa**](#color:#614706) y a la Serpiente con arqueros a caballo facilita sobrevivir, ya que reconstruyen sus defensas en lugar de atacar sin parar.
+door19_story: |
+  ## Puerta 19
+
+  ![Vista general del mapa de la puerta 19](https://raw.githubusercontent.com/Krarilotus/ChristmasCalendar/ucp3/ChristmasCalendar/doors/Door19/Door19_preview.jpg)
+
+  Viniste preparado. Sabiendo ya cómo las gasta la dificultad, abriste la puerta 19 con cautela, viste una posición elevada y montaste una base antes de que llegaran los enemigos. Ahora les toca estrellarse contra tus acantilados y murallas.
+
+  Abajo a la izquierda, en la mayor abertura de tu colina, llega Ricardo con piezas verdes. Arriba a la izquierda, el Califa negro te hará la vida difícil. Cerca de él está la Rata, y arriba a la derecha Federico, que empieza más lento que la Rata pero acabará golpeando duro. Abajo a la derecha, el Emir y el Sultán comparten esquina criando espadachines árabes.
+
+  Los recursos abundan: tierras de cultivo, piedra y hierro están repartidos alrededor de la colina. Económicamente deberías ir bien. Pero ¿podrás aguantar el ritmo de seis enemigos?
+
+  [Pista 1](#hint:door19_hint1) [Pista 2](#hint:door19_hint2) [Pista 3](#hint:door19_hint3) [Pista 4](#hint:door19_hint4) [Pista 5](#hint:door19_hint5) [Pista 6](#hint:door19_hint6) [Pista 7](#hint:door19_hint7) [Pista 8](#hint:door19_hint8) [Pista 9](#hint:door19_hint9) [Pista 10](#hint:door19_hint10) [Pista 11](#hint:door19_hint11) [Pista 12](#hint:door19_hint12) [Pista 13](#hint:door19_hint13) [Pista 14](#hint:door19_hint14) [Pista 15](#hint:door19_hint15) [Pista 16](#hint:door19_hint16)
+
+  por Krarilotus
+door19_hint1: |
+  Considera volver a lanzar un ataque rápido sobre Ricardo. Te da libertad en una dirección.
+door19_hint2: |
+  No olvides tu preparación temprana de recursos, incluso mientras atacas rápido a uno o dos enemigos.
+door19_hint3: |
+  Tus caballeros pueden frenar las economías enemigas al principio.
+door19_hint4: |
+  Amuralla tus entradas para evitar represalias contra tu economía.
+door19_hint5: |
+  No gastes de más defendiendo cada torre contra mangoneles. Defiende lo que puedas y céntrate en la entrada que la mayoría de las IA usan para llegar a tu fortaleza.
+door19_hint6: |
+  Ricardo tiene una enorme recompensa. ¿Recuerdas cómo atraer fuera a su Señor?
+door19_hint7: |
+  Las balistas de fuego son excelentes contra unidades pesadas individuales como los caballeros.
+door19_hint8: |
+  El fuego en general es la mecánica defensiva más poderosa.
+door19_hint9: |
+  Cuando caiga Ricardo, expándete hacia abajo y construye torres más lejos de tu castillo.
+door19_hint10: |
+  Las balistas de fuego del Califa castigan mucho a las unidades en torres, pero las reconstruye despacio si su oro sigue bajo.
+door19_hint11: |
+  Muchos mangoneles concentrados en una sola IA pueden mantener su economía hundida.
+door19_hint12: |
+  Tus 3 escudos iniciales pueden asegurar el flanco que elijas frente a ataques a distancia.
+door19_hint13: |
+  Rota los escudos para que uno se cure en los boticarios mientras los otros trabajan.
+door19_hint14: |
+  En el límite de ejército aún puedes sustituir unidades baratas por otras mejores.
+door19_hint15: |
+  Bajo un fuego intenso de catapultas, cualquier IA caerá.
+door19_hint16: |
+  Mejora tu estrategia en cada intento. No te conformes con lo que funciona: haz que funcione mejor.

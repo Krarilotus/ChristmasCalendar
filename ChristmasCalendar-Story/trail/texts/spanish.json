@@ -225,6 +225,18 @@
       "text_description_line_08": "montar pozas, minas, huertos y granjas lecheras.",
       "scenario_briefing": "Mala pinta tiene esto. Solo nos queda madera. Algo de producción ya funciona, pero es todo lo que tenemos por ahora. Debemos defender nuestra economía y exprimir los impuestos al máximo. Atento, tus enemigos querrán aprovecharse de nuestro saber perdido. Espero que logres enderezar el rumbo. Buenas noticias, señor: el tesoro está lleno, el granero está surtido, nuevas canteras, minas de hierro y pozas de brea están listas junto al río, y podemos volver a construir pozas de brea, minas de hierro, huertos de manzanas y granjas lecheras."
     },
+    "door19": {
+      "mission_name": "Puerta 19",
+      "text_description_line_01": "La partida acaba de empezar, pero ya planeaste tu",
+      "text_description_line_02": "base. Tienes la mejor posición, pero ¿aguantarás",
+      "text_description_line_03": "contra los seis enemigos unidos que te rodean?",
+      "text_description_line_04": "¡Quítate a uno de encima rápido o te aplastarán!",
+      "text_description_line_05": "Pero lucha con cabeza, tus recursos son limitados.",
+      "text_description_line_06": "",
+      "text_description_line_07": "Con oro de sobra, minas, granjas, una fuerte",
+      "text_description_line_08": "guarnición, y onagros y escudos para construir.",
+      "scenario_briefing": "La partida acaba de empezar, pero ya planeaste tu base. Tienes la mejor posición, pero ¿aguantarás contra los seis enemigos unidos que te rodean? ¡Lo dudo! ¡Quítate a uno de encima rápido o te aplastarán! Pero lucha con cabeza, ¡tus recursos son limitados! Esta vez tienes oro de sobra, nuevas minas, una cantera y granjas, una fuerte guarnición y una armería bien surtida, y puedes construir onagros y escudos portátiles."
+    },
     "door05bonus": {
       "mission_name": "Puerta bonus 5",
       "text_description_line_01": "¡Las ratas han plagado el gallinero!",

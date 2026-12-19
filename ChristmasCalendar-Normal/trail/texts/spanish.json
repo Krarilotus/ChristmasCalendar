@@ -225,6 +225,18 @@
       "text_description_line_08": "mina de hierro y dos pozas de brea están listas.",
       "scenario_briefing": "Mala pinta tiene esto. Solo nos queda madera. Algo de producción ya funciona, pero es todo lo que tenemos por ahora. Debemos defender nuestra economía y exprimir los impuestos al máximo. Atento, tus enemigos querrán aprovecharse de nuestro saber perdido. Espero que logres enderezar el rumbo. Al menos el tesoro guarda una buena suma, el granero algo de comida, y una nueva cantera, una mina de hierro y dos pozas de brea están listas para trabajar."
     },
+    "door19": {
+      "mission_name": "Puerta 19",
+      "text_description_line_01": "La partida acaba de empezar, pero ya planeaste tu",
+      "text_description_line_02": "base. Tienes la mejor posición, pero ¿aguantarás",
+      "text_description_line_03": "contra los seis enemigos unidos que te rodean?",
+      "text_description_line_04": "¡Quítate a uno de encima rápido o te aplastarán!",
+      "text_description_line_05": "Pero lucha con cabeza, tus recursos son limitados.",
+      "text_description_line_06": "",
+      "text_description_line_07": "Esta vez con más oro, minas de hierro, granjas",
+      "text_description_line_08": "y una guarnición más fuerte a tu lado.",
+      "scenario_briefing": "La partida acaba de empezar, pero ya planeaste tu base. Tienes la mejor posición, pero ¿aguantarás contra los seis enemigos unidos que te rodean? ¡Lo dudo! ¡Quítate a uno de encima rápido o te aplastarán! Pero lucha con cabeza, ¡tus recursos son limitados! Esta vez tienes más oro, nuevas minas de hierro y granjas, y una guarnición más fuerte a tu lado."
+    },
     "door05bonus": {
       "mission_name": "Puerta bonus 5",
       "text_description_line_01": "¡Las ratas han plagado el gallinero!",

@@ -225,6 +225,18 @@
       "text_description_line_08": "vasbánya meg két szurokkút készen áll a munkára.",
       "scenario_briefing": "Sajnos elég rossz a helyzet. Csak faanyagunk van. Némi termelés már megy, de egyelőre ennyivel kell beérnünk. Meg kell védenünk a meglévő gazdaságot, és a végsőkig kisajtolni az adókat. Légy résen, az ellenség ki akarja majd használni, hogy elveszett a tudásunk. Remélem, újra sínre teszed a dolgokat. Legalább a kincstárban van egy szép összeg, a magtárban némi élelem, és egy új kőfejtő, egy vasbánya meg két szurokkút készen áll a munkára."
     },
+    "door19": {
+      "mission_name": "19. ajtó",
+      "text_description_line_01": "A meccs épp most kezdődött, de előre megtervezted",
+      "text_description_line_02": "a bázisodat. Tiéd a legjobb pozíció, de bírod-e a",
+      "text_description_line_03": "hat egyesült ellenséggel körülötted? Gyorsan",
+      "text_description_line_04": "szabadulj meg az egyiktől, különben eltaposnak! De",
+      "text_description_line_05": "harcolj okosan, kevés a nyersanyag!",
+      "text_description_line_06": "",
+      "text_description_line_07": "Ezúttal több arannyal, vasbányákkal, farmokkal",
+      "text_description_line_08": "és erősebb helyőrséggel az oldaladon.",
+      "scenario_briefing": "A meccs épp most kezdődött, de előre megtervezted a bázisodat. Tiéd a legjobb pozíció, de bírod-e a hat egyesült ellenséggel körülötted? Kétlem! Gyorsan szabadulj meg az egyiktől, különben eltaposnak! De harcolj okosan, kevés a nyersanyag! Ezúttal több aranyad, új vasbányáid és farmjaid vannak, és erősebb helyőrség áll az oldaladon."
+    },
     "door05bonus": {
       "mission_name": "Bónusz 5. ajtó",
       "text_description_line_01": "Patkányok lepték el a tyúkólat!",

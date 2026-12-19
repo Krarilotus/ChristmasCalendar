@@ -225,6 +225,18 @@
       "text_description_line_08": "madeni ve iki zift kuyusu da çalışmaya hazır.",
       "scenario_briefing": "Ne yazık ki durum kötü. Odunla kaldık. Biraz üretim zaten çalışıyor, ama şimdilik elimizdeki bu kadar. Mevcut ekonomimizi savunmalı ve vergileri sonuna kadar zorlamalıyız. Gözünü dört aç, düşmanların kaybettiğimiz bilgiden faydalanmak isteyecek. Umarım işleri yoluna koyarsın. En azından hazinede hatırı sayılır altın, ambarda biraz yiyecek var; yeni bir taş ocağı, bir demir madeni ve iki zift kuyusu da çalışmaya hazır."
     },
+    "door19": {
+      "mission_name": "Kapı 19",
+      "text_description_line_01": "Maç daha yeni başladı, ama üssünü önceden",
+      "text_description_line_02": "planladın. En iyi konum senin, ama etrafındaki",
+      "text_description_line_03": "altı birleşik düşmana dayanabilecek misin?",
+      "text_description_line_04": "Birinden çabucak kurtul, yoksa ezilirsin! Ama",
+      "text_description_line_05": "akıllıca savaş, kaynakların sınırlı!",
+      "text_description_line_06": "",
+      "text_description_line_07": "Bu kez daha çok altın, demir madenleri, çiftlikler",
+      "text_description_line_08": "ve yanında daha güçlü bir garnizon var.",
+      "scenario_briefing": "Maç daha yeni başladı, ama üssünü önceden planladın. En iyi konum senin, ama etrafındaki altı birleşik düşmana dayanabilecek misin? Hiç sanmıyorum! Birinden çabucak kurtul, yoksa ezilirsin! Ama akıllıca savaş, kaynakların sınırlı! Bu kez daha çok altının, yeni demir madenlerin ve çiftliklerin, ayrıca yanında daha güçlü bir garnizonun var."
+    },
     "door05bonus": {
       "mission_name": "Bonus Kapı 5",
       "text_description_line_01": "Fareler tavuk kümesini bastı!",
