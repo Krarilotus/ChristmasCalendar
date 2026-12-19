@@ -12,20 +12,22 @@
     "up already, but that's all we can work with for",
     "now. We must defend our existing economy and",
     "leverage taxes to their fullest potential.",
-    "At least the treasury holds a fair sum, the",
-    "granary some food, and a new quarry, an iron mine",
-    "and two pitch rigs are ready to work."
+    "Good news: new quarries, iron mines, pitch rigs,",
+    "farms and inns, a fair treasury, and we may",
+    "build pitch rigs and buy stone at the market."
   ],
-  "scenario_briefing": "Unfortunately, we seem to have a bad situation here. We are stuck on wood. We got some production up already, but that's all we can work with for now. We must defend our existing economy and leverage taxes to their fullest potential. Keep an eye out, as your enemies will want to take advantage of our lost knowledge. I hope you can get back on track. At least the treasury holds a fair sum, the granary some food, and a new quarry, an iron mine and two pitch rigs are ready to work.",
+  "scenario_briefing": "Unfortunately, we seem to have a bad situation here. We are stuck on wood. We got some production up already, but that's all we can work with for now. We must defend our existing economy and leverage taxes to their fullest potential. Keep an eye out, as your enemies will want to take advantage of our lost knowledge. I hope you can get back on track. Good news, Sire: new quarries, iron mines, pitch rigs, farms, inns and a church stand ready, the treasury holds a fair sum, the granary some food, and we may build pitch rigs again and buy stone at the market.",
+  "players": [
+    {
+      "gold": 3000
+    }
+  ],
   "unit_limit": {
     "formula": {
       "base": 2500,
       "offset": 40
     }
   },
-  "players": [
-    {}
-  ],
   "icon": {
     "available": 69,
     "won": 70

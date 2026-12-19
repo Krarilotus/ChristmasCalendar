@@ -12,29 +12,27 @@
     "up already, but that's all we can work with for",
     "now. We must defend our existing economy and",
     "leverage taxes to their fullest potential.",
-    "Good news: a full treasury, a stocked granary,",
-    "new quarries, iron mines and pitch rigs, and we",
-    "may build rigs, mines, orchards and dairy farms."
+    "Good news: new mines, quarries, rigs and farms,",
+    "a full treasury and granary; we may build",
+    "quarries, inns, moats and pitch ditches."
   ],
-  "scenario_briefing": "Unfortunately, we seem to have a bad situation here. We are stuck on wood. We got some production up already, but that's all we can work with for now. We must defend our existing economy and leverage taxes to their fullest potential. Keep an eye out, as your enemies will want to take advantage of our lost knowledge. I hope you can get back on track. Good news, Sire: the treasury is full, the granary is stocked, new quarries, iron mines and pitch rigs stand ready by the river, and we may build pitch rigs, iron mines, apple orchards and dairy farms again.",
-  "buildable": {
-    "pitch_rig": 1,
-    "iron_mine": 1,
-    "apple_orchard": 1,
-    "dairy_farm": 1,
-    "hunters_post": 1
-  },
+  "scenario_briefing": "Unfortunately, we seem to have a bad situation here. We are stuck on wood. We got some production up already, but that's all we can work with for now. We must defend our existing economy and leverage taxes to their fullest potential. Keep an eye out, as your enemies will want to take advantage of our lost knowledge. I hope you can get back on track. Good news, Sire: new quarries, iron mines, pitch rigs, farms, inns and a church stand ready, the treasury and the granary are full, the armoury holds weapons, we may build quarries, hunter's posts, breweries, inns, cathedrals, moats, braziers and pitch ditches, and the market sells hops, stone, iron and bread.",
+  "players": [
+    {
+      "gold": 10000
+    }
+  ],
   "unit_limit": {
     "formula": {
       "base": 9900,
       "offset": 40
     }
   },
-  "players": [
-    {}
-  ],
   "icon": {
     "available": 69,
     "won": 70
+  },
+  "buildable": {
+    "hunters_post": 1
   }
 }

@@ -12,20 +12,22 @@
     "up already, but that's all we can work with for",
     "now. We must defend our existing economy and",
     "leverage taxes to their fullest potential.",
-    "",
-    "",
+    "At least a new quarry and two pitch rigs are",
+    "ready, and the treasury holds a little gold.",
     ""
   ],
-  "scenario_briefing": "Unfortunately, we seem to have a bad situation here. We are stuck on wood. We got some production up already, but that's all we can work with for now. We must defend our existing economy and leverage taxes to their fullest potential. Keep an eye out, as your enemies will want to take advantage of our lost knowledge. I hope you can get back on track.",
+  "scenario_briefing": "Unfortunately, we seem to have a bad situation here. We are stuck on wood. We got some production up already, but that's all we can work with for now. We must defend our existing economy and leverage taxes to their fullest potential. Keep an eye out, as your enemies will want to take advantage of our lost knowledge. I hope you can get back on track. At least a new quarry and two pitch rigs are ready to work, and the treasury holds a little gold.",
+  "players": [
+    {
+      "gold": 1000
+    }
+  ],
   "unit_limit": {
     "formula": {
       "base": 2500,
       "offset": 40
     }
   },
-  "players": [
-    {}
-  ],
   "icon": {
     "available": 69,
     "won": 70

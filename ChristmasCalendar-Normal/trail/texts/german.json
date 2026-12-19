@@ -220,10 +220,10 @@
       "text_description_line_03": "vorhandenen Gebäude und Steuern bis zum Anschlag.",
       "text_description_line_04": "Also Augen auf, Burg dichtmachen, Einkommen",
       "text_description_line_05": "pressen und irgendwie wieder Tritt fassen.",
-      "text_description_line_06": "Immerhin birgt die Schatzkammer einiges Gold, der",
-      "text_description_line_07": "Kornspeicher etwas Nahrung; ein neuer Steinbruch,",
-      "text_description_line_08": "eine Eisenmine und zwei Pechgruben sind bereit.",
-      "scenario_briefing": "Leider scheint unsere Lage hier schlecht zu sein. Wir sitzen auf Holz fest. Ein wenig Produktion läuft bereits, aber mehr steht uns vorerst nicht zur Verfügung. Wir müssen unsere bestehende Wirtschaft verteidigen und Steuern bis zum Äußersten ausnutzen. Haltet die Augen offen, denn Eure Feinde werden unsere verlorenen Kenntnisse ausnutzen wollen. Ich hoffe, Ihr findet zurück in die Spur. Immerhin birgt die Schatzkammer eine ordentliche Summe, der Kornspeicher etwas Nahrung, und ein neuer Steinbruch, eine Eisenmine und zwei Pechgruben sind einsatzbereit."
+      "text_description_line_06": "Gute Nachricht: neue Steinbrüche, Eisenminen,",
+      "text_description_line_07": "Pechgruben, Farmen und Schenken, einiges Gold;",
+      "text_description_line_08": "Pechgruben baubar und Steine am Markt zu kaufen.",
+      "scenario_briefing": "Leider scheint unsere Lage hier schlecht zu sein. Wir sitzen auf Holz fest. Ein wenig Produktion läuft bereits, aber mehr steht uns vorerst nicht zur Verfügung. Wir müssen unsere bestehende Wirtschaft verteidigen und Steuern bis zum Äußersten ausnutzen. Haltet die Augen offen, denn Eure Feinde werden unsere verlorenen Kenntnisse ausnutzen wollen. Ich hoffe, Ihr findet zurück in die Spur. Gute Nachricht, Sire: Neue Steinbrüche, Eisenminen, Pechgruben, Farmen, Schenken und eine Kirche stehen bereit, die Schatzkammer birgt eine ordentliche Summe, der Kornspeicher etwas Nahrung, und wir dürfen wieder Pechgruben bauen und auf dem Markt Steine kaufen."
     },
     "door19": {
       "mission_name": "Türchen 19",

@@ -23,11 +23,11 @@
       "offset": 40
     }
   },
-  "players": [
-    {}
-  ],
   "icon": {
     "available": 5,
     "won": 6
-  }
+  },
+  "players": [
+    {}
+  ]
 }

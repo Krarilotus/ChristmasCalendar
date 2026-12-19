@@ -220,10 +220,10 @@
       "text_description_line_03": "beérnünk. Meg kell védenünk a meglévő gazdaságot,",
       "text_description_line_04": "és a végsőkig kisajtolni az adókat.",
       "text_description_line_05": "",
-      "text_description_line_06": "Jó hír: teli kincstár, feltöltött magtár, új",
-      "text_description_line_07": "kőfejtők, vasbányák, szurokkutak; újra építhetünk",
-      "text_description_line_08": "kutakat, bányákat, almáskerteket és tejfarmokat.",
-      "scenario_briefing": "Sajnos elég rossz a helyzet. Csak faanyagunk van. Némi termelés már megy, de egyelőre ennyivel kell beérnünk. Meg kell védenünk a meglévő gazdaságot, és a végsőkig kisajtolni az adókat. Légy résen, az ellenség ki akarja majd használni, hogy elveszett a tudásunk. Remélem, újra sínre teszed a dolgokat. Jó hír, Uram: a kincstár tele, a magtár feltöltve, új kőfejtők, vasbányák és szurokkutak állnak készen a folyónál, és újra építhetünk szurokkutakat, vasbányákat, almáskerteket és tejfarmokat."
+      "text_description_line_06": "Jó hír: új bányák, kőfejtők, kutak és farmok,",
+      "text_description_line_07": "teli kincstár és magtár; építhetünk kőfejtőket,",
+      "text_description_line_08": "fogadókat, várárkokat és szurokárkokat.",
+      "scenario_briefing": "Sajnos elég rossz a helyzet. Csak faanyagunk van. Némi termelés már megy, de egyelőre ennyivel kell beérnünk. Meg kell védenünk a meglévő gazdaságot, és a végsőkig kisajtolni az adókat. Légy résen, az ellenség ki akarja majd használni, hogy elveszett a tudásunk. Remélem, újra sínre teszed a dolgokat. Jó hír, Uram: új kőfejtők, vasbányák, szurokkutak, farmok, fogadók és egy templom áll készen, a kincstár és a magtár tele, a fegyverraktárban fegyverek várnak, építhetünk kőfejtőket, vadászkunyhókat, sörfőzdéket, fogadókat, katedrálisokat, várárkokat, parázstartókat és szurokárkokat, a piacon pedig komló, kő, vas és kenyér kapható."
     },
     "door19": {
       "mission_name": "19. ajtó",

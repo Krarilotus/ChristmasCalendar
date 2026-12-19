@@ -23,13 +23,13 @@
       "offset": 40
     }
   },
-  "players": [
-    {}
-  ],
   "icon": {
     "available": 73,
     "won": 74
   },
+  "players": [
+    {}
+  ],
   "buildable": {
     "hunters_post": 1
   }

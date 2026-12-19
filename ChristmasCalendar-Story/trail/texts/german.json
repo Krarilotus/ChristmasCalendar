@@ -220,10 +220,10 @@
       "text_description_line_03": "vorhandenen Gebäude und Steuern bis zum Anschlag.",
       "text_description_line_04": "Also Augen auf, Burg dichtmachen, Einkommen",
       "text_description_line_05": "pressen und irgendwie wieder Tritt fassen.",
-      "text_description_line_06": "Gute Nachricht: Schatzkammer und Kornspeicher",
-      "text_description_line_07": "voll; neue Steinbrüche, Eisenminen, Pechgruben.",
-      "text_description_line_08": "Gruben, Minen, Obstgärten und Käsereien baubar.",
-      "scenario_briefing": "Leider scheint unsere Lage hier schlecht zu sein. Wir sitzen auf Holz fest. Ein wenig Produktion läuft bereits, aber mehr steht uns vorerst nicht zur Verfügung. Wir müssen unsere bestehende Wirtschaft verteidigen und Steuern bis zum Äußersten ausnutzen. Haltet die Augen offen, denn Eure Feinde werden unsere verlorenen Kenntnisse ausnutzen wollen. Ich hoffe, Ihr findet zurück in die Spur. Gute Nachricht, Sire: Die Schatzkammer ist voll, der Kornspeicher ist gefüllt, neue Steinbrüche, Eisenminen und Pechgruben stehen am Fluss bereit, und wir dürfen wieder Pechgruben, Eisenminen, Obstgärten und Käsereien bauen."
+      "text_description_line_06": "Gute Nachricht: neue Minen, Steinbrüche, Gruben,",
+      "text_description_line_07": "Farmen, Schatzkammer, Kornspeicher voll; baubar:",
+      "text_description_line_08": "Steinbrüche, Schenken, Burg- und Pechgräben.",
+      "scenario_briefing": "Leider scheint unsere Lage hier schlecht zu sein. Wir sitzen auf Holz fest. Ein wenig Produktion läuft bereits, aber mehr steht uns vorerst nicht zur Verfügung. Wir müssen unsere bestehende Wirtschaft verteidigen und Steuern bis zum Äußersten ausnutzen. Haltet die Augen offen, denn Eure Feinde werden unsere verlorenen Kenntnisse ausnutzen wollen. Ich hoffe, Ihr findet zurück in die Spur. Gute Nachricht, Sire: Neue Steinbrüche, Eisenminen, Pechgruben, Farmen, Schenken und eine Kirche stehen bereit, Schatzkammer und Kornspeicher sind voll, die Waffenkammer birgt Waffen, wir dürfen Steinbrüche, Jägerstände, Brauereien, Schenken, Kathedralen, Burggräben, Kohlenpfannen und Pechgräben bauen, und der Markt verkauft Hopfen, Steine, Eisen und Brot."
     },
     "door19": {
       "mission_name": "Türchen 19",

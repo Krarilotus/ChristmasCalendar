@@ -192,6 +192,38 @@ config-sparse:
         enabled:
           contents:
             suggested-value: true
+        dot_size:
+          contents:
+            suggested-value: 2
+    true-minimap-colours:
+      config:
+        colours:
+          contents:
+            suggested-value: true
+        per_map:
+          contents:
+            suggested-value: true
+        previews:
+          contents:
+            suggested-value: true
+        speckles:
+          contents:
+            suggested-value: 20
+        high_ground_own:
+          contents:
+            suggested-value: true
+        brightness:
+          contents:
+            suggested-value: 110
+        height_brightness:
+          contents:
+            suggested-value: 50
+        hill_shading:
+          contents:
+            suggested-value: 150
+        slope_shading:
+          contents:
+            suggested-value: 100
     custom-hotkeys:
       config:
         layout:

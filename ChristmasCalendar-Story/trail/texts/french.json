@@ -220,10 +220,10 @@
       "text_description_line_03": "c'est tout ce dont nous disposons. Défendons notre",
       "text_description_line_04": "économie et poussons les impôts au maximum.",
       "text_description_line_05": "",
-      "text_description_line_06": "Bonne nouvelle : trésor plein, grenier garni,",
-      "text_description_line_07": "carrières, mines de fer, fosses à brai ; on peut",
-      "text_description_line_08": "bâtir fosses, mines, pommeraies et laiteries.",
-      "scenario_briefing": "La situation n'est pas brillante. Nous n'avons que du bois. Un peu de production tourne déjà, mais c'est tout ce dont nous disposons pour l'instant. Défendons notre économie et poussons les impôts au maximum. Restez vigilant : vos ennemis voudront profiter de notre savoir perdu. J'espère que vous remettrez les choses d'aplomb. Bonne nouvelle, Sire : le trésor est plein, le grenier est garni, de nouvelles carrières, mines de fer et exploitations de brai sont prêtes au bord de la rivière, et nous pouvons à nouveau bâtir des exploitations de brai, mines de fer, pommeraies et laiteries."
+      "text_description_line_06": "Bonne nouvelle : mines, carrières, brai et fermes",
+      "text_description_line_07": "neufs, trésor et grenier pleins ; on peut bâtir",
+      "text_description_line_08": "carrières, auberges, douves et fosses à brai.",
+      "scenario_briefing": "La situation n'est pas brillante. Nous n'avons que du bois. Un peu de production tourne déjà, mais c'est tout ce dont nous disposons pour l'instant. Défendons notre économie et poussons les impôts au maximum. Restez vigilant : vos ennemis voudront profiter de notre savoir perdu. J'espère que vous remettrez les choses d'aplomb. Bonne nouvelle, Sire : de nouvelles carrières, mines de fer, exploitations de brai, fermes, auberges et une église sont prêtes, le trésor et le grenier sont pleins, l'armurerie contient des armes, nous pouvons bâtir carrières, abris de chasse, brasseries, auberges, cathédrales, douves, brasiers et fosses à brai, et le marché vend houblon, pierres, fer et pain."
     },
     "door19": {
       "mission_name": "Porte 19",

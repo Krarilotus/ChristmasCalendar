@@ -220,10 +220,10 @@
       "text_description_line_03": "tenemos. Debemos defender nuestra economía y",
       "text_description_line_04": "exprimir los impuestos al máximo.",
       "text_description_line_05": "",
-      "text_description_line_06": "Buenas noticias: tesoro y granero llenos, nuevas",
-      "text_description_line_07": "canteras, minas de hierro, pozas de brea; podemos",
-      "text_description_line_08": "montar pozas, minas, huertos y granjas lecheras.",
-      "scenario_briefing": "Mala pinta tiene esto. Solo nos queda madera. Algo de producción ya funciona, pero es todo lo que tenemos por ahora. Debemos defender nuestra economía y exprimir los impuestos al máximo. Atento, tus enemigos querrán aprovecharse de nuestro saber perdido. Espero que logres enderezar el rumbo. Buenas noticias, señor: el tesoro está lleno, el granero está surtido, nuevas canteras, minas de hierro y pozas de brea están listas junto al río, y podemos volver a construir pozas de brea, minas de hierro, huertos de manzanas y granjas lecheras."
+      "text_description_line_06": "Buenas noticias: nuevas minas, canteras, pozas y",
+      "text_description_line_07": "granjas, tesoro y granero llenos; podemos montar",
+      "text_description_line_08": "canteras, tabernas, fosos y fosos de brea.",
+      "scenario_briefing": "Mala pinta tiene esto. Solo nos queda madera. Algo de producción ya funciona, pero es todo lo que tenemos por ahora. Debemos defender nuestra economía y exprimir los impuestos al máximo. Atento, tus enemigos querrán aprovecharse de nuestro saber perdido. Espero que logres enderezar el rumbo. Buenas noticias, señor: nuevas canteras, minas de hierro, pozas de brea, granjas, tabernas y una iglesia están listas, el tesoro y el granero están llenos, la armería guarda armas, podemos construir canteras, puestos de cazador, cervecerías, tabernas, catedrales, fosos, braseros y fosos de brea, y el mercado vende cebada, piedra, hierro y pan."
     },
     "door19": {
       "mission_name": "Puerta 19",

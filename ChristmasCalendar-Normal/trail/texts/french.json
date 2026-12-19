@@ -220,10 +220,10 @@
       "text_description_line_03": "c'est tout ce dont nous disposons. Défendons notre",
       "text_description_line_04": "économie et poussons les impôts au maximum.",
       "text_description_line_05": "",
-      "text_description_line_06": "Au moins le trésor contient une belle somme, le",
-      "text_description_line_07": "grenier quelques vivres, et une nouvelle carrière,",
-      "text_description_line_08": "une mine de fer et deux fosses à brai sont prêtes.",
-      "scenario_briefing": "La situation n'est pas brillante. Nous n'avons que du bois. Un peu de production tourne déjà, mais c'est tout ce dont nous disposons pour l'instant. Défendons notre économie et poussons les impôts au maximum. Restez vigilant : vos ennemis voudront profiter de notre savoir perdu. J'espère que vous remettrez les choses d'aplomb. Au moins le trésor contient une belle somme, le grenier un peu de nourriture, et une nouvelle carrière, une mine de fer et deux exploitations de brai sont prêtes à fonctionner."
+      "text_description_line_06": "Bonne nouvelle : carrières, mines, brai, fermes",
+      "text_description_line_07": "et auberges, beau trésor ; on peut bâtir des",
+      "text_description_line_08": "gisements de brai ; le marché vend des pierres.",
+      "scenario_briefing": "La situation n'est pas brillante. Nous n'avons que du bois. Un peu de production tourne déjà, mais c'est tout ce dont nous disposons pour l'instant. Défendons notre économie et poussons les impôts au maximum. Restez vigilant : vos ennemis voudront profiter de notre savoir perdu. J'espère que vous remettrez les choses d'aplomb. Bonne nouvelle, Sire : de nouvelles carrières, mines de fer, exploitations de brai, fermes, auberges et une église sont prêtes, le trésor contient une belle somme, le grenier un peu de nourriture, et nous pouvons à nouveau bâtir des exploitations de brai et acheter des pierres au marché."
     },
     "door19": {
       "mission_name": "Porte 19",
