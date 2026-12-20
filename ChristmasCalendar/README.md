@@ -1,0 +1,31 @@
+# A Crusader's Christmas
+
+Once a year the old portal to the world of Crusader creaks open, and this December someone left it ajar. Behind it wait twenty-five doors, and behind every door a castle in trouble. The Snake razed your keep before you even arrived, the Rat smells an opportunity, and Saladin swears he only came for the snow. Your friend the Emir lent you an army. Try to bring it back.
+
+From 1 December one more door opens each day. Win the map behind it, or bribe your way past with a chicken, and the next door is yours. The calendar starts about where the game's own trail ends and gets harder every day. The red presents tell one story from the first door to the last; they ask for more cunning and bring more hints.
+
+[English](locale/description-en.md) · [Deutsch](locale/description-de.md) · [Français](locale/description-fr.md) · [Español](locale/description-es.md) · [Magyar](locale/description-hu.md) · [Русский](locale/description-ru.md) · [Türkçe](locale/description-tr.md) · [中文](locale/description-ch.md) · [فارسی](locale/description-fa.md)
+
+## Before you start
+In the **Store** tab, select **A Crusader's Christmas: Normal** and click **Install**; this brings Normal and everything it needs. To play **Story** or **Hard** as well, expand that row with ▸ and install them too. In **Content**, activate one difficulty at a time (each keeps its own progress), then start Stronghold Crusader Extreme and open the Extreme trail: the calendar has taken its place.
+
+Read a door's story before you play it. Open a hint only when you are stuck, and if a map still beats you, skip it with a chicken or switch to Story.
+
+## Doors
+Each day's update adds that day's present to this plugin's description in the launcher. Click a present there to open its door's story and hints.
+
+![A Crusader's Christmas](trail/background.png)
+
+## Thanks
+**Monsterfish**'s snow textures, Conquering Christmas, give the calendar its winter flavour. Monsterfish also made many of the modules the calendar runs on: Smooth Zoom, Smarter Walls, Improved Siegeengines, Improved Tunnelers, Outpost Control, Smarter Buildings, Smarter Pathing, Smarter Recruits, Gatehouse Fixes, Attack Move, Themed Buildings, Autosave, Build Over Workers and Map Editor Improvements.
+
+**gynt** and **TheRedDaemon** made the UCP3 framework and AI Swapper. Custom Skirmish Trails, which runs the calendar's trail, is by gynt with Monsterfish, Heroesflorian and Krarilotus. gynt also made Running Units, Citizens, Worker improvements, Auto market, Start Resources and Steam Multiplayer. TheRedDaemon also made Graphics API Replacer and Time Provider.
+
+Thanks also to **CIO** for Rebalancer, **Daniel Fleger (Samurai)** for AI fixes, **americanpotato** for AutoClicker and all UCP contributors for UCP2-Legacy and the game fixes.
+
+Special thanks for ideas, translations and playtesting to CIO, CrusaderPilaw, GRhin, Hawk, Shadowknight, DerZigeuner, Heroesflorian, Zenace, drawk, Kimberly, Corsair_89, sid, np123, Loaf Cat and everyone else who helped.
+
+by Krarilotus
+
+## Players coming from the UCP2 calendar
+The UCP2 version of the calendar copied its maps into the game's maps folder. Remove the old Door01.map … Door21.map and Türchen01.map … Türchen21.map files from that folder. Otherwise the old copies are listed from the first day on, all at once, and may be played instead of the maps of this plugin.

@@ -1,0 +1,241 @@
+{
+  "$schema": "https://github.com/gynt/ucp-extension-custom-skirmish-trails/resources/mission.schema.json",
+  "format": 2,
+  "map_name": "Door20Bonus",
+  "mission_type": "skirmish_scenario",
+  "difficulty_scaling": "none",
+  "scenario_player_name": "profile",
+  "text_description": [
+    "The great wall is ours, Sire! Time to plunder the",
+    "lands of production - only we forgot to bring a",
+    "castle. Abbot, Caliph, Emir, Phillip and Snake",
+    "all keep house here: kill one lord and claim his",
+    "furnished castle with everything in it!",
+    "Smash buildings for all resources; +3,000 gold.",
+    "One more of each building it had; train any troop",
+    "it allows, but no crossbowmen (Snake: no armour)."
+  ],
+  "mission_name": "Bonus Door 20",
+  "scenario_briefing": "The great wall is ours, Sire, and the lands of production lie open for plundering - only we marched in without a castle of our own. Why haul stone to build one when five perfectly good castles are already furnished? The Abbot, the Caliph, the Emir, Phillip and the Snake all keep house here: kill one lord and claim his castle with everything inside. Old friends like Phillip and the Emir will surely forgive an eviction at swordpoint, and taking the Snake's roof is only fair after last Christmas. Smashing enemy buildings plunders all their resources down to the last nail, and the war chest holds 3,000 extra gold. Once a castle is yours, you may build one more of each building it had, plus extra woodcutters, farms and ox tethers, and its recruiting buildings train any troop they can - except crossbowmen, and the Snake's old home trains no pikemen, swordsmen or knights.",
+  "conquest": {
+    "players": "you",
+    "castles": 1,
+    "recruit": "lord",
+    "recruit_lords": {
+      "abbot": {
+        "troops": [
+          "archers",
+          "spearmen",
+          "pikemen",
+          "macemen",
+          "swordsmen",
+          "knights",
+          "arabian_bows",
+          "slaves",
+          "slingers",
+          "assassins",
+          "horse_archers",
+          "arabian_swordsmen",
+          "fire_throwers",
+          "tunnelers",
+          "laddermen",
+          "engineers",
+          "monks"
+        ],
+        "engines": [
+          "catapult"
+        ]
+      },
+      "caliph": {
+        "troops": [
+          "archers",
+          "spearmen",
+          "pikemen",
+          "macemen",
+          "swordsmen",
+          "knights",
+          "arabian_bows",
+          "slaves",
+          "slingers",
+          "assassins",
+          "horse_archers",
+          "arabian_swordsmen",
+          "fire_throwers",
+          "tunnelers",
+          "laddermen",
+          "engineers",
+          "monks"
+        ],
+        "engines": [
+          "catapult",
+          "fire_ballista"
+        ]
+      },
+      "emir": {
+        "troops": [
+          "archers",
+          "spearmen",
+          "pikemen",
+          "macemen",
+          "swordsmen",
+          "knights",
+          "arabian_bows",
+          "slaves",
+          "slingers",
+          "assassins",
+          "horse_archers",
+          "arabian_swordsmen",
+          "fire_throwers",
+          "tunnelers",
+          "laddermen",
+          "engineers",
+          "monks"
+        ],
+        "engines": [
+          "catapult",
+          "fire_ballista"
+        ]
+      },
+      "phillip": {
+        "troops": [
+          "archers",
+          "spearmen",
+          "pikemen",
+          "macemen",
+          "swordsmen",
+          "knights",
+          "arabian_bows",
+          "slaves",
+          "slingers",
+          "assassins",
+          "horse_archers",
+          "arabian_swordsmen",
+          "fire_throwers",
+          "tunnelers",
+          "laddermen",
+          "engineers",
+          "monks"
+        ],
+        "engines": [
+          "catapult",
+          "battering_ram"
+        ]
+      },
+      "snake": {
+        "troops": [
+          "archers",
+          "spearmen",
+          "macemen",
+          "arabian_bows",
+          "slaves",
+          "slingers",
+          "assassins",
+          "horse_archers",
+          "arabian_swordsmen",
+          "fire_throwers",
+          "tunnelers",
+          "laddermen",
+          "engineers",
+          "monks"
+        ],
+        "engines": [
+          "catapult",
+          "siege_tower",
+          "portable_shield",
+          "fire_ballista"
+        ]
+      }
+    },
+    "building_limits": true,
+    "building_owned_extra": 1,
+    "building_extra": {
+      "woodcutters_hut": 3,
+      "wheat_farm": 2,
+      "hops_farm": 2,
+      "apple_orchard": 2,
+      "dairy_farm": 2
+    }
+  },
+  "pillage": {
+    "percent": 100,
+    "structures": [
+      "hovel",
+      "woodcutters_hut",
+      "iron_mine",
+      "pitch_rig",
+      "hunters_post",
+      "mercenary_post",
+      "barracks",
+      "stockpile",
+      "armory",
+      "fletchers_workshop",
+      "blacksmiths_workshop",
+      "poleturners_workshop",
+      "armorers_workshop",
+      "tanners_workshop",
+      "bakery",
+      "brewery",
+      "granary",
+      "quarry",
+      "inn",
+      "apothecary",
+      "engineers_guild",
+      "tunnelers_guild",
+      "marketplace",
+      "well",
+      "oil_smelter",
+      "wheat_farm",
+      "hops_farm",
+      "apple_orchard",
+      "dairy_farm",
+      "mill",
+      "stables",
+      "chapel",
+      "church",
+      "cathedral",
+      "large_stone_gatehouse",
+      "small_stone_gatehouse",
+      "small_wooden_gatehouse",
+      "drawbridge",
+      "killing_pits",
+      "pitch_ditch",
+      "water_pot",
+      "lookout_tower",
+      "perimeter_turret",
+      "defense_turret",
+      "square_tower",
+      "round_tower",
+      "caged_war_dogs",
+      "good_things",
+      "bad_things",
+      "walls"
+    ],
+    "players": "you"
+  },
+  "players": [
+    {
+      "gold": 3736
+    }
+  ],
+  "buildable": {
+    "catapult": 1,
+    "trebuchet": 0,
+    "siege_tower": 1,
+    "battering_ram": 1,
+    "portable_shield": 0,
+    "mangonel": 0,
+    "ballista": 0,
+    "fire_ballista": 1,
+    "hunters_post": 1
+  },
+  "unit_limit": {
+    "formula": {
+      "base": 2500,
+      "offset": 40
+    }
+  },
+  "icon": {
+    "available": 109,
+    "won": 110
+  }
+}

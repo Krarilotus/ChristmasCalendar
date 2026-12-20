@@ -1,0 +1,19 @@
+{
+  "name": "Richard (ez)",
+  "description": "This is the behaviour for the story difficulty Christmas Calendar for Richard",
+  "author": "Krarilotus",
+  "link": "https://github.com/Krarilotus/ChristmasCalendar",
+  "version": "1.2.1",
+  "defaultLang": "de",
+  "supportedLang": ["de", "en"],
+  "switched": {
+    "binks": false,
+    "speech": false,
+    "aic": true,
+    "aiv": false,
+    "lord": true,
+    "startTroops": true,
+    "lines": false,
+    "portrait": true
+  }
+}
