@@ -272,6 +272,18 @@
       "text_description_line_07": "csirkét, és győzhetik le a három urat.",
       "text_description_line_08": "Szerencsére mind a fesztiválon tolonganak...",
       "scenario_briefing": "Nocsak, nocsak: tényleg megmentetted Fülöpöt és legyőzted az XBox Gangot. Ő viszont délre küldött, ahol úgy tűnik, fesztivált tartanak. Alighogy megérkezel, egy romokban heverő kis falut találsz. Az utolsó csirkéjét ellopták a fesztiválra, és a Seriff, a Kalifa meg a Patkány meg akarja sütni, ha nem segítesz. Már tudják, hogy itt vagy, úgyhogy jobb, ha gyorsan belehúzol: új toborzás megint nem lesz. Minden, ami a faluból maradt, és az embereid a rendelkezésedre állnak, hogy visszaszerezd a csirkét és legyőzd ezt a három urat. Szerencsédre mind egy csomóban vannak a fesztivál helyszínén, úgyhogy talán elég csak odaérned..."
+    },
+    "door20bonus": {
+      "mission_name": "Bónusz 20. ajtó",
+      "text_description_line_01": "A Nagy Fal a miénk, Uram! Ideje kifosztani a",
+      "text_description_line_02": "Termelés Földjét - csak vár nélkül érkeztünk.",
+      "text_description_line_03": "Az Apát, a Kalifa, az Emír, Fülöp és a Kígyó",
+      "text_description_line_04": "lakik itt: ölj meg egy urat, és vedd át a",
+      "text_description_line_05": "berendezett várát mindenestül!",
+      "text_description_line_06": "Az épületek rombolása a nyersanyag felét adja.",
+      "text_description_line_07": "Minden épületből csak annyi, amennyi volt, és",
+      "text_description_line_08": "csak az úr csapattípusai - válassz bölcsen!",
+      "scenario_briefing": "A Nagy Fal a miénk, Uram, és a Termelés Földje nyitva áll a fosztogatásra - csak épp saját vár nélkül masíroztunk be. Minek követ cipelni, ha öt pompás vár már berendezve áll? Az Apát, a Kalifa, az Emír, Fülöp és a Kígyó mind itt tart udvart: ölj meg egy urat, és vedd át a várát mindennel együtt, ami benne van. A régi barátok, mint Fülöp és az Emír, bizonyára megbocsátanak egy karddal intézett kilakoltatást, a Kígyó fedelének elvétele pedig csak méltányos tavaly karácsony után. Az ellenséges épületek lerombolása a nyersanyagaik felét hozza - fosztogatóink ma ügyetlen kézzel kapkodnak. Ha már van várad, egyetlen épületből sem emelhetsz többet, mint amennyi volt benne, és csak a néhai gazda csapattípusait toborozhatod, úgyhogy válassz bölcsen háziurat!"
     }
   }
 }

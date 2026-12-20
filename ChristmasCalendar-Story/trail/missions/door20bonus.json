@@ -1,0 +1,109 @@
+{
+  "$schema": "https://github.com/gynt/ucp-extension-custom-skirmish-trails/resources/mission.schema.json",
+  "format": 2,
+  "map_name": "Door20Bonus",
+  "mission_type": "skirmish_scenario",
+  "difficulty_scaling": "none",
+  "scenario_player_name": "profile",
+  "text_description": [
+    "The great wall is ours, Sire! Time to plunder the",
+    "lands of production - only we forgot to bring a",
+    "castle. Abbot, Caliph, Emir, Phillip and Snake",
+    "all keep house here: kill one lord and claim his",
+    "furnished castle with everything in it!",
+    "Smash buildings for all resources; +10,000 gold.",
+    "Build any number of each building it had, plus one",
+    "of each missing recruiting building: all troops!"
+  ],
+  "mission_name": "Bonus Door 20",
+  "scenario_briefing": "The great wall is ours, Sire, and the lands of production lie open for plundering - only we marched in without a castle of our own. Why haul stone to build one when five perfectly good castles are already furnished? The Abbot, the Caliph, the Emir, Phillip and the Snake all keep house here: kill one lord and claim his castle with everything inside. Old friends like Phillip and the Emir will surely forgive an eviction at swordpoint, and taking the Snake's roof is only fair after last Christmas. Smashing enemy buildings plunders all their resources down to the last nail, and the treasury overflows with 10,000 extra gold. Once a castle is yours, you may build as many of each building it had as you like, plus one of each missing recruiting building, so every troop in the realm is yours to command.",
+  "conquest": {
+    "players": "you",
+    "castles": 1,
+    "building_limits": true,
+    "building_owned_extra": "unlimited",
+    "building_extra": {
+      "barracks": 1,
+      "mercenary_post": 1,
+      "engineers_guild": 1,
+      "tunnelers_guild": 1,
+      "cathedral": 1,
+      "stables": 1,
+      "armory": 1
+    }
+  },
+  "pillage": {
+    "percent": 100,
+    "structures": [
+      "hovel",
+      "woodcutters_hut",
+      "iron_mine",
+      "pitch_rig",
+      "hunters_post",
+      "mercenary_post",
+      "barracks",
+      "stockpile",
+      "armory",
+      "fletchers_workshop",
+      "blacksmiths_workshop",
+      "poleturners_workshop",
+      "armorers_workshop",
+      "tanners_workshop",
+      "bakery",
+      "brewery",
+      "granary",
+      "quarry",
+      "inn",
+      "apothecary",
+      "engineers_guild",
+      "tunnelers_guild",
+      "marketplace",
+      "well",
+      "oil_smelter",
+      "wheat_farm",
+      "hops_farm",
+      "apple_orchard",
+      "dairy_farm",
+      "mill",
+      "stables",
+      "chapel",
+      "church",
+      "cathedral",
+      "large_stone_gatehouse",
+      "small_stone_gatehouse",
+      "small_wooden_gatehouse",
+      "drawbridge",
+      "killing_pits",
+      "pitch_ditch",
+      "water_pot",
+      "lookout_tower",
+      "perimeter_turret",
+      "defense_turret",
+      "square_tower",
+      "round_tower",
+      "caged_war_dogs",
+      "good_things",
+      "bad_things",
+      "walls"
+    ],
+    "players": "you"
+  },
+  "players": [
+    {
+      "gold": 10736
+    }
+  ],
+  "unit_limit": {
+    "formula": {
+      "base": 9900,
+      "offset": 40
+    }
+  },
+  "icon": {
+    "available": 109,
+    "won": 110
+  },
+  "buildable": {
+    "hunters_post": 1
+  }
+}

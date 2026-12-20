@@ -272,6 +272,18 @@
       "text_description_line_07": "riprendere la gallina e battere i tre signori.",
       "text_description_line_08": "Per fortuna sono tutti ammassati alla festa...",
       "scenario_briefing": "Bene, bene, bene: hai davvero salvato Filippo e sconfitto la XBox Gang. Lui però ti ha mandato a sud, dove a quanto pare si tiene una festa. Appena arrivi, trovi un piccolo villaggio in rovina. La sua ultima gallina è stata rubata per la festa, e lo Sceriffo, il Califfo e il Ratto la arrostiranno, se non aiuti. Ora sanno che sei qui, quindi è meglio darsi una mossa: anche stavolta niente nuove reclute. Tutto ciò che resta al villaggio e i tuoi uomini sono a tua disposizione per riprendere la gallina e sconfiggere questi tre signori. Per tua fortuna sono tutti ammassati sul luogo della festa, quindi forse ti basta solo arrivarci..."
+    },
+    "door20bonus": {
+      "mission_name": "Porta bonus 20",
+      "text_description_line_01": "La grande muraglia è nostra, sire! Saccheggiamo",
+      "text_description_line_02": "le terre della produzione - ma senza un castello.",
+      "text_description_line_03": "Abate, Califfo, Emiro, Filippo e Serpente vivono",
+      "text_description_line_04": "qui: uccidi un signore e prendi il suo castello",
+      "text_description_line_05": "già arredato, con tutto quello che contiene!",
+      "text_description_line_06": "Radere edifici saccheggia metà delle risorse.",
+      "text_description_line_07": "Non più edifici per tipo di quanti ne avesse, e",
+      "text_description_line_08": "solo le truppe di quel signore: scegli bene!",
+      "scenario_briefing": "La grande muraglia è nostra, sire, e le terre della produzione si aprono al saccheggio - peccato solo che siamo arrivati senza un castello nostro. Perché trascinare pietre quando cinque splendidi castelli sono già arredati? L'Abate, il Califfo, l'Emiro, Filippo e il Serpente tengono casa qui: uccidi un signore e impadronisciti del suo castello con tutto ciò che contiene. Vecchi amici come Filippo e l'Emiro perdoneranno certo uno sfratto a fil di spada, e togliere il tetto al Serpente è solo giustizia dopo lo scorso Natale. Distruggere edifici nemici saccheggia metà delle loro risorse: oggi i nostri saccheggiatori hanno mani goffe. Preso un castello, non potrai costruire più edifici di ciascun tipo di quanti già ne avesse e recluterai solo le truppe usate dal defunto padrone, quindi scegli bene il tuo padrone di casa!"
     }
   }
 }

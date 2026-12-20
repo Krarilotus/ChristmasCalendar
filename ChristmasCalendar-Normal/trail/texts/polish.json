@@ -272,6 +272,18 @@
       "text_description_line_07": "trzech lordów. Na szczęście wszyscy siedzą",
       "text_description_line_08": "razem na festynie...",
       "scenario_briefing": "No, no, no: naprawdę uratowałeś Filipa i pokonałeś XBox Gang. On jednak wysłał cię na południe, gdzie podobno odbywa się festyn. Ledwie przybywasz, a zastajesz małą wioskę w gruzach. Jej ostatnią kurę ukradziono na festyn, a Szeryf, Kalif i Szczur zamierzają ją upiec, jeśli nie pomożesz. Wiedzą już, że tu jesteś, więc lepiej szybko bierz się do roboty: znowu nie będzie nowych rekrutów. Wszystko, co zostało wiosce, i twoi ludzie są do twojej dyspozycji, by odbić kurę i pokonać tych trzech lordów. Na szczęście dla ciebie wszyscy stłoczyli się na placu festynu, więc może wystarczy tylko tam dotrzeć..."
+    },
+    "door20bonus": {
+      "mission_name": "Bonusowe Drzwi 20",
+      "text_description_line_01": "Wielki Mur nasz, panie! Pora złupić Krainę",
+      "text_description_line_02": "Wytwórczości - tylko nie mamy własnego zamku.",
+      "text_description_line_03": "Opat, Kalif, Emir, Filip i Wąż mają tu warownie:",
+      "text_description_line_04": "zabij jednego pana i przejmij jego umeblowany",
+      "text_description_line_05": "zamek ze wszystkim, co w nim stoi!",
+      "text_description_line_06": "Burzenie daje wszystkie surowce; +3 000 złota.",
+      "text_description_line_07": "Po 1 więcej z budowli zamku; wszystkie dostępne",
+      "text_description_line_08": "wojska oprócz kuszników (Wąż: bez zbroi).",
+      "scenario_briefing": "Wielki Mur jest nasz, panie, a Kraina Wytwórczości stoi otworem do łupienia - szkoda tylko, że wkroczyliśmy tu bez własnego zamku. Po co dźwigać kamienie, skoro pięć porządnych zamków już stoi umeblowanych? Opat, Kalif, Emir, Filip i Wąż mają tu swoje siedziby: zabij jednego pana i przejmij jego zamek ze wszystkim w środku. Starzy druhowie jak Filip i Emir na pewno wybaczą eksmisję na ostrzu miecza, a zabranie dachu Wężowi to czysta sprawiedliwość po ostatnich świętach. Burzenie wrogich budowli daje wszystkie ich surowce co do ostatniego gwoździa, a w kasie wojennej czeka 3 000 złota więcej. Gdy przejmiesz zamek, możesz postawić po jednej więcej z każdej budowli, którą miał, a do tego dodatkowych drwali, farmy i zaprzęgi wołów; jego budynki rekrutacyjne wyszkolą każdy dostępny oddział - oprócz kuszników, a dawny zamek Węża nie szkoli pikinierów, mieczników ani rycerzy."
     }
   }
 }

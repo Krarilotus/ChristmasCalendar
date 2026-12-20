@@ -272,6 +272,18 @@
       "text_description_line_07": "la gallina y derrotar a los tres señores.",
       "text_description_line_08": "Por suerte, están todos juntos en la fiesta...",
       "scenario_briefing": "Vaya, vaya, vaya: de verdad has salvado a Felipe y vencido a la XBox Gang. Aun así, te envió al sur, donde al parecer se celebra una fiesta. Nada más llegar, encuentras una pequeña aldea en ruinas. Le han robado su última gallina para la fiesta, y el Sheriff, el Califa y la Rata van a asarla si no ayudas. Ahora saben que estás aquí, así que más te vale darte prisa: otra vez no habrá nuevos reclutas. Todo lo que le queda a la aldea y tus hombres están a tu disposición para recuperar la gallina y derrotar a estos tres señores. Por suerte para ti, están todos amontonados en el lugar de la fiesta, así que quizá solo tengas que llegar hasta allí..."
+    },
+    "door20bonus": {
+      "mission_name": "Puerta bonus 20",
+      "text_description_line_01": "¡La gran muralla es nuestra, señor! A saquear las",
+      "text_description_line_02": "tierras de la producción... sin castillo propio.",
+      "text_description_line_03": "Abad, Califa, Emir, Felipe y la Serpiente viven",
+      "text_description_line_04": "aquí: mata a un señor y quédate con su castillo",
+      "text_description_line_05": "ya amueblado y con todo lo que guarda dentro.",
+      "text_description_line_06": "Destruir saquea todos los recursos; +3.000 oro.",
+      "text_description_line_07": "Uno más por edificio que tenía; cualquier tropa",
+      "text_description_line_08": "posible sin ballesteros (Serpiente: sin armadura).",
+      "scenario_briefing": "La gran muralla es nuestra, señor, y las tierras de la producción quedan abiertas al saqueo, solo que hemos venido sin castillo propio. ¿Para qué cargar piedras si ya hay cinco castillos bien amueblados? El Abad, el Califa, el Emir, Felipe y la Serpiente viven aquí: mata a un señor y aduéñate de su castillo con todo lo que contiene. Viejos amigos como Felipe y el Emir perdonarán un desalojo a punta de espada, y quitarle el techo a la Serpiente es justo después de la Navidad pasada. Arrasar edificios enemigos saquea todos sus recursos hasta el último clavo, y el cofre de guerra trae 3.000 de oro extra. Cuando tengas castillo, podrás construir uno más de cada edificio que ya tenía, además de leñadores, granjas y puestos de bueyes extra, y sus edificios de reclutamiento entrenarán cualquier tropa que permitan, salvo ballesteros; además, el hogar de la Serpiente no entrena piqueros, espadachines ni caballeros."
     }
   }
 }

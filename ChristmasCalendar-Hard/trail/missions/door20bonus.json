@@ -1,0 +1,183 @@
+{
+  "$schema": "https://github.com/gynt/ucp-extension-custom-skirmish-trails/resources/mission.schema.json",
+  "format": 2,
+  "map_name": "Door20Bonus",
+  "mission_type": "skirmish_scenario",
+  "difficulty_scaling": "none",
+  "scenario_player_name": "profile",
+  "text_description": [
+    "The great wall is ours, Sire! Time to plunder the",
+    "lands of production - only we forgot to bring a",
+    "castle. Abbot, Caliph, Emir, Phillip and Snake",
+    "all keep house here: kill one lord and claim his",
+    "furnished castle with everything in it!",
+    "Smash buildings to plunder half their resources.",
+    "No more of each building than it had, and train",
+    "only that lord's troop types - choose wisely!"
+  ],
+  "mission_name": "Bonus Door 20",
+  "scenario_briefing": "The great wall is ours, Sire, and the lands of production lie open for plundering - only we marched in without a castle of our own. Why haul stone to build one when five perfectly good castles are already furnished? The Abbot, the Caliph, the Emir, Phillip and the Snake all keep house here: kill one lord and claim his castle with everything inside. Old friends like Phillip and the Emir will surely forgive an eviction at swordpoint, and taking the Snake's roof is only fair after last Christmas. Smashing enemy buildings plunders half their resources - our looters have clumsy hands today. Once a castle is yours, you may build no more of each building than it had and recruit only the troop types its late owner used himself, so choose your landlord wisely!",
+  "conquest": {
+    "players": "you",
+    "castles": 1,
+    "recruit": "lord",
+    "recruit_lords": {
+      "abbot": {
+        "troops": [
+          "archers",
+          "pikemen",
+          "swordsmen",
+          "engineers",
+          "monks"
+        ],
+        "engines": [
+          "catapult"
+        ]
+      },
+      "caliph": {
+        "troops": [
+          "arabian_bows",
+          "slaves",
+          "assassins",
+          "horse_archers",
+          "arabian_swordsmen",
+          "fire_throwers",
+          "engineers"
+        ],
+        "engines": [
+          "catapult",
+          "fire_ballista"
+        ]
+      },
+      "emir": {
+        "troops": [
+          "archers",
+          "macemen",
+          "arabian_bows",
+          "horse_archers",
+          "arabian_swordsmen",
+          "engineers"
+        ],
+        "engines": [
+          "catapult",
+          "trebuchet",
+          "fire_ballista"
+        ]
+      },
+      "phillip": {
+        "troops": [
+          "archers",
+          "crossbowmen",
+          "spearmen",
+          "knights",
+          "engineers"
+        ],
+        "engines": [
+          "catapult",
+          "battering_ram"
+        ]
+      },
+      "snake": {
+        "troops": [
+          "archers",
+          "spearmen",
+          "arabian_bows",
+          "slaves",
+          "slingers",
+          "assassins",
+          "fire_throwers",
+          "laddermen",
+          "engineers"
+        ],
+        "engines": [
+          "catapult",
+          "siege_tower",
+          "portable_shield",
+          "fire_ballista"
+        ]
+      }
+    },
+    "building_limits": true
+  },
+  "pillage": {
+    "percent": 50,
+    "structures": [
+      "hovel",
+      "woodcutters_hut",
+      "iron_mine",
+      "pitch_rig",
+      "hunters_post",
+      "mercenary_post",
+      "barracks",
+      "stockpile",
+      "armory",
+      "fletchers_workshop",
+      "blacksmiths_workshop",
+      "poleturners_workshop",
+      "armorers_workshop",
+      "tanners_workshop",
+      "bakery",
+      "brewery",
+      "granary",
+      "quarry",
+      "inn",
+      "apothecary",
+      "engineers_guild",
+      "tunnelers_guild",
+      "marketplace",
+      "well",
+      "oil_smelter",
+      "wheat_farm",
+      "hops_farm",
+      "apple_orchard",
+      "dairy_farm",
+      "mill",
+      "stables",
+      "chapel",
+      "church",
+      "cathedral",
+      "large_stone_gatehouse",
+      "small_stone_gatehouse",
+      "small_wooden_gatehouse",
+      "drawbridge",
+      "killing_pits",
+      "pitch_ditch",
+      "water_pot",
+      "lookout_tower",
+      "perimeter_turret",
+      "defense_turret",
+      "square_tower",
+      "round_tower",
+      "caged_war_dogs",
+      "good_things",
+      "bad_things",
+      "walls"
+    ],
+    "players": "you"
+  },
+  "players": [
+    {
+      "gold": 736
+    }
+  ],
+  "buildable": {
+    "catapult": 1,
+    "trebuchet": 0,
+    "siege_tower": 1,
+    "battering_ram": 1,
+    "portable_shield": 0,
+    "mangonel": 0,
+    "ballista": 0,
+    "fire_ballista": 1
+  },
+  "unit_limit": {
+    "formula": {
+      "base": 2500,
+      "offset": 40
+    }
+  },
+  "icon": {
+    "available": 109,
+    "won": 110
+  }
+}

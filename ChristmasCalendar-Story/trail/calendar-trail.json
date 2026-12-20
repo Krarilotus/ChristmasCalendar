@@ -386,6 +386,24 @@
       "reward": {
         "chickens": 1
       }
+    },
+    "door20bonus": {
+      "file": "missions/door20bonus.json",
+      "position": {
+        "x": 669,
+        "y": 252
+      },
+      "click_half": 30,
+      "kind": "side",
+      "unlock": {
+        "won": {
+          "mission": "door20"
+        }
+      },
+      "label": "20b",
+      "reward": {
+        "chickens": 1
+      }
     }
   }
 }

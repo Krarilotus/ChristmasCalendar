@@ -272,6 +272,18 @@
       "text_description_line_07": "poule et vaincre ces trois seigneurs. Par",
       "text_description_line_08": "chance, ils sont tous réunis à la fête...",
       "scenario_briefing": "Tiens, tiens, tiens : vous avez bel et bien sauvé Philippe et vaincu le XBox Gang. Il vous a pourtant envoyé vers le sud, où se tient apparemment une fête. À peine arrivé, vous découvrez un petit village en ruines. Sa dernière poule a été volée pour la fête, et le Shérif, le Calife et le Rat vont la rôtir si vous n'intervenez pas. Ils savent maintenant que vous êtes là, alors ne traînez pas : il n'y aura encore une fois aucune nouvelle recrue. Tout ce qui reste au village et vos hommes sont à votre disposition pour reprendre la poule et vaincre ces trois seigneurs. Heureusement pour vous, ils sont tous regroupés sur le lieu de la fête, il vous suffira peut-être d'y arriver..."
+    },
+    "door20bonus": {
+      "mission_name": "Porte bonus 20",
+      "text_description_line_01": "La grande muraille est à nous, Sire ! Pillons les",
+      "text_description_line_02": "terres de la production - sans château, hélas.",
+      "text_description_line_03": "L'Abbé, le Calife, l'Émir, Philippe et le Serpent",
+      "text_description_line_04": "tiennent maison ici : tuez un seigneur et prenez",
+      "text_description_line_05": "son château tout meublé avec tout son contenu !",
+      "text_description_line_06": "Raser un bâtiment pille la moitié des ressources.",
+      "text_description_line_07": "Pas plus de chaque bâtiment qu'il n'en avait, et",
+      "text_description_line_08": "seules ses troupes - choisissez bien votre hôte !",
+      "scenario_briefing": "La grande muraille est à nous, Sire, et les terres de la production s'offrent au pillage - sauf que nous sommes arrivés sans le moindre château. Pourquoi charrier des pierres quand cinq beaux châteaux sont déjà meublés ? L'Abbé, le Calife, l'Émir, Philippe et le Serpent tiennent maison ici : tuez un seigneur et emparez-vous de son château avec tout ce qu'il renferme. De vieux amis comme Philippe et l'Émir pardonneront bien une expulsion à la pointe de l'épée, et prendre le toit du Serpent n'est que justice après Noël dernier. Détruire les bâtiments ennemis pille la moitié de leurs ressources - nos pillards ont les mains maladroites aujourd'hui. Une fois le château pris, vous ne pouvez pas bâtir plus de chaque édifice qu'il n'en possédait ni recruter d'autres troupes que celles de son ancien maître : choisissez bien votre propriétaire !"
     }
   }
 }

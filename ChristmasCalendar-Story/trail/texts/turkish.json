@@ -272,6 +272,18 @@
       "text_description_line_07": "Neyse ki hepsi şenlik alanında üst üste",
       "text_description_line_08": "yığılmış durumda...",
       "scenario_briefing": "Vay vay vay: Phillip'i gerçekten kurtardın ve XBox Gang'i yendin. Ama o seni güneye, görünüşe göre bir şenliğin düzenlendiği yere yolladı. Varır varmaz harabeye dönmüş küçük bir köy buluyorsun. Köyün son tavuğu şenlik için çalınmış ve Şerif, Halife ile Fare, sen yardım etmezsen onu kızartacak. Artık burada olduğunu biliyorlar, o yüzden işleri çabuk yoluna koysan iyi olur: yine yeni asker gelmeyecek. Köyde kalan her şey ve adamların, tavuğu geri almak ve bu üç lordu yenmek için emrinde. Neyse ki hepsi şenlik alanında üst üste yığılmış, belki sadece oraya varman yeter..."
+    },
+    "door20bonus": {
+      "mission_name": "Bonus Kapı 20",
+      "text_description_line_01": "Büyük Sur bizim, efendim! Üretim Diyarı yağmaya",
+      "text_description_line_02": "açık - ama kendi kalemizi getirmeyi unuttuk.",
+      "text_description_line_03": "Başrahip, Halife, Emir, Phillip ve Yılan burada:",
+      "text_description_line_04": "bir lordu öldür ve döşeli kalesini içindeki",
+      "text_description_line_05": "her şeyle birlikte ele geçir!",
+      "text_description_line_06": "Bina yıkmak tüm kaynakları verir; +10.000 altın.",
+      "text_description_line_07": "Kaledeki binalardan sınırsız, her eksik asker",
+      "text_description_line_08": "binasından da bir tane eklenir: tüm birlikler!",
+      "scenario_briefing": "Büyük Sur bizim, efendim, Üretim Diyarı da yağmaya açık - tek sorun, kendi kalemiz olmadan gelmiş olmamız. Beş güzel kale hazır döşenmiş dururken neden taş taşıyalım? Başrahip, Halife, Emir, Phillip ve Yılan burada konaklıyor: bir lordu öldür ve kalesini içindeki her şeyle birlikte ele geçir. Phillip ve Emir gibi eski dostlar kılıç zoruyla tahliyeyi elbet affeder; Yılan'ın çatısını almak ise geçen Noel'den sonra hak yerini bulsun diyedir. Düşman binalarını yıkmak tüm kaynaklarını son çivisine kadar kazandırır, hazine de 10.000 ekstra altınla taşar. Kaleyi alınca kalede bulunan her binadan dilediğin kadar yapabilir, ayrıca her eksik asker alma binasından birer tane ekleyebilirsin; böylece diyarın tüm birlikleri emrinde olur."
     }
   }
 }
